@@ -1,14 +1,16 @@
-# 醫學科學動畫講解
+# Medical Science, Animated
 
-用動畫和比喻講解醫學背後的科學。網站：<https://max104210803.github.io/medsci-explainer/>
+The science behind medicine, explained step by step with animations and analogies.
 
-## 頁面
+Website: <https://max104210803.github.io/medsci-explainer/>
 
-- [克氏循環、無氧代謝與酮酸中毒](https://max104210803.github.io/medsci-explainer/krebs-anaerobic.html)：用動畫看克氏循環 8 個步驟、有氧與無氧代謝的差別，以及缺胰島素時酮酸中毒是怎麼來的。
+## Pages
 
-## 注意
+- [The Krebs Cycle, Anaerobic Metabolism, and Ketoacidosis](https://max104210803.github.io/medsci-explainer/krebs-anaerobic.html): Animations of the eight steps of the Krebs cycle, metabolism with and without oxygen, and how a lack of insulin leads to ketoacidosis.
 
-- 適用讀者：醫療人員與想了解醫學科學的成人。
-- 內容是知識講解，不能代替診斷、治療或用藥建議。
-- 參考文獻列在各頁最下方。
-- 未附授權條款，保留所有權利。
+## Please note
+
+- Written for health professionals and for adults who want to understand medical science.
+- This is educational content. It is not a substitute for diagnosis, treatment, or medication advice. If you feel unwell, seek medical care.
+- References are listed at the bottom of each page.
+- No license is granted. All rights reserved.

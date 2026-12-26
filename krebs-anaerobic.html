@@ -1,18 +1,18 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>克氏循環、無氧代謝與酮酸中毒｜醫學科學動畫講解</title>
-<meta name="description" content="用動畫看克氏循環 8 個步驟、有氧與無氧代謝的差別，以及缺胰島素時酮酸中毒是怎麼來的。">
+<title>The Krebs Cycle, Anaerobic Metabolism, and Ketoacidosis | Medical Science, Animated</title>
+<meta name="description" content="Animations of the eight steps of the Krebs cycle, metabolism with and without oxygen, and how a lack of insulin leads to ketoacidosis.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f7faf6,#121614);--ink:light-dark(#1b2420,#e8eeea);--mut:light-dark(#56635c,#a2afa8);--card:light-dark(#ffffff,#1a201d);--line:light-dark(#c6d0ca,#3f4a44);--band:light-dark(#e8f0ea,#18201c);--ac:#1d8a62;--fuel:#e8962a;--oaa:#5b4fc7;--nadh:#2f7fc6;--co2:light-dark(#7a837e,#9aa39e);--gtp:#2e9d57;--lac:#d4553a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Source Sans 3","Segoe UI",system-ui,sans-serif;overflow-x:clip}
 h1,h2{font-weight:800;line-height:1.15;margin:0}
 .wrap{max-width:1000px;margin:0 auto;padding:0 18px}
 button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
@@ -31,10 +31,10 @@ header h1{font-size:clamp(28px,6vw,44px)}
 header p{color:var(--mut);margin:10px 0 0;max-width:62ch}
 </style>
 <header class="wrap">
-<p style="font-size:14px;margin:0 0 8px"><a href="index.html" style="color:inherit">← 醫學科學動畫講解</a></p>
-<h1>克氏循環與無氧代謝</h1>
-<p>跟著碳和電子走：克氏循環把燃料拆成 CO₂，把電子裝上貨車；沒有氧氣時，細胞只能走一條又快又浪費的捷徑。點圖可以放大，雙指可以縮放。最後有一段課外補充：<a href="#keto" style="color:inherit">酮酸中毒是怎麼來的</a>。</p>
-<p class="note" style="border-left:4px solid var(--mut);padding-left:12px"><b>閱讀前請注意：</b>適用讀者：醫療人員與想了解醫學科學的成人。內容是知識講解，不能代替診斷、治療或用藥建議；身體不舒服請就醫。診斷數字於 2026-12-26 依 2024 年成人高血糖危象共識報告核對。</p>
+<p style="font-size:14px;margin:0 0 8px"><a href="index.html" style="color:inherit">← Medical Science, Animated</a></p>
+<h1>The Krebs Cycle, Anaerobic Metabolism, and Ketoacidosis</h1>
+<p>Follow the carbons and the electrons. The Krebs cycle breaks fuel down to CO₂ and loads the electrons onto trucks. Without oxygen, the cell is left with a shortcut that is fast but wasteful. Tap a figure to enlarge it, and pinch to zoom. The last part explains <a href="#keto" style="color:inherit">how ketoacidosis happens</a>.</p>
+<p class="note" style="border-left:4px solid var(--mut);padding-left:12px"><b>Before you read:</b> Written for health professionals and for adults who want to understand medical science. This is educational content. It is not a substitute for diagnosis, treatment, or medication advice. If you feel unwell, seek medical care. Diagnostic values were checked on December 26, 2026 against the 2024 consensus report on hyperglycemic crises in adults with diabetes.</p>
 </header>
 
 <style>
@@ -58,11 +58,11 @@ section>.wrap>p{margin:0 0 14px;max-width:66ch}
 </style>
 
 <section id="k"><div class="wrap">
-<h2>克氏循環：一圈拆掉 2 個碳，裝滿 4 台電子貨車</h2>
-<p>2 碳的乙醯 CoA 接上 4 碳的草醯乙酸，繞一圈拆掉兩個碳變成 CO₂，沿路把高能量電子裝上 NADH 和 FADH₂，最後草醯乙酸回到原位，等下一個乙醯 CoA。位置在粒線體基質。</p>
+<h2>The Krebs cycle: each turn removes 2 carbons and fills 4 electron trucks</h2>
+<p>Acetyl-CoA (2 carbons) joins oxaloacetate (4 carbons). Over one turn, two carbons leave as CO₂, and high-energy electrons are loaded onto NADH and FADH₂. Oxaloacetate is then back where it started, ready for the next acetyl-CoA. All of this happens in the mitochondrial matrix.</p>
 <div class="fig">
-<div class="box"><svg id="s1" viewBox="0 0 420 430" role="img" aria-label="克氏循環八個步驟的環狀動畫"></svg></div>
-<div class="ctl"><button id="p1">暫停</button><button id="b1">上一步</button><button id="n1">下一步</button><button class="zoomb">放大查看</button></div>
+<div class="box"><svg id="s1" viewBox="0 0 420 430" role="img" aria-label="Circular animation of the eight steps of the Krebs cycle"></svg></div>
+<div class="ctl"><button id="p1">Pause</button><button id="b1">Previous</button><button id="n1">Next</button><button class="zoomb">Enlarge</button></div>
 </div>
 <div class="panel">
 <div class="k" id="k1"></div>
@@ -89,29 +89,29 @@ th{font-weight:800;background:var(--band)}
 </style>
 
 <section id="a"><div class="wrap">
-<h2>有氧與無氧：同一顆葡萄糖，差了約 15 倍</h2>
-<p>前半段的糖解作用在細胞質，不需要氧氣，一顆葡萄糖拆成兩個丙酮酸，賺 2 個 ATP。之後看有沒有氧氣：有氧就進粒線體跑克氏循環和電子傳遞鏈；沒有氧，丙酮酸就變成乳酸，目的是把 NAD⁺ 換回來，讓糖解能繼續轉。</p>
+<h2>With and without oxygen: same glucose, about a 15-fold difference</h2>
+<p>The first half, glycolysis, takes place in the cytosol and needs no oxygen. One glucose is split into two pyruvates, for a gain of 2 ATP. What happens next depends on oxygen. With oxygen, pyruvate enters the mitochondria for the Krebs cycle and electron transport. Without it, pyruvate becomes lactate, which regenerates NAD⁺ so that glycolysis can keep running.</p>
 <div class="fig">
-<div class="box"><svg id="s2" viewBox="0 0 420 380" role="img" aria-label="有氧與無氧代謝路徑對照動畫"></svg></div>
-<div class="ctl"><button id="o2" class="on">有氧氣</button><button id="no2">沒有氧氣</button><button id="p2">暫停</button><button class="zoomb">放大查看</button></div>
+<div class="box"><svg id="s2" viewBox="0 0 420 380" role="img" aria-label="Animation comparing the aerobic and anaerobic pathways"></svg></div>
+<div class="ctl"><button id="o2" class="on">With oxygen</button><button id="no2">Without oxygen</button><button id="p2">Pause</button><button class="zoomb">Enlarge</button></div>
 <div style="margin-top:10px;font-size:15px" id="st2"></div>
 </div>
 <div class="big">
-<div>有氧：每顆葡萄糖<b style="color:var(--ac)">約 30–32 ATP</b><div class="bar"><i style="width:100%;background:var(--ac)"></i></div></div>
-<div>無氧：每顆葡萄糖<b style="color:var(--lac)">2 ATP</b><div class="bar"><i style="width:6.5%;background:var(--lac)"></i></div></div>
+<div>Aerobic, per glucose<b style="color:var(--ac)">about 30–32 ATP</b><div class="bar"><i style="width:100%;background:var(--ac)"></i></div></div>
+<div>Anaerobic, per glucose<b style="color:var(--lac)">2 ATP</b><div class="bar"><i style="width:6.5%;background:var(--lac)"></i></div></div>
 </div>
 <table class="stack">
-<thead><tr><th>項目</th><th>有氧代謝</th><th>無氧代謝</th></tr></thead>
+<thead><tr><th>Feature</th><th>Aerobic</th><th>Anaerobic</th></tr></thead>
 <tbody>
-<tr><td>場所</td><td>細胞質（糖解）＋粒線體</td><td>只有細胞質</td></tr>
-<tr><td>需要氧氣</td><td>需要，最後一站由氧接走電子</td><td>不需要</td></tr>
-<tr><td>終產物</td><td>CO₂ 和水</td><td>乳酸</td></tr>
-<tr><td>ATP</td><td>約 30–32 個</td><td>2 個</td></tr>
-<tr><td>速度</td><td>慢，但效率高</td><td>快，可短時間大量供能</td></tr>
-<tr><td>NAD⁺ 怎麼回收</td><td>NADH 把電子交給電子傳遞鏈</td><td>NADH 把電子交給丙酮酸，變成乳酸</td></tr>
-<tr><td>例子</td><td>平常的心肌、休息中的肌肉</td><td>短跑衝刺、紅血球（沒有粒線體）、休克時的組織</td></tr>
+<tr><td>Where</td><td>Cytosol (glycolysis) and mitochondria</td><td>Cytosol only</td></tr>
+<tr><td>Needs oxygen</td><td>Yes, oxygen accepts the electrons at the last stop</td><td>No</td></tr>
+<tr><td>End products</td><td>CO₂ and water</td><td>Lactate</td></tr>
+<tr><td>ATP</td><td>About 30–32</td><td>2</td></tr>
+<tr><td>Speed</td><td>Slower, but efficient</td><td>Fast, for short bursts of energy</td></tr>
+<tr><td>How NAD⁺ is recycled</td><td>NADH hands its electrons to the electron transport chain</td><td>NADH hands its electrons to pyruvate, which becomes lactate</td></tr>
+<tr><td>Examples</td><td>Heart muscle under normal conditions, resting muscle</td><td>Sprinting, red blood cells (no mitochondria), tissues in shock</td></tr>
 </tbody></table>
-<p class="note">臨床上，休克或嚴重缺氧時組織被迫走無氧路線，乳酸就會上升。肝臟可以把乳酸再做回葡萄糖（Cori 循環），但要消耗 ATP。ATP 數字是常用的估計值，舊課本常寫 36–38。</p>
+<p class="note">Clinically, shock or severe hypoxia forces tissues onto the anaerobic route, and lactate rises. The liver can turn lactate back into glucose (the Cori cycle), at a cost in ATP. The ATP yields are commonly used estimates; older textbooks often give 36–38.</p>
 </div></section>
 
 <style>
@@ -126,196 +126,196 @@ th{font-weight:800;background:var(--band)}
 </style>
 
 <section id="keto"><div class="wrap">
-<h2>課外補充：酮酸中毒是怎麼來的？</h2>
-<p class="note"><b>先說明：</b>這一段是知識講解，不能代替診斷、治療或用藥建議。懷疑酮酸中毒是急症，請立刻就醫。</p>
-<p><b>一句話：沒有胰島素管著，脂肪拆太多、爐子燒不完，多的變成酸性的酮體，多到血液中和不了。</b></p>
-<p>把肝臟想成一座燒柴的爐子，先認識五個角色：</p>
+<h2>Going further: how does ketoacidosis happen?</h2>
+<p class="note"><b>Before you read:</b> this section is for education. It is not a substitute for diagnosis, treatment, or medication advice. Suspected ketoacidosis is an emergency: seek medical care immediately.</p>
+<p><b>In one sentence: without insulin in control, too much fat is broken down for the stove to burn, and the excess becomes acidic ketone bodies, more than the blood can neutralize.</b></p>
+<p>Think of the liver as a house with a wood stove. Here are the five characters:</p>
 <table class="stack">
-<thead><tr><th>名詞</th><th>想成</th></tr></thead>
+<thead><tr><th>Term</th><th>Think of it as</th></tr></thead>
 <tbody>
-<tr><td>脂肪</td><td>倉庫裡的木柴</td></tr>
-<tr><td>胰島素</td><td>倉庫管理員，平常把門關著，不讓木柴一直搬出來</td></tr>
-<tr><td>乙醯 CoA</td><td>劈好的小柴塊，可以直接燒</td></tr>
-<tr><td>克氏循環</td><td>肝臟裡的爐子</td></tr>
-<tr><td>草醯乙酸</td><td>爐子的入場券，每塊柴要配一張才能進爐（<a href="#ticket" style="color:inherit">為什麼重要</a>）</td></tr>
+<tr><td>Fat</td><td>Logs in the woodshed</td></tr>
+<tr><td>Insulin</td><td>The gatekeeper, who normally keeps the shed door shut so that logs do not keep pouring out</td></tr>
+<tr><td>Acetyl-CoA</td><td>Kindling: small split pieces, ready to burn</td></tr>
+<tr><td>Krebs cycle</td><td>The stove inside the liver</td></tr>
+<tr><td>Oxaloacetate</td><td>The entry ticket: each piece of kindling needs one to get into the stove (<a href="#ticket" style="color:inherit">why it matters</a>)</td></tr>
 </tbody></table>
 <ul class="steps">
-<li><b>1. 管理員不在</b>：胰島素不足，倉庫門大開，大量脂肪（脂肪酸）被送進肝臟。</li>
-<li><b>2. 柴塊堆滿</b>：脂肪酸在肝臟裡變成很多乙醯 CoA，等著進爐。</li>
-<li><b>3. 入場券變少</b>：缺少胰島素，肌肉和脂肪細胞不容易用到血糖，肝臟又收到「糖不夠」的訊號，拚命做葡萄糖。做葡萄糖會用掉草醯乙酸，也就是入場券。</li>
-<li><b>4. 柴塊改道</b>：柴太多、券太少，進不了爐的乙醯 CoA 就兩個接成一個，變成<b>酮體</b>，送到血液，給腦和肌肉當燃料。</li>
-<li><b>5. 血液變酸</b>：酮體是酸性的。少量時，血液裡的「海綿」（HCO₃⁻，也就是緩衝）吸得掉；太多時海綿吸滿了，血液就變酸，這就是<b>酮酸中毒</b>。</li>
+<li><b>1. The gatekeeper is gone.</b> With too little insulin, the shed door swings open and a flood of fat (as fatty acids) reaches the liver.</li>
+<li><b>2. Kindling piles up.</b> In the liver, the fatty acids become a large amount of acetyl-CoA, waiting to enter the stove.</li>
+<li><b>3. Tickets run short.</b> Without insulin, muscle and fat cells have trouble using blood glucose, while the liver receives a “not enough sugar” signal and makes glucose as fast as it can. Making glucose uses up oxaloacetate, the ticket.</li>
+<li><b>4. The kindling is rerouted.</b> There is too much kindling and too few tickets. Acetyl-CoA that cannot enter the stove is joined in pairs to form <b>ketone bodies</b>, which go into the blood as fuel for the brain and muscles.</li>
+<li><b>5. The blood turns acidic.</b> Ketone bodies are acidic. A small amount is soaked up by the “sponge” in the blood (HCO₃⁻, the buffer). When there is too much, the sponge is full and the blood becomes acidic. That is <b>ketoacidosis</b>.</li>
 </ul>
-<p>下面的動畫就是這五步，按按鈕看管理員在不在有什麼差別。</p>
+<p>The animation below shows these five steps. Use the buttons to see what changes when the gatekeeper is there, half there, or gone.</p>
 <div class="fig">
-<div class="box"><svg id="s3" viewBox="0 0 420 440" role="img" aria-label="脂肪酸進入肝臟變成乙醯 CoA，再分流到克氏循環或酮體的動畫，可切換三種胰島素狀態"></svg></div>
-<div class="ctl"><button id="kf" class="on">胰島素足夠</button><button id="ks">餓了幾天</button><button id="kd">嚴重缺胰島素</button><button id="p3">暫停</button><button class="zoomb">放大查看</button></div>
+<div class="box"><svg id="s3" viewBox="0 0 420 440" role="img" aria-label="Animation of fatty acids entering the liver, becoming acetyl-CoA, and going to the Krebs cycle or to ketone bodies, with three insulin states to choose from"></svg></div>
+<div class="ctl"><button id="kf" class="on">Enough insulin</button><button id="ks">Fasting for days</button><button id="kd">Severe insulin deficiency</button><button id="p3">Pause</button><button class="zoomb">Enlarge</button></div>
 <div class="say" id="st3"></div>
 </div>
-<p class="note">試試看：先按「嚴重缺胰島素」等酮體堆滿，再按「胰島素足夠」，看血液怎麼恢復。點的數量和速度都是示意，不是實際比例。</p>
+<p class="note">Try this: choose “Severe insulin deficiency” and wait for the ketone bodies to build up, then choose “Enough insulin” and watch the blood recover. The number and speed of the dots are illustrative, not to scale.</p>
 
-<h3 class="sub" id="ticket">入場券（草醯乙酸）為什麼這麼重要？</h3>
-<p><b>一句話：小柴塊自己進不了爐，一定要先接在草醯乙酸上；而且這張券，脂肪補不回來。</b></p>
+<h3 class="sub" id="ticket">Why does the ticket (oxaloacetate) matter so much?</h3>
+<p><b>In one sentence: kindling cannot enter the stove on its own, it must first be attached to oxaloacetate, and fat cannot replace a lost ticket.</b></p>
 <ul class="steps">
-<li><b>1. 沒有券，第一步就卡住</b>：乙醯 CoA 帶著 2 個碳，克氏循環的第一步，就是把它接到 4 個碳的草醯乙酸上，變成 6 個碳的檸檬酸。少了草醯乙酸，後面 7 步都不會發生。</li>
-<li><b>2. 券用完會還你</b>：轉一圈放出 2 個碳（變成 CO₂），剩下 4 個碳，又變回草醯乙酸。所以平常只要少少幾張，就能一直重複用。</li>
-<li><b>3. 怕的是被拿走</b>：肝臟做葡萄糖時，草醯乙酸會離開爐子，拿去做成糖，不會再還回來（<a href="#makesugar" style="color:inherit">為什麼要做糖</a>）。</li>
-<li><b>4. 脂肪補不了券</b>：脂肪酸拆成的乙醯 CoA，進來 2 個碳、出去 2 個碳，券一張也沒有變多。新的券主要靠糖（<a href="#pyruvate" style="color:inherit">丙酮酸</a>）來做，部分胺基酸也可以。缺胰島素時，新做的券又多半被拿去做葡萄糖。</li>
+<li><b>1. No ticket, no first step.</b> Acetyl-CoA carries 2 carbons. The first step of the Krebs cycle attaches them to oxaloacetate (4 carbons) to make citrate (6 carbons). Without oxaloacetate, none of the other 7 steps can follow.</li>
+<li><b>2. The ticket comes back after use.</b> One turn releases 2 carbons (as CO₂). The 4 that remain become oxaloacetate again. So a handful of tickets can normally be reused over and over.</li>
+<li><b>3. The danger is losing it.</b> When the liver makes glucose, oxaloacetate leaves the stove to be turned into sugar, and it does not come back (<a href="#makesugar" style="color:inherit">why the liver makes glucose</a>).</li>
+<li><b>4. Fat cannot make new tickets.</b> Acetyl-CoA from fatty acids brings 2 carbons in, and 2 carbons go out, so there is no net gain of tickets. New tickets come mainly from sugar (through <a href="#pyruvate" style="color:inherit">pyruvate</a>), and some amino acids can help. When insulin is lacking, most new tickets are also taken to make glucose.</li>
 </ul>
-<p>所以會出現很矛盾的情況：<b>柴堆得滿滿的，爐子卻燒不快。</b>生化課有一句老話「脂肪要在糖的火焰裡燃燒」，說的就是這件事。</p>
+<p>The result is a paradox: <b>the kindling is piled high, yet the stove cannot burn it fast enough.</b> An old biochemistry saying puts it this way: “Fats burn in the flame of carbohydrates.”</p>
 <div class="fig">
-<div class="box"><svg id="s5" viewBox="0 0 420 322" role="img" aria-label="草醯乙酸入場券的動畫：4 個碳加 2 個碳變 6 個碳，放出 2 個 CO₂ 後變回草醯乙酸；可切換成券被拿去做葡萄糖"></svg></div>
-<div class="ctl"><button id="ra" class="on">券用完會還</button><button id="rb">券被拿去做糖</button><button id="p5">暫停</button><button class="zoomb">放大查看</button></div>
+<div class="box"><svg id="s5" viewBox="0 0 420 322" role="img" aria-label="Animation of the oxaloacetate ticket: 4 carbons plus 2 carbons make 6, and after 2 CO₂ leave, oxaloacetate is back; can be switched to show tickets being taken to make glucose"></svg></div>
+<div class="ctl"><button id="ra" class="on">Ticket is returned</button><button id="rb">Ticket is taken for glucose</button><button id="p5">Pause</button><button class="zoomb">Enlarge</button></div>
 <div class="say" id="st5"></div>
 </div>
-<p class="note">一個小圓點是一個碳：紫色 4 個是草醯乙酸，橘色 2 個是乙醯 CoA。圖只算碳的數目，沒有追蹤是哪一個碳離開。券歸零是誇張的畫法，真正的細胞裡是「不夠用」，不會完全沒有。</p>
+<p class="note">Each small dot is one carbon: 4 purple dots are oxaloacetate, and 2 orange dots are acetyl-CoA. The figure only counts carbons; it does not track which carbon leaves. Tickets dropping to zero is an exaggeration. In a real cell there are too few, not none.</p>
 
-<h3 class="sub" id="fatsugar">脂肪和葡萄糖差在哪裡？為什麼都能進克氏循環？</h3>
-<p><b>一句話：兩種木頭長得不一樣，但都能劈成同一種小柴塊（乙醯 CoA），爐子只認柴塊，不管它從哪來。</b></p>
-<p>兩者都是由碳、氫、氧組成的燃料。身體先用不同的工具把它們拆開：葡萄糖走糖解，脂肪酸走 β-氧化（每次剪下 2 個碳）。拆到最後，得到的乙醯 CoA 一模一樣。</p>
+<h3 class="sub" id="fatsugar">How do fat and glucose differ, and why can both enter the Krebs cycle?</h3>
+<p><b>In one sentence: the two kinds of wood look different, but both can be split into the same kindling (acetyl-CoA), and the stove does not care where the kindling came from.</b></p>
+<p>Both are fuels made of carbon, hydrogen, and oxygen. The body takes them apart with different tools: glycolysis for glucose, and β-oxidation for fatty acids (cutting off 2 carbons at a time). The acetyl-CoA at the end is identical.</p>
 <div class="fig">
-<div class="box"><svg id="s9" viewBox="0 0 420 330" role="img" aria-label="葡萄糖和脂肪酸拆成相同的乙醯 CoA，再進入克氏循環的動畫"></svg></div>
-<div class="ctl"><button id="p9">暫停</button><button class="zoomb">放大查看</button></div>
+<div class="box"><svg id="s9" viewBox="0 0 420 330" role="img" aria-label="Animation of glucose and a fatty acid being broken into the same acetyl-CoA, which then enters the Krebs cycle"></svg></div>
+<div class="ctl"><button id="p9">Pause</button><button class="zoomb">Enlarge</button></div>
 </div>
 <table class="stack">
-<thead><tr><th>比一比</th><th>葡萄糖</th><th>脂肪酸</th></tr></thead>
+<thead><tr><th>Compare</th><th>Glucose</th><th>Fatty acids</th></tr></thead>
 <tbody>
-<tr><td>大小</td><td>6 個碳</td><td>一長串碳，常見 16 或 18 個</td></tr>
-<tr><td>能拆成幾塊柴</td><td>2 塊（另外 2 個碳變成 CO₂）</td><td>16 個碳可以拆成 8 塊</td></tr>
-<tr><td>每公克的能量</td><td>約 4 大卡</td><td>約 9 大卡（脂肪），適合長期儲存</td></tr>
-<tr><td>缺氧時能用嗎</td><td>可以，靠糖解先撐一下</td><td>不行，一定要有氧氣</td></tr>
-<tr><td>腦能直接用嗎</td><td>可以，是主要燃料</td><td>幾乎不行，要先由肝臟做成酮體</td></tr>
-<tr><td>能補入場券嗎</td><td><b>可以</b>，經過丙酮酸</td><td><b>不行</b>，只有柴</td></tr>
+<tr><td>Size</td><td>6 carbons</td><td>A long chain, commonly 16 or 18 carbons</td></tr>
+<tr><td>Pieces of kindling</td><td>2 (the other 2 carbons become CO₂)</td><td>8 from a 16-carbon chain</td></tr>
+<tr><td>Energy per gram</td><td>About 4 kcal</td><td>About 9 kcal (as fat), well suited to long-term storage</td></tr>
+<tr><td>Usable without oxygen?</td><td>Yes, glycolysis can cover a short gap</td><td>No, oxygen is required</td></tr>
+<tr><td>Usable by the brain?</td><td>Yes, it is the main fuel</td><td>Hardly; the liver must first turn them into ketone bodies</td></tr>
+<tr><td>Can it make new tickets?</td><td><b>Yes</b>, through pyruvate</td><td><b>No</b>, only kindling</td></tr>
 </tbody></table>
-<p class="note">最後一列就是酮酸中毒的關鍵。補充：身體存的脂肪是「1 個甘油＋3 條脂肪酸」，其中的甘油可以拿去做糖，但只占一小部分；脂肪酸如果是奇數個碳，也有少數例外。</p>
+<p class="note">The last row is the key to ketoacidosis. Two footnotes: stored fat is 1 glycerol plus 3 fatty acids, and the glycerol can be used to make glucose, although it is only a small part. Fatty acids with an odd number of carbons are a minor exception.</p>
 
-<h3 class="sub" id="makesugar">克氏循環不是用來消化葡萄糖的嗎？為什麼反過來做糖？</h3>
-<p><b>一句話：肝臟有時「燒糖」，有時「做糖」；缺胰島素時，它以為身體在挨餓，所以拚命做糖。</b></p>
-<p>先修正一個小地方：克氏循環燒的不是葡萄糖本身，而是乙醯 CoA。葡萄糖和脂肪酸都要先拆成乙醯 CoA 才能進爐，所以沒有葡萄糖時，爐子照樣可以燒脂肪。</p>
+<h3 class="sub" id="makesugar">Isn’t the Krebs cycle for burning glucose? Why would the liver make it instead?</h3>
+<p><b>In one sentence: the liver sometimes burns glucose and sometimes makes it, and when insulin is lacking it behaves as if the body were starving, so it makes glucose nonstop.</b></p>
+<p>One small correction first: the Krebs cycle does not burn glucose itself. It burns acetyl-CoA. Both glucose and fatty acids must become acetyl-CoA before they can enter, so the stove can run on fat when there is no glucose.</p>
 <table class="stack">
-<thead><tr><th>時機</th><th>胰島素</th><th>肝臟在做什麼</th></tr></thead>
+<thead><tr><th>Situation</th><th>Insulin</th><th>What the liver is doing</th></tr></thead>
 <tbody>
-<tr><td>剛吃飽</td><td>高</td><td>用糖、存糖</td></tr>
-<tr><td>餓了很久</td><td>低</td><td>做糖，送給腦和紅血球（紅血球只能用葡萄糖）；自己改燒脂肪</td></tr>
-<tr><td>糖尿病缺胰島素</td><td>很低</td><td>也在做糖，雖然血糖已經很高，因為肝臟主要聽荷爾蒙的訊號</td></tr>
+<tr><td>After a meal</td><td>High</td><td>Using and storing glucose</td></tr>
+<tr><td>Long fast</td><td>Low</td><td>Making glucose for the brain and red blood cells (which can use only glucose), while burning fat itself</td></tr>
+<tr><td>Diabetes with insulin deficiency</td><td>Very low</td><td>Also making glucose, even though blood glucose is already high, because the liver mainly follows hormonal signals</td></tr>
 </tbody></table>
 <ul class="steps">
-<li><b>為什麼偏偏要用草醯乙酸？</b>葡萄糖拆成丙酮酸的路上，有幾步是單行道，不能直接倒著走。肝臟要把丙酮酸變回葡萄糖，得先繞路變成草醯乙酸。所以草醯乙酸站在十字路口：留在爐子裡就是入場券，離開爐子就變成做糖的原料。</li>
+<li><b>Why oxaloacetate, of all things?</b> Several steps from glucose to pyruvate are one-way streets and cannot simply run backward. To turn pyruvate back into glucose, the liver takes a detour through oxaloacetate. That puts oxaloacetate at a crossroads: inside the stove it is a ticket, and outside it is raw material for glucose.</li>
 </ul>
 
-<h3 class="sub" id="pyruvate">丙酮酸是什麼？為什麼重要？</h3>
-<p><b>一句話：丙酮酸是葡萄糖劈成兩半的產物，站在岔路口，決定糖接下來變成柴、乳酸，還是入場券。</b></p>
-<p>葡萄糖像一根大木頭（6 個碳），丙酮酸是劈成一半的木頭（3 個碳），乙醯 CoA 才是能進爐的小柴塊（2 個碳）。按下面的按鈕，看三種情況各走哪條路。</p>
+<h3 class="sub" id="pyruvate">What is pyruvate, and why does it matter?</h3>
+<p><b>In one sentence: pyruvate is what you get when glucose is split in half, and it stands at the fork where sugar becomes kindling, lactate, or a ticket.</b></p>
+<p>Glucose is like a big log (6 carbons). Pyruvate is that log split in half (3 carbons). Acetyl-CoA is the kindling that fits in the stove (2 carbons). Use the buttons to see which route is taken in three situations.</p>
 <div class="fig">
-<div class="box"><svg id="s6" viewBox="0 0 420 384" role="img" aria-label="糖和脂肪的路線圖：葡萄糖、丙酮酸、乙醯 CoA、草醯乙酸、克氏循環、乳酸、酮體，可切換三種情況"></svg></div>
-<div class="ctl"><button data-m="0" class="on">吃飽：燒糖</button><button data-m="1">缺胰島素：做糖</button><button data-m="2">肌肉缺氧</button><button id="p6">暫停</button><button class="zoomb">放大查看</button></div>
+<div class="box"><svg id="s6" viewBox="0 0 420 384" role="img" aria-label="Route map for sugar and fat: glucose, pyruvate, acetyl-CoA, oxaloacetate, Krebs cycle, lactate, and ketone bodies, with three situations to choose from"></svg></div>
+<div class="ctl"><button data-m="0" class="on">Fed: burning glucose</button><button data-m="1">No insulin: making glucose</button><button data-m="2">Muscle short of oxygen</button><button id="p6">Pause</button><button class="zoomb">Enlarge</button></div>
 <div class="say" id="st6"></div>
 </div>
 <table class="stack">
-<thead><tr><th>丙酮酸變成</th><th>碳數</th><th>什麼時候走這條</th></tr></thead>
+<thead><tr><th>Pyruvate becomes</th><th>Carbons</th><th>When</th></tr></thead>
 <tbody>
-<tr><td>乙醯 CoA（柴）</td><td>3 → 2，放出 1 個 CO₂</td><td>氧氣夠、要燒糖的時候。這是單行道，不能倒著走</td></tr>
-<tr><td>乳酸</td><td>3 → 3</td><td>缺氧或激烈運動的時候</td></tr>
-<tr><td>草醯乙酸（券）</td><td>3 → 4，接上 1 個碳</td><td>爐子缺券，或肝臟要做糖的時候</td></tr>
+<tr><td>Acetyl-CoA (kindling)</td><td>3 → 2, releasing 1 CO₂</td><td>When there is enough oxygen and glucose is being burned. This is a one-way street</td></tr>
+<tr><td>Lactate</td><td>3 → 3</td><td>When oxygen is short or exercise is intense</td></tr>
+<tr><td>Oxaloacetate (ticket)</td><td>3 → 4, adding 1 carbon</td><td>When the stove needs tickets, or the liver is making glucose</td></tr>
 </tbody></table>
-<p><b>和酮酸中毒的關係：</b>糖可以同時提供柴和券，脂肪酸只能提供柴。因為乙醯 CoA 倒不回丙酮酸，所以脂肪酸補不了券。大量燒脂肪、券又被拿去做糖時，多的柴就變成酮體。</p>
+<p><b>The link to ketoacidosis:</b> sugar can supply both kindling and tickets, but fatty acids supply only kindling. Acetyl-CoA cannot go back to pyruvate, so fatty acids cannot make new tickets. When a lot of fat is being burned and tickets are being taken to make glucose, the leftover kindling becomes ketone bodies.</p>
 
-<h3 class="sub" id="amino">胺基酸也可以進克氏循環嗎？</h3>
-<p><b>一句話：可以，但要先拿掉含氮的「胺基」，剩下的碳骨架再從不同的門進去；而且大多數胺基酸能補入場券。</b></p>
+<h3 class="sub" id="amino">Can amino acids enter the Krebs cycle too?</h3>
+<p><b>In one sentence: yes, once the nitrogen-containing amino group is removed, the carbon skeleton enters through one of several doors, and most amino acids can make new tickets.</b></p>
 <div class="fig">
-<div class="box"><svg id="s10" viewBox="0 0 420 340" role="img" aria-label="胺基酸拿掉胺基後，碳骨架從丙酮酸、乙醯 CoA 或克氏循環中途進入，胺基變成尿素排出"></svg></div>
-<div class="ctl"><button id="p10">暫停</button><button class="zoomb">放大查看</button></div>
+<div class="box"><svg id="s10" viewBox="0 0 420 340" role="img" aria-label="After the amino group is removed, the carbon skeleton enters as pyruvate, as acetyl-CoA, or partway through the Krebs cycle, and the amino group leaves as urea"></svg></div>
+<div class="ctl"><button id="p10">Pause</button><button class="zoomb">Enlarge</button></div>
 </div>
-<p class="note">紫色的路可以補入場券，橘色的路只能當柴，灰色是含氮的廢物。同一種胺基酸可能走不只一條路，圖中只舉代表例子。</p>
+<p class="note">Purple routes can make new tickets, orange routes supply only kindling, and gray is nitrogen waste. One amino acid may take more than one route; the figure shows representative examples only.</p>
 <ul class="steps">
-<li><b>1. 先拿掉胺基</b>：胺基含有氮，爐子不能燒。肝臟把它做成尿素，再從腎臟排出去。</li>
-<li><b>2. 碳骨架從不同的門進去</b>：有的變成丙酮酸，有的變成乙醯 CoA，有的直接變成克氏循環中途的成員。</li>
-<li><b>3. 大多數能補券</b>：只有白胺酸和離胺酸完全不行，它們只能變成柴，和脂肪酸一樣。</li>
+<li><b>1. The amino group comes off first.</b> It contains nitrogen, which the stove cannot burn. The liver turns it into urea, and the kidneys excrete it.</li>
+<li><b>2. The carbon skeletons use different doors.</b> Some become pyruvate, some become acetyl-CoA, and some join the Krebs cycle partway through.</li>
+<li><b>3. Most can make new tickets.</b> Only leucine and lysine cannot do so at all. Like fatty acids, they supply only kindling.</li>
 </ul>
 <table class="stack">
-<thead><tr><th>燃料</th><th>能當柴嗎</th><th>能補券、做糖嗎</th></tr></thead>
+<thead><tr><th>Fuel</th><th>Kindling?</th><th>New tickets and glucose?</th></tr></thead>
 <tbody>
-<tr><td>葡萄糖</td><td>可以</td><td>可以，經過丙酮酸</td></tr>
-<tr><td>脂肪酸</td><td>可以，而且很多</td><td>不行</td></tr>
-<tr><td>胺基酸</td><td>可以，但平常主要拿來當身體的建材</td><td>大多數可以</td></tr>
+<tr><td>Glucose</td><td>Yes</td><td>Yes, through pyruvate</td></tr>
+<tr><td>Fatty acids</td><td>Yes, and plenty of it</td><td>No</td></tr>
+<tr><td>Amino acids</td><td>Yes, but they are normally used mainly as building material</td><td>Most of them</td></tr>
 </tbody></table>
-<h4 style="font-size:17px;margin:20px 0 6px">三種燃料，三個問題</h4>
-<p>葡萄糖、脂肪酸、胺基酸都能當柴，差別在缺氧時能不能用，以及能不能補入場券。按下面的問題，看哪一條路走得通。</p>
+<h4 style="font-size:17px;margin:20px 0 6px">Three fuels, three questions</h4>
+<p>Glucose, fatty acids, and amino acids can all serve as kindling. They differ in whether they work without oxygen and whether they can make new tickets. Choose a question to see which routes are open.</p>
 <div class="fig">
-<div class="box"><svg id="s12" viewBox="0 0 420 244" role="img" aria-label="葡萄糖、脂肪酸、胺基酸三種燃料，比較能不能當柴、缺氧時能不能用、能不能補入場券"></svg></div>
-<div class="ctl"><button data-q="0" class="on">能當柴嗎？</button><button data-q="1">缺氧時能用嗎？</button><button data-q="2">能補入場券嗎？</button><button id="p12">暫停</button><button class="zoomb">放大查看</button></div>
+<div class="box"><svg id="s12" viewBox="0 0 420 244" role="img" aria-label="Glucose, fatty acids, and amino acids compared: can they be kindling, can they be used without oxygen, and can they make new tickets"></svg></div>
+<div class="ctl"><button data-q="0" class="on">Can it be kindling?</button><button data-q="1">Usable without oxygen?</button><button data-q="2">Can it make tickets?</button><button id="p12">Pause</button><button class="zoomb">Enlarge</button></div>
 <div style="margin-top:10px;font-size:15px;min-height:4.9em" id="q12"></div>
 </div>
-<h4 style="font-size:17px;margin:20px 0 6px">為什麼嚴重缺胰島素會變瘦？</h4>
-<p>胰島素平常也管著肌肉：讓葡萄糖進得去，也讓蛋白質不要被拆太多。胰島素嚴重不足時，肌肉吃不到糖，自己的蛋白質還被拆成胺基酸，送到肝臟做糖。</p>
+<h4 style="font-size:17px;margin:20px 0 6px">Why does severe insulin deficiency cause weight loss?</h4>
+<p>Insulin also looks after muscle: it lets glucose in and keeps protein breakdown in check. In severe insulin deficiency, muscle is short of glucose, and its own protein is broken down into amino acids that go to the liver to make more glucose.</p>
 <div class="fig">
-<div class="box"><svg id="s11" viewBox="0 0 420 316" role="img" aria-label="缺胰島素時，肌肉蛋白質拆成胺基酸，送到肝臟做成葡萄糖和尿素，血糖上升、肌肉變小"></svg></div>
-<div class="ctl"><button data-w="0">胰島素足夠</button><button data-w="1" class="on">嚴重缺胰島素</button><button id="p11">暫停</button><button class="zoomb">放大查看</button></div>
+<div class="box"><svg id="s11" viewBox="0 0 420 316" role="img" aria-label="Without insulin, muscle protein is broken down into amino acids, which the liver turns into glucose and urea; blood glucose rises and muscle shrinks"></svg></div>
+<div class="ctl"><button data-w="0">Enough insulin</button><button data-w="1" class="on">Severe insulin deficiency</button><button id="p11">Pause</button><button class="zoomb">Enlarge</button></div>
 <div style="margin-top:10px;font-size:15px;min-height:4.9em" id="q11"></div>
 </div>
-<p class="note">變瘦不只是因為肌肉：脂肪也一直被拆，血糖太高時水分又跟著尿流失。圖中肌肉變小的速度是示意，實際上要好幾天到幾週。</p>
-<p><b>和酮酸中毒的關係：</b>嚴重缺胰島素時，肌肉的蛋白質也會被拆開，胺基酸送到肝臟做糖。所以血糖更高，人也會變瘦、沒力氣。</p>
+<p class="note">Muscle is not the only reason for the weight loss. Fat is also being broken down, and very high blood glucose draws water out in the urine. The shrinking in the figure is sped up; in reality it takes days to weeks.</p>
+<p><b>The link to ketoacidosis:</b> in severe insulin deficiency, muscle protein is broken down too, and the amino acids go to the liver to make glucose. Blood glucose climbs further, and the person loses weight and strength.</p>
 
-<h3 class="sub" id="names">丙酮酸、酮酸、丙酮：名字像，但不一樣</h3>
-<p><b>記法：丙酮酸看糖，酮體看脂肪；丙酮不是酸。</b></p>
+<h3 class="sub" id="names">Pyruvate, ketone bodies, acetone: easy to mix up</h3>
+<p><b>Memory aid: pyruvate points to sugar, ketone bodies point to fat, and acetone is not an acid.</b></p>
 <div class="fig">
-<div class="box"><svg id="s7" viewBox="0 0 420 268" role="img" aria-label="用碳的數目比較丙酮酸、酮體和丙酮怎麼來"></svg></div>
-<div class="ctl"><button id="p7">暫停</button><button class="zoomb">放大查看</button></div>
+<div class="box"><svg id="s7" viewBox="0 0 420 268" role="img" aria-label="Carbon counts showing where pyruvate, ketone bodies, and acetone come from"></svg></div>
+<div class="ctl"><button id="p7">Pause</button><button class="zoomb">Enlarge</button></div>
 </div>
 <table class="stack">
-<thead><tr><th>名字</th><th>怎麼來</th><th>堆太多會怎樣</th></tr></thead>
+<thead><tr><th>Name</th><th>Where it comes from</th><th>If too much builds up</th></tr></thead>
 <tbody>
-<tr><td>丙酮酸（3 個碳）</td><td>葡萄糖劈成一半</td><td>多半轉成乳酸，可能造成<b>乳酸中毒</b></td></tr>
-<tr><td>酮體（4 個碳）：乙醯乙酸、β-羥丁酸</td><td>兩個乙醯 CoA 接起來，主要來自脂肪</td><td><b>酮酸中毒</b></td></tr>
-<tr><td>丙酮（3 個碳）</td><td>乙醯乙酸自己分解</td><td>不是酸，從呼氣排出，有水果或去光水的味道</td></tr>
+<tr><td>Pyruvate (3 carbons)</td><td>Glucose split in half</td><td>Mostly turns into lactate, which may lead to <b>lactic acidosis</b></td></tr>
+<tr><td>Ketone bodies (4 carbons): acetoacetate, β-hydroxybutyrate</td><td>Two acetyl-CoA joined together, mainly from fat</td><td><b>Ketoacidosis</b></td></tr>
+<tr><td>Acetone (3 carbons)</td><td>Spontaneous breakdown of acetoacetate</td><td>Not an acid; it is breathed out and smells like fruit or nail polish remover</td></tr>
 </tbody></table>
 
-<h3 class="sub" id="ketoacid">「酮酸」這個詞，其實有兩種用法</h3>
-<p><b>一句話：化學看「長相」，醫學看「來源」。</b></p>
+<h3 class="sub" id="ketoacid">“Keto acid” is used in two different ways</h3>
+<p><b>In one sentence: chemistry goes by structure, medicine goes by origin.</b></p>
 <ul class="steps">
-<li><b>化學上，看分子有沒有兩個零件</b>：<b>酮基</b>是碳和氧用雙鍵相連，而且這個碳的兩邊都接著碳；<b>酸基</b>（COOH）會放出 H⁺，所以是酸。兩個零件都有，就叫酮酸。</li>
-<li><b>醫學上，重點是「酮體」造成的「酸中毒」</b>：英文 ketoacidosis 是 keto＋acidosis，所以要讀成「<b>酮｜酸中毒</b>」，不是「酮酸｜中毒」。這裡的「酮」指脂肪來的酮體。</li>
+<li><b>In chemistry, look for two parts in the molecule.</b> A <b>ketone group</b> is a carbon double-bonded to oxygen, with a carbon on each side. An <b>acid group</b> (COOH) can release H⁺, which makes the molecule an acid. A molecule with both parts is a keto acid.</li>
+<li><b>In medicine, the point is acidosis caused by ketone bodies.</b> Read the word as <b>keto + acidosis</b>, not “keto acid” + “-osis”. Here “keto” means the ketone bodies that come from fat, and pyruvate is not one of them.</li>
 </ul>
 <div class="fig">
-<div class="box"><svg id="s8" viewBox="0 0 420 372" role="img" aria-label="五個分子的結構比較：丙酮酸、草醯乙酸、乙醯乙酸是化學上的酮酸；乙醯乙酸、β-羥丁酸是酮酸中毒的主角；丙酮兩者都不是"></svg></div>
-<div class="ctl"><button data-n="0" class="on">一起看</button><button data-n="1">化學上的酮酸</button><button data-n="2">酮酸中毒的主角</button><button class="zoomb">放大查看</button></div>
+<div class="box"><svg id="s8" viewBox="0 0 420 372" role="img" aria-label="Structures of five molecules: pyruvate, oxaloacetate, and acetoacetate are keto acids in chemistry; acetoacetate and β-hydroxybutyrate cause ketoacidosis; acetone is neither"></svg></div>
+<div class="ctl"><button data-n="0" class="on">Show both</button><button data-n="1">Keto acids in chemistry</button><button data-n="2">Acids in ketoacidosis</button><button class="zoomb">Enlarge</button></div>
 <div class="say" id="st8"></div>
 </div>
-<p class="note">血液裡的酸多半已經放出 H⁺，這裡為了好認，都畫成還沒放出 H⁺ 的樣子。</p>
+<p class="note">In blood, most of these acids have already released their H⁺. They are drawn here with the H⁺ still attached so that the groups are easier to recognize.</p>
 
-<h3 class="sub">餓肚子也有酮體，為什麼通常沒事？</h3>
-<p>酮體本來是好東西：腦幾乎不能直接燒脂肪酸，餓的時候要靠酮體。差別在倉庫管理員還在不在。</p>
+<h3 class="sub">Fasting also produces ketone bodies. Why is it usually harmless?</h3>
+<p>Ketone bodies are useful. The brain can hardly burn fatty acids directly, so during a fast it relies on ketone bodies. The difference is whether the gatekeeper is still there.</p>
 <ul class="steps">
-<li><b>飢餓性酮症（生理）</b>：胰島素降低，但沒有歸零。管理員還在，只是把門開了一條縫。餓 5–7 天時 β-羥丁酸約 2.5–4.5 mmol/L，做多少大致用多少，血液 pH 通常維持正常。</li>
-<li><b>酮酸中毒（病理）</b>：管理員幾乎不在，升糖素、腎上腺素和皮質醇又一直催著搬柴，製造量遠超過用量。</li>
+<li><b>Fasting ketosis (physiological).</b> Insulin falls but does not reach zero. The gatekeeper is still there and has only left the door ajar. After 5–7 days without food, β-hydroxybutyrate is about 2.5–4.5 mmol/L. Production roughly matches use, and blood pH usually stays normal.</li>
+<li><b>Ketoacidosis (pathological).</b> The gatekeeper is almost gone, while glucagon, epinephrine, and cortisol keep calling for more wood. Production far exceeds use.</li>
 </ul>
 
-<h3 class="sub">「酸」是從哪一步來的？</h3>
+<h3 class="sub">Where does the acid come from?</h3>
 <ul class="steps">
-<li><b>1. 放出 H⁺</b>：乙醯乙酸和 β-羥丁酸都是酸，在血液裡幾乎完全解離，每一個都放出一個 H⁺。</li>
-<li><b>2. 緩衝被吃掉</b>：碳酸氫根（HCO₃⁻）接住 H⁺，變成 CO₂ 和水。HCO₃⁻ 下降，留下酮酸根，陰離子間隙就變大。</li>
-<li><b>3. 用力呼吸</b>：身體靠又深又快的呼吸（Kussmaul 呼吸）排掉 CO₂。乙醯乙酸還會自己分解成丙酮，從呼氣排出，聞起來像水果或去光水。</li>
+<li><b>1. H⁺ is released.</b> Acetoacetic acid and β-hydroxybutyric acid are almost fully dissociated in blood, and each molecule gives up one H⁺.</li>
+<li><b>2. The buffer is used up.</b> Bicarbonate (HCO₃⁻) picks up H⁺ and becomes CO₂ and water. HCO₃⁻ falls, the ketoacid anions stay behind, and the anion gap widens.</li>
+<li><b>3. Breathing deepens.</b> Deep, rapid breathing (Kussmaul breathing) blows off CO₂. Acetoacetate also breaks down spontaneously into acetone, which is breathed out and smells like fruit or nail polish remover.</li>
 </ul>
 
-<h3 class="sub">四種起因，走進同一條路</h3>
-<p>按下面的按鈕，看每一種是從哪裡推倒第一張骨牌。</p>
+<h3 class="sub">Four causes, one pathway</h3>
+<p>Use the buttons to see where each cause tips the first domino.</p>
 <div class="fig">
-<div class="box"><svg id="s4" viewBox="0 0 420 372" role="img" aria-label="四種酮酸中毒成因的因果鏈"></svg></div>
-<div class="ctl"><button data-c="0" class="on">糖尿病（DKA）</button><button data-c="1">SGLT2 抑制劑</button><button data-c="2">飢餓</button><button data-c="3">酒精</button><button id="p4">暫停</button><button class="zoomb">放大查看</button></div>
+<div class="box"><svg id="s4" viewBox="0 0 420 372" role="img" aria-label="Chain of cause and effect for four causes of ketoacidosis"></svg></div>
+<div class="ctl"><button data-c="0" class="on">Diabetes (DKA)</button><button data-c="1">SGLT2 inhibitors</button><button data-c="2">Starvation</button><button data-c="3">Alcohol</button><button id="p4">Pause</button><button class="zoomb">Enlarge</button></div>
 <div class="say" id="st4"></div>
 </div>
 <table class="stack">
-<thead><tr><th>類型</th><th>胰島素為什麼不夠</th><th>血糖</th><th>容易忽略的地方</th></tr></thead>
+<thead><tr><th>Type</th><th>Why insulin falls short</th><th>Blood glucose</th><th>Easy to miss</th></tr></thead>
 <tbody>
-<tr><td>糖尿病酮酸中毒（DKA）</td><td>第 1 型初發、漏打胰島素，或感染等壓力讓需求暴增</td><td>多半很高，但約一成低於 200 mg/dL</td><td>高血糖利尿造成脫水，壓力荷爾蒙再上升，越滾越快</td></tr>
-<tr><td>SGLT2 抑制劑相關（euDKA）</td><td>糖從尿排掉，血糖降低，胰島素分泌或劑量跟著減少；升糖素相對變多</td><td>可以低於 200 mg/dL</td><td>血糖不高，容易漏診；腎臟回收酮體增加，尿酮可能偽陰性</td></tr>
-<tr><td>飢餓</td><td>長時間沒吃，血糖低，胰島素降低</td><td>正常或偏低</td><td>多半只到酮症；懷孕後期或合併重病時，可以變成真正的酸中毒</td></tr>
-<tr><td>酒精</td><td>大量喝酒後又吐又沒吃，肝醣用完，加上脫水的壓力反應</td><td>通常偏低或正常，偶爾偏高</td><td>代謝酒精產生大量 NADH，酮體偏向 β-羥丁酸，尿酮試紙會低估；常合併乳酸上升</td></tr>
+<tr><td>Diabetic ketoacidosis (DKA)</td><td>New-onset type 1 diabetes, missed insulin, or a surge in demand from stress such as infection</td><td>Usually very high, but below 200 mg/dL in about 10% of cases</td><td>Osmotic diuresis causes dehydration, which raises stress hormones further, so it accelerates</td></tr>
+<tr><td>SGLT2 inhibitor–associated (euglycemic DKA)</td><td>Glucose is lost in the urine, blood glucose falls, and insulin secretion or dose falls with it; glucagon becomes relatively high</td><td>Can be below 200 mg/dL</td><td>Easily missed because glucose is not high; the kidneys reabsorb more ketones, so urine ketones may be falsely negative</td></tr>
+<tr><td>Starvation</td><td>A long time without food lowers blood glucose and insulin</td><td>Normal or low</td><td>Usually stops at ketosis; in late pregnancy or serious illness it can become true acidosis</td></tr>
+<tr><td>Alcohol</td><td>Heavy drinking followed by vomiting and not eating; glycogen runs out, with a stress response to dehydration</td><td>Usually low or normal, occasionally high</td><td>Alcohol metabolism generates a lot of NADH, which shifts ketones toward β-hydroxybutyrate, so urine strips underestimate them; lactate is often raised too</td></tr>
 </tbody></table>
-<p class="note"><b>為什麼尿酮試紙會低估？</b>試紙測的是乙醯乙酸，測不到 DKA 的主角 β-羥丁酸。到了恢復期，β-羥丁酸會轉回乙醯乙酸，試紙反而可能高估。所以 2024 年共識建議直接測血中 β-羥丁酸。成人 DKA 的診斷要同時符合三項：血糖 ≥ 200 mg/dL 或有糖尿病史；β-羥丁酸 ≥ 3.0 mmol/L 或尿酮 2+ 以上；pH &lt; 7.3 和／或 HCO₃⁻ &lt; 18 mmol/L。</p>
-<p class="note"><b>為什麼治療一定要有胰島素？</b>DKA 要補胰島素，不只是為了降血糖，更是為了關上倉庫門、停止做酮體。血糖不高的 euDKA 也一樣，所以要同時給葡萄糖。<b>但給胰島素前要先看血鉀：</b>胰島素會把鉀推進細胞，血鉀低於 3.5 mmol/L 時，要先補鉀、延後給胰島素，以免出現致命的心律不整或呼吸肌無力。</p>
-<p class="note">「入場券不夠」是幫助理解的簡化說法。實際上脂肪酸湧入太快、NADH 太多，也都會讓克氏循環消化不了。這一段是知識補充，不能代替診斷或治療指引。</p>
-<p class="src">參考：<a href="https://doi.org/10.1016/j.jbc.2022.102648" target="_blank" rel="noopener">肝臟丙酮酸羧化酶研究 2022</a>（草醯乙酸的補充）· <a href="https://bio.libretexts.org/Bookshelves/Biochemistry/Book:_Biochemistry_Free_For_All_(Ahern_Rajagopal_and_Tan)/06:_Metabolism/6.02:_Citric_Acid_Cycle__Related_Pathways" target="_blank" rel="noopener">LibreTexts：檸檬酸循環</a>（動物不能用乙醯 CoA 淨生成葡萄糖）· <a href="https://www.ncbi.nlm.nih.gov/books/NBK541119/" target="_blank" rel="noopener">StatPearls：糖質新生</a>（肝臟怎麼做糖）· <a href="https://www.ncbi.nlm.nih.gov/books/NBK556047/" target="_blank" rel="noopener">StatPearls：蛋白質分解</a>（胺基酸的入口）· <a href="https://doi.org/10.1007/s00125-024-06183-8" target="_blank" rel="noopener">2024 成人高血糖危象共識報告</a>（致病機轉、診斷標準、euDKA、檢驗）· <a href="https://doi.org/10.3390/ijms17122093" target="_blank" rel="noopener">Grabacka 2016</a>（酮體生成與調控）· <a href="https://doi.org/10.3390/jpm14070665" target="_blank" rel="noopener">Koceva 2024</a>（SGLT2 抑制劑機轉）· <a href="https://doi.org/10.2337/diab.24.1.10" target="_blank" rel="noopener">Grey 1975</a>（飢餓時的酮體濃度）· <a href="https://doi.org/10.1002/ccr3.73377" target="_blank" rel="noopener">酒精性酮酸中毒病例報告 2026</a>（NADH 與飢餓）· <a href="https://doi.org/10.1210/jcemcr/luae145" target="_blank" rel="noopener">懷孕期飢餓性酮酸中毒 2024</a></p>
+<p class="note"><b>Why do urine ketone strips underestimate?</b> The strips detect acetoacetate, not β-hydroxybutyrate, the main ketoacid in DKA. During recovery, β-hydroxybutyrate is converted back to acetoacetate, so the strips may instead overestimate. The 2024 consensus report therefore recommends measuring β-hydroxybutyrate in blood. In adults, a diagnosis of DKA requires all three of the following: glucose ≥ 200 mg/dL (11.1 mmol/L) or a history of diabetes; β-hydroxybutyrate ≥ 3.0 mmol/L or urine ketones 2+ or greater; and pH &lt; 7.3 and/or HCO₃⁻ &lt; 18 mmol/L.</p>
+<p class="note"><b>Why is insulin essential in treating DKA?</b> Insulin does more than lower glucose: it shuts the shed door and stops ketone production. The same is true of euglycemic DKA, where glucose is not high, so glucose is given along with the insulin. <b>Check potassium before giving insulin:</b> insulin drives potassium into cells. If serum potassium is below 3.5 mmol/L, potassium is replaced first and insulin is delayed, to avoid life-threatening arrhythmias and respiratory muscle weakness.</p>
+<p class="note">“Too few tickets” is a simplification to aid understanding. In reality, a rapid influx of fatty acids and an excess of NADH also overwhelm the Krebs cycle. This section is background knowledge and does not replace diagnostic or treatment guidelines.</p>
+<p class="src">References:<a href="https://doi.org/10.1016/j.jbc.2022.102648" target="_blank" rel="noopener">Hepatic pyruvate carboxylase study, 2022</a> (replenishing oxaloacetate)· <a href="https://bio.libretexts.org/Bookshelves/Biochemistry/Book:_Biochemistry_Free_For_All_(Ahern_Rajagopal_and_Tan)/06:_Metabolism/6.02:_Citric_Acid_Cycle__Related_Pathways" target="_blank" rel="noopener">LibreTexts: Citric Acid Cycle</a> (animals cannot make net glucose from acetyl-CoA)· <a href="https://www.ncbi.nlm.nih.gov/books/NBK541119/" target="_blank" rel="noopener">StatPearls: Gluconeogenesis</a> (how the liver makes glucose)· <a href="https://www.ncbi.nlm.nih.gov/books/NBK556047/" target="_blank" rel="noopener">StatPearls: Protein Catabolism</a> (where amino acids enter)· <a href="https://doi.org/10.1007/s00125-024-06183-8" target="_blank" rel="noopener">Hyperglycemic crises in adults with diabetes: 2024 consensus report</a> (mechanism, diagnostic criteria, euglycemic DKA, testing, potassium)· <a href="https://doi.org/10.3390/ijms17122093" target="_blank" rel="noopener">Grabacka 2016</a> (ketone body production and regulation)· <a href="https://doi.org/10.3390/jpm14070665" target="_blank" rel="noopener">Koceva 2024</a> (SGLT2 inhibitor mechanism)· <a href="https://doi.org/10.2337/diab.24.1.10" target="_blank" rel="noopener">Grey 1975</a> (ketone levels during fasting)· <a href="https://doi.org/10.1002/ccr3.73377" target="_blank" rel="noopener">Alcoholic ketoacidosis case report, 2026</a> (NADH and starvation)· <a href="https://doi.org/10.1210/jcemcr/luae145" target="_blank" rel="noopener">Starvation ketoacidosis in pregnancy, 2024</a></p>
 </div></section>
 
 <script>
@@ -327,48 +327,46 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const box=(p,x,y,w,h,st,fill)=>mk(p,'rect',{x,y,width:w,height:h,rx:10,fill:fill||'var(--card)',stroke:st||'var(--line)','stroke-width':1.5});
 const tx=(p,x,y,s,c='t',an='middle')=>mk(p,'text',{x,y,'text-anchor':an,class:c},s);
 
-/* ===== 圖 3：倉庫門、分流、緩衝 ===== */
 const s3=$('s3'),CAP=26;
 mk(s3,'rect',{x:163,y:12,width:249,height:252,rx:14,fill:'none',stroke:'var(--mut)','stroke-width':1.5,'stroke-dasharray':'6 5'});
-tx(s3,172,28,'肝細胞','s','start');
-box(s3,10,20,112,64);tx(s3,66,48,'脂肪細胞');tx(s3,66,66,'倉庫（三酸甘油酯）','s');
+tx(s3,172,28,'Liver cell','s','start');
+box(s3,10,20,112,64);tx(s3,66,48,'Fat cell');tx(s3,66,66,'The woodshed','s');
 const pipe=mk(s3,'path',{d:'M122 53 L232 53 L232 76',fill:'none',stroke:'var(--fuel)','stroke-width':2});
-tx(s3,142,44,'脂肪酸','s');
-const brake=box(s3,10,96,126,46,'var(--ac)');const bt=tx(s3,73,115,'胰島素：管理員'),bs=tx(s3,73,132,'','s');
+tx(s3,142,32,'Fatty','s');tx(s3,142,44,'acids','s');
+const brake=box(s3,10,96,126,46,'var(--ac)');const bt=tx(s3,73,115,'Insulin: gatekeeper'),bs=tx(s3,73,132,'','s');
 mk(s3,'path',{d:'M66 96 L66 84',stroke:'var(--mut)','stroke-width':1.5});
-const gate=mk(s3,'rect',{x:159.5,y:40,width:7,height:26,rx:3});tx(s3,172,45,'CPT1 閘門','s','start');
-box(s3,178,78,108,56,'var(--fuel)');tx(s3,232,95,'乙醯 CoA');
+const gate=mk(s3,'rect',{x:159.5,y:40,width:7,height:26,rx:3});tx(s3,172,45,'CPT1 gate','s','start');
+box(s3,178,78,108,56,'var(--fuel)');tx(s3,232,95,'Acetyl-CoA');
 const pool=[...Array(9)].map((_,i)=>mk(s3,'circle',{cx:190+i*10.5,cy:114,r:4.5,fill:'var(--fuel)',opacity:0}));
-const esc=tx(s3,402,34,'草醯乙酸被拿去做葡萄糖 ↑','s','end');
-const oaa=mk(s3,'g',{});mk(oaa,'rect',{x:300,y:42,width:104,height:22,rx:11,fill:'var(--oaa)'});tx(oaa,352,57,'入場券：草醯乙酸','w');
+const esc=tx(s3,402,34,'Oxaloacetate → glucose ↑','s','end');
+const oaa=mk(s3,'g',{});mk(oaa,'rect',{x:294,y:42,width:114,height:22,rx:11,fill:'var(--oaa)'});tx(oaa,351,57,'Ticket: oxaloacetate','w');
 const oaaL=mk(s3,'path',{d:'M352 64 L352 84',stroke:'var(--oaa)','stroke-width':2,fill:'none'});
 const kc=mk(s3,'circle',{cx:352,cy:118,r:33,fill:'var(--card)',stroke:'var(--ac)','stroke-width':2});
 const spin=mk(s3,'circle',{cx:352,cy:118,r:39,fill:'none',stroke:'var(--ac)','stroke-width':3,'stroke-dasharray':'20 20.8','stroke-linecap':'round'});
-tx(s3,352,122,'克氏循環','s');
+tx(s3,352,122,'Krebs cycle','s');
 mk(s3,'path',{d:'M286 114 L311 114',stroke:'var(--ac)','stroke-width':2});
 mk(s3,'path',{d:'M232 134 L232 186',stroke:'var(--lac)','stroke-width':2});
-const dt3=tx(s3,240,174,'進不去，改道做酮體','s','start');
-box(s3,174,188,168,44,'var(--lac)');tx(s3,258,206,'酮體');tx(s3,258,223,'乙醯乙酸、β-羥丁酸','s');
+const dt3=tx(s3,240,174,'No entry: made into ketones','s','start');
+box(s3,174,188,168,44,'var(--lac)');tx(s3,258,206,'Ketone bodies');tx(s3,258,223,'Acetoacetate, β-hydroxybutyrate','s');
 mk(s3,'path',{d:'M190 232 L190 284',stroke:'var(--lac)','stroke-width':2});
-tx(s3,198,251,'肝臟自己不能用，全部送出去','s','start');
-const blood=box(s3,10,284,400,56,'var(--lac)');tx(s3,20,316,'血液','t','start');
+tx(s3,198,251,'The liver can’t use them: all exported','s','start');
+const blood=box(s3,10,284,400,56,'var(--lac)');tx(s3,18,316,'Blood','t','start');
 const PX=i=>[72+(i%13)*26,301+Math.floor(i/13)*22];
 const kd=[...Array(CAP)].map((_,i)=>{const [x,y]=PX(i);return mk(s3,'circle',{cx:x,cy:y,r:7,fill:'var(--lac)',opacity:0})});
-tx(s3,10,363,'HCO₃⁻ 緩衝','s','start');
+tx(s3,10,363,'HCO₃⁻ buffer','s','start');
 mk(s3,'rect',{x:80,y:354,width:214,height:11,rx:5.5,fill:'var(--line)'});
 const buf=mk(s3,'rect',{x:80,y:354,width:214,height:11,rx:5.5,fill:'var(--ac)'});
 const pht=tx(s3,302,364,'','t','start');
 mk(s3,'path',{d:'M396 340 L396 412 L342 412',fill:'none',stroke:'var(--mut)','stroke-width':1.5});
-box(s3,88,390,254,42);tx(s3,215,408,'腦、心臟、肌肉');tx(s3,215,425,'拿酮體當燃料（有用量上限）','s');
+box(s3,88,390,254,42);tx(s3,215,408,'Brain, heart, muscle');tx(s3,215,425,'Burn ketones as fuel (up to a limit)','s');
 const mv=mk(s3,'g',{});
-/* rate：每秒進來的脂肪酸；kf：改道做酮體的比例；use(n)：每秒用掉的酮體 */
 const ST={
- f:{rate:.45,kf:0,oaa:1,spin:70,pool:1,brake:'在，門幾乎關著',col:'var(--ac)',gate:'var(--mut)',use:n=>1.6,
-  t:'<b>胰島素足夠：</b>管理員把門關著，脂肪分解很少；CPT1 閘門也大致關著。少量的乙醯 CoA 都有入場券，直接進克氏循環，幾乎沒有酮體（通常低於 0.5 mmol/L）。'},
- s:{rate:1.1,kf:.6,oaa:.6,spin:45,pool:4,brake:'還在，門開一條縫',col:'var(--fuel)',gate:'var(--fuel)',use:n=>.13*n,
-  t:'<b>餓了幾天：</b>胰島素降低但還在，倉庫門開一條縫，脂肪分解增加，肝臟做酮體給腦用。做的和用的大致平衡，酮體停在一定的高度，緩衝夠用，pH 通常正常。這是正常的節能模式。'},
- d:{rate:2.4,kf:.85,oaa:.38,spin:22,pool:9,brake:'幾乎不在，門大開',col:'var(--lac)',gate:'var(--lac)',use:n=>Math.min(.7,.13*n),
-  t:'<b>嚴重缺胰島素：</b>倉庫門大開，升糖素又把 CPT1 閘門打開。乙醯 CoA 塞滿，入場券不夠，大量改道做酮體。身體用不完，酮酸越堆越多，HCO₃⁻ 被用光，血液變酸。'}};
+ f:{rate:.45,kf:0,oaa:1,spin:70,pool:1,brake:'Here: door almost shut',col:'var(--ac)',gate:'var(--mut)',use:n=>1.6,
+  t:'<b>Enough insulin:</b> the gatekeeper keeps the door shut, so little fat is broken down, and the CPT1 gate is mostly closed too. The small amount of acetyl-CoA all has tickets and goes straight into the Krebs cycle. There are almost no ketone bodies (usually below 0.5 mmol/L).'},
+ s:{rate:1.1,kf:.6,oaa:.6,spin:45,pool:4,brake:'Here: door ajar',col:'var(--fuel)',gate:'var(--fuel)',use:n=>.13*n,
+  t:'<b>Fasting for days:</b> insulin is low but still present, so the door is ajar. More fat is broken down, and the liver makes ketone bodies for the brain. Production and use roughly balance, so ketone levels plateau, the buffer copes, and pH usually stays normal. This is a normal energy-saving mode.'},
+ d:{rate:2.4,kf:.85,oaa:.38,spin:22,pool:9,brake:'Gone: door wide open',col:'var(--lac)',gate:'var(--lac)',use:n=>Math.min(.7,.13*n),
+  t:'<b>Severe insulin deficiency:</b> the shed door is wide open, and glucagon opens the CPT1 gate as well. Acetyl-CoA piles up, tickets run short, and much of it is rerouted into ketone bodies. The body cannot use them all, so ketoacids accumulate, HCO₃⁻ is used up, and the blood turns acidic.'}};
 let st='f',run3=!reduce,n3=0,acc=0,ku=0,div=0,rot=0,parts=[],poolN=1;
 const rnd=(()=>{let s=7;return()=>(s=(s*16807)%2147483647)/2147483647})();
 const PATH={fa:[[122,53],[232,53],[232,79]],kr:[[286,114],[311,114],[352,118]],ke:[[232,134],[232,190]],bl:[[190,232],[190,290]],us:[[396,320],[396,412],[342,412]]};
@@ -389,7 +387,7 @@ function draw3(){
  pool.forEach((e,i)=>e.setAttribute('opacity',i<Math.round(poolN)?1:0));
  const n=Math.round(n3);kd.forEach((e,i)=>e.setAttribute('opacity',i<n?1:0));
  const b=1-.78*n3/CAP;buf.setAttribute('width',(214*b).toFixed(1));buf.setAttribute('fill',b>.65?'var(--ac)':b>.45?'var(--fuel)':'var(--lac)');
- const s=b>.65?'pH 正常':b>.45?'pH 往下掉':'酸中毒';if(pht.textContent!==s)pht.textContent=s;
+ const s=b>.65?'pH normal':b>.45?'pH falling':'Acidosis';if(pht.textContent!==s)pht.textContent=s;
  blood.setAttribute('stroke-width',b>.45?1.5:3.5);
  spin.setAttribute('transform',`rotate(${rot.toFixed(1)} 352 118)`)}
 function set3(k){st=k;const S=ST[k];$('kf').classList.toggle('on',k==='f');$('ks').classList.toggle('on',k==='s');$('kd').classList.toggle('on',k==='d');
@@ -398,20 +396,19 @@ function set3(k){st=k;const S=ST[k];$('kf').classList.toggle('on',k==='f');$('ks
  oaa.setAttribute('opacity',S.oaa);oaaL.setAttribute('opacity',S.oaa);esc.setAttribute('opacity',k==='f'?0:1);dt3.setAttribute('opacity',k==='f'?.35:1);
  $('st3').innerHTML=S.t;if(!run3){for(let i=0;i<600;i++)sim(.04);draw3()}}
 $('kf').onclick=()=>set3('f');$('ks').onclick=()=>set3('s');$('kd').onclick=()=>set3('d');
-$('p3').onclick=()=>{run3=!run3;$('p3').textContent=run3?'暫停':'播放'};if(!run3)$('p3').textContent='播放';
+$('p3').onclick=()=>{run3=!run3;$('p3').textContent=run3?'Pause':'Play'};if(!run3)$('p3').textContent='Play';
 set3('f');draw3();
 
-/* ===== 圖 4：四種起因 ===== */
 const s4=$('s4'),NX=200,NW=196,NH=46,NY=i=>14+i*74;
-const CH=[['胰島素不足','升糖素等壓力荷爾蒙相對變多'],['脂肪大量分解','脂肪酸湧進肝臟'],['乙醯 CoA 塞車','克氏循環消化不了，改做酮體'],['酮酸做得比用得快','酮症'],['緩衝用完','酮酸中毒']];
+const CH=[['Not enough insulin','Glucagon, stress hormones ↑'],['Fat breaks down fast','Fatty acids flood the liver'],['Acetyl-CoA jams up','Overflow → ketone bodies'],['Ketone supply > use','Ketosis'],['Buffer used up','Ketoacidosis']];
 const nd=CH.map(([a,b],i)=>{const r=box(s4,NX,NY(i),NW,NH);tx(s4,NX+NW/2,NY(i)+20,a);tx(s4,NX+NW/2,NY(i)+37,b,'s');
  if(i<4){mk(s4,'path',{d:`M${NX+NW/2} ${NY(i)+NH} L${NX+NW/2} ${NY(i+1)-3}`,stroke:'var(--mut)','stroke-width':2});mk(s4,'path',{d:`M${NX+NW/2-5} ${NY(i+1)-9} l5 7 l5 -7`,fill:'none',stroke:'var(--mut)','stroke-width':2})}return r});
 const ent=mk(s4,'g',{}),dot=mk(s4,'circle',{r:8,fill:'var(--lac)',stroke:'var(--card)','stroke-width':2});
 const CS=[
- {e:[[0,'沒有胰島素、漏打','感染等壓力'],[4,'高血糖利尿 → 脫水','壓力荷爾蒙再升高',1]],end:4,t:'<b>糖尿病酮酸中毒：</b>第一張骨牌就是胰島素本身。高血糖又把水帶進尿裡，脫水讓壓力荷爾蒙再升高、腎臟更難排酸，繞回最上面，所以惡化很快。'},
- {e:[[0,'糖從尿排掉，血糖低','胰島素跟著減少'],[3,'腎臟回收更多酮體','排出去的變少']],end:4,t:'<b>SGLT2 抑制劑：</b>身體以為糖不夠，胰島素減少、升糖素變多，走進「飢餓模式」。再遇上禁食、手術、感染、脫水或減少胰島素，就可能滑進酮酸中毒，但血糖看起來不高。'},
- {e:[[0,'長時間沒吃','胰島素降低但沒歸零']],end:3,t:'<b>飢餓：</b>同一條路，但管理員（剩下的胰島素）還在，多半停在「酮症」這一格。懷孕後期（胰島素阻抗高）或合併重病時，才比較會往下掉到酸中毒。'},
- {e:[[0,'又吐又沒吃，肝醣用完','脫水、壓力反應'],[2,'代謝酒精產生大量 NADH','不能做葡萄糖，循環變慢']],end:4,t:'<b>酒精：</b>飢餓加上酒精兩邊一起推。NADH 太多，肝臟做不出葡萄糖，克氏循環也變慢；酮體還會偏向 β-羥丁酸，尿酮試紙看起來沒那麼嚴重。'}];
+ {e:[[0,'No insulin, missed doses','or stress such as infection'],[4,'Urine losses, dehydration','stress hormones rise again',1]],end:4,t:'<b>Diabetic ketoacidosis:</b> the first domino is insulin itself. High glucose also pulls water into the urine. Dehydration raises stress hormones further and makes it harder for the kidneys to excrete acid, which feeds back to the top. That is why it worsens quickly.'},
+ {e:[[0,'Glucose lost in urine','so insulin falls too'],[3,'Kidneys keep ketones','less leaves in urine']],end:4,t:'<b>SGLT2 inhibitors:</b> the body behaves as if sugar were scarce. Insulin falls, glucagon rises, and it enters “fasting mode”. Add fasting, surgery, infection, dehydration, or an insulin dose reduction, and it can slide into ketoacidosis while blood glucose does not look high.'},
+ {e:[[0,'Long time without food','insulin low, but not zero']],end:3,t:'<b>Starvation:</b> the same pathway, but the gatekeeper (the remaining insulin) is still there, so it usually stops at ketosis. It is more likely to progress to acidosis in late pregnancy (when insulin resistance is high) or with serious illness.'},
+ {e:[[0,'Vomiting, not eating','glycogen gone, dehydration'],[2,'Alcohol → lots of NADH','less glucose made, slow cycle']],end:4,t:'<b>Alcohol:</b> starvation and alcohol push together. With too much NADH, the liver struggles to make glucose and the Krebs cycle slows. Ketones also shift toward β-hydroxybutyrate, so a urine strip makes things look milder than they are.'}];
 let ci=0,u4=0,run4=!reduce;
 function set4(i){ci=i;u4=0;const C=CS[i];ent.textContent='';
  C.e.forEach(([k,a,b,loop])=>{const y=NY(k);box(ent,8,y,156,NH,'var(--lac)');tx(ent,86,y+20,a,'t').setAttribute('style','font-size:12px');tx(ent,86,y+37,b,'s');
@@ -422,21 +419,20 @@ function draw4(){const C=CS[ci],T=C.end+1.6,u=run4?u4%T:C.end,k=Math.min(C.end,M
  dot.setAttribute('cx',NX+NW-14);dot.setAttribute('cy',(NY(k)+NH/2+74*f).toFixed(1));
  nd.forEach((r,i)=>{r.setAttribute('stroke',i<=k?'var(--lac)':'var(--line)');r.setAttribute('stroke-width',i===k?3:1.5);r.setAttribute('stroke-dasharray',i>C.end?'5 5':'none')})}
 document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>set4(+b.dataset.c));
-$('p4').onclick=()=>{run4=!run4;if(run4)u4=0;$('p4').textContent=run4?'暫停':'播放'};if(!run4)$('p4').textContent='播放';
+$('p4').onclick=()=>{run4=!run4;if(run4)u4=0;$('p4').textContent=run4?'Pause':'Play'};if(!run4)$('p4').textContent='Play';
 set4(0);
 
-/* ===== 圖 5：入場券（草醯乙酸）===== */
 const s5=$('s5'),RX=290,RY=152,RR=60,GX=RX-RR;
-box(s5,10,14,150,64,'var(--oaa)');tx(s5,85,32,'入場券：草醯乙酸');
-box(s5,268,10,142,40);tx(s5,339,35,'拿去做葡萄糖');
+box(s5,10,14,150,64,'var(--oaa)');tx(s5,85,32,'Tickets: oxaloacetate');
+box(s5,268,10,142,40);tx(s5,339,35,'Used to make glucose');
 const gl=mk(s5,'path',{d:`M${GX} ${RY} L${GX} 30 L265 30`,fill:'none',stroke:'var(--oaa)','stroke-width':2,'stroke-dasharray':'5 4'});
 const gh=mk(s5,'path',{d:'M259 25 l7 5 l-7 5',fill:'none',stroke:'var(--oaa)','stroke-width':2});
 mk(s5,'circle',{cx:RX,cy:RY,r:RR,fill:'none',stroke:'var(--ac)','stroke-width':3,opacity:.55});
-tx(s5,RX,RY-2,'克氏循環');tx(s5,RX,RY+16,'（爐子）','s');
-box(s5,10,120,124,62,'var(--fuel)');tx(s5,72,138,'乙醯 CoA：小柴塊');
+tx(s5,RX,RY-2,'Krebs cycle');tx(s5,RX,RY+16,'(the stove)','s');
+box(s5,10,120,140,62,'var(--fuel)');tx(s5,80,138,'Acetyl-CoA: kindling');
 const qd=[...Array(10)].map((_,i)=>{const g=mk(s5,'g',{});[154,165].forEach(y=>mk(g,'circle',{cx:22+i*11.1,cy:y,r:4.2,fill:'var(--fuel)'}));return g});
-const kl=mk(s5,'path',{d:'M72 182 L72 246',stroke:'var(--lac)','stroke-width':2}),kt=tx(s5,80,218,'兩塊接成一個','s','start');
-const kb5=box(s5,10,248,150,62,'var(--lac)');tx(s5,85,270,'酮體');const kn=tx(s5,85,293,'','s');
+const kl=mk(s5,'path',{d:'M72 182 L72 246',stroke:'var(--lac)','stroke-width':2}),kt=tx(s5,80,218,'two join into one','s','start');
+const kb5=box(s5,10,248,150,62,'var(--lac)');tx(s5,85,270,'Ketone bodies');const kn=tx(s5,85,293,'','s');
 const n1=tx(s5,RX,258,''),n2=tx(s5,RX,282,''),cap5=tx(s5,RX,306,'','s');
 const OFF=[[-10,-5.5],[-10,5.5],[1,-5.5],[1,5.5]];
 const tick=()=>{const g=mk(s5,'g',{});mk(g,'rect',{x:-18,y:-13,width:27,height:26,rx:5,fill:'var(--card)',stroke:'var(--oaa)','stroke-width':1.5});OFF.forEach(([x,y])=>mk(g,'circle',{cx:x,cy:y,r:4.2,fill:'var(--oaa)'}));return g};
@@ -444,8 +440,8 @@ const wood=()=>{const g=mk(s5,'g',{});[-5.5,5.5].forEach(y=>mk(g,'circle',{cx:0,
 const TX=i=>44+i*46,TY=56,tk=[0,1,2].map(tick),wd=wood(),k1=wood(),k2=wood();
 const co=[0,1].map(()=>{const g=mk(s5,'g',{});mk(g,'circle',{r:4.2,fill:'var(--mut)'});mk(g,'text',{x:8,y:4,class:'s'},'CO₂');return g});
 const at=(g,x,y,o=1)=>{g.setAttribute('transform',`translate(${x.toFixed(1)} ${y.toFixed(1)})`);g.setAttribute('opacity',o)};
-const TT={a:'<b>券用完會還：</b>4 個碳加 2 個碳變成 6 個碳，沿路放出 2 個 CO₂，又變回 4 個碳的草醯乙酸，回到架上等下一塊柴。券沒有變少，爐子可以一直燒。',
- b:'<b>券被拿去做糖：</b>每燒完一塊，券就被拿去做葡萄糖，架上越來越少。券用完以後，小柴塊越堆越多，只好兩個兩個接起來變成酮體。'};
+const TT={a:'<b>Ticket is returned:</b> 4 carbons plus 2 carbons make 6. Along the way 2 CO₂ leave, and the 4-carbon oxaloacetate goes back on the shelf for the next piece of kindling. No tickets are lost, so the stove can keep burning.',
+ b:'<b>Ticket is taken for glucose:</b> after each piece is burned, the ticket is taken to make glucose, and the shelf empties. Once the tickets are gone, kindling piles up and is joined in pairs to form ketone bodies.'};
 const RIDE=4.2,KET=2.4;let m5='a',u5=0,left=3,burn=0,ket=0,que=4,run5=!reduce;
 const ang=v=>{const a=Math.PI*(1+2*v);return[RX+RR*Math.cos(a),RY+RR*Math.sin(a)]};
 function sim5(dt){u5+=dt/(left>0?RIDE:KET);if(m5==='b')que=Math.min(10,que+dt*.42);
@@ -455,26 +451,25 @@ function draw5(){const go=left>0,u=u5,i=left-1;
  tk.forEach((g,j)=>at(g,TX(j),TY,j<left?1:0));at(wd,0,0,0);at(k1,0,0,0);at(k2,0,0,0);co.forEach(g=>at(g,0,0,0));
  let c='';
  if(go){const j=ease(u/.2),v=Math.min(1,Math.max(0,(u-.22)/.6)),w=ease((u-.84)/.16);let x,y;
-  if(u<.22){x=L(TX(i),GX,j);y=L(TY,RY,j);at(wd,L(122,GX+12,j),L(160,RY,j));c='券和小柴塊一起進爐'}
+  if(u<.22){x=L(TX(i),GX,j);y=L(TY,RY,j);at(wd,L(122,GX+12,j),L(160,RY,j));c='Ticket and kindling enter the stove together'}
   else if(u<.84){[x,y]=ang(v);if(v<.6){at(wd,x+12,y);if(v>=.35)wd.lastChild.setAttribute('opacity',0)}
-   c=v<.35?'4 碳＋2 碳 → 6 碳':v<.6?'放出 1 個 CO₂ → 剩 5 碳':'再放 1 個 CO₂ → 剩 4 碳';
+   c=v<.35?'4 C + 2 C → 6 C':v<.6?'First CO₂ released → 5 C left':'Second CO₂ released → 4 C left';
    [.35,.6].forEach((q,n)=>{const f=(v-q)/.3;if(f>0&&f<1){const [a,b]=ang(q);at(co[n],a+10+f*24,b+(n?8:-8)*f,1-f*f)}})}
-  else if(m5==='a'){x=L(GX,TX(i),w);y=L(RY,TY,w);c='變回草醯乙酸，券還回架上'}
-  else{x=w<.6?GX:L(GX,262,(w-.6)/.4);y=w<.6?L(RY,30,w/.6):30;c='草醯乙酸被拿去做葡萄糖'}
+  else if(m5==='a'){x=L(GX,TX(i),w);y=L(RY,TY,w);c='Oxaloacetate again: ticket returned'}
+  else{x=w<.6?GX:L(GX,262,(w-.6)/.4);y=w<.6?L(RY,30,w/.6):30;c='Oxaloacetate is taken to make glucose'}
   if(u<.22||v<.35)wd.lastChild.setAttribute('opacity',1);
   at(tk[i],x,y)}
- else{const f=ease(u/.7);at(k1,L(66,79,f),L(176,268,f)*1,u<.75?1:0);at(k2,L(78,90,f),L(176,268,f),u<.75?1:0);c='沒有券，爐子停住'}
+ else{const f=ease(u/.7);at(k1,L(66,79,f),L(176,268,f)*1,u<.75?1:0);at(k2,L(78,90,f),L(176,268,f),u<.75?1:0);c='No tickets: the stove stops'}
  qd.forEach((g,j)=>g.setAttribute('opacity',j<Math.floor(que)?1:0));
  gl.setAttribute('opacity',m5==='b'?1:.18);gh.setAttribute('opacity',m5==='b'?1:.18);
  [kl,kt,kb5].forEach(e=>e.setAttribute('opacity',m5==='b'?1:.35));
- setT(n1,`燒掉的小柴塊：${burn}`);setT(n2,`架上的入場券：${m5==='b'&&go&&u>.22?left-1:go&&u>.02&&u<.98?left-1:left}`);setT(cap5,c);setT(kn,m5==='b'?`做了 ${ket} 個`:'幾乎沒有')}
+ setT(n1,`Kindling burned: ${burn}`);setT(n2,`Tickets on the shelf: ${m5==='b'&&go&&u>.22?left-1:go&&u>.02&&u<.98?left-1:left}`);setT(cap5,c);setT(kn,m5==='b'?`${ket} made`:'almost none')}
 function set5(m){m5=m;u5=0;left=3;burn=0;ket=0;que=4;$('ra').classList.toggle('on',m==='a');$('rb').classList.toggle('on',m==='b');$('st5').innerHTML=TT[m];
  if(!run5)for(let i=0,n=m==='a'?45:520;i<n;i++)sim5(.04);draw5()}
 $('ra').onclick=()=>set5('a');$('rb').onclick=()=>set5('b');
-$('p5').onclick=()=>{run5=!run5;$('p5').textContent=run5?'暫停':'播放'};if(!run5)$('p5').textContent='播放';
+$('p5').onclick=()=>{run5=!run5;$('p5').textContent=run5?'Pause':'Play'};if(!run5)$('p5').textContent='Play';
 set5('a');
 
-/* ===== 圖 6：糖和脂肪的路線圖 ===== */
 const s6=$('s6');
 const dots=(p,cx,cy,n,col)=>{for(let i=0;i<n;i++)mk(p,'circle',{cx:cx+(i-(n-1)/2)*10.5,cy,r:4,fill:col})};
 const N6={};
@@ -483,16 +478,15 @@ const ED={gp:['M100 56 L100 109','var(--fuel)'],pa:['M160 127 L287 127','var(--f
  po:['M100 158 L100 223','var(--oaa)'],og:['M40 249 L16 249 L16 33 L37 33','var(--oaa)'],fa:['M350 56 L350 109','var(--fuel)'],ak:['M325 158 L325 262 L300 273','var(--fuel)'],ok:['M160 256 L224 271','var(--oaa)'],ab:['M382 158 L382 327','var(--lac)']};
 const E6={};for(const k in ED){const g=mk(s6,'g',{}),p=mk(g,'path',{d:ED[k][0],fill:'none',stroke:ED[k][1],'stroke-width':2.5}),len=p.getTotalLength(),a=p.getPointAtLength(len),b=p.getPointAtLength(len-3),q=Math.atan2(a.y-b.y,a.x-b.x)*180/Math.PI;
  mk(g,'path',{d:'M-8 -5 L0 0 L-8 5',fill:'none',stroke:ED[k][1],'stroke-width':2.5,transform:`translate(${a.x} ${a.y}) rotate(${q})`});E6[k]={g,p,len,col:ED[k][1]}}
-node('g',40,10,120,'葡萄糖',6,'var(--fuel)');node('p',40,112,120,'丙酮酸',3,'var(--fuel)');node('o',40,226,120,'草醯乙酸（券）',4,'var(--oaa)');
-node('f',290,10,120,'脂肪酸',0,'var(--fuel)','（很多個碳）');node('a',290,112,120,'乙醯 CoA（柴）',2,'var(--fuel)');node('l',202,166,86,'乳酸',3,'var(--lac)');node('b',300,330,110,'酮體',4,'var(--lac)');
-{const g=mk(s6,'g',{});mk(g,'circle',{cx:262,cy:282,r:37,fill:'var(--card)',stroke:'var(--ac)','stroke-width':2.5});tx(g,262,280,'克氏循環','s');tx(g,262,296,'（爐子）','s');N6.k=g}
-const LB={gp:[108,88,'劈成兩半','start'],pa:[226,119,'放出 CO₂，單行道','middle'],po:[108,196,'接上 1 個碳','start'],og:[22,88,'繞路做糖','start'],fa:[342,88,'拆成小柴塊','end'],ok:[192,248,'入場券','middle'],ab:[376,250,'燒不完','end']};
+node('g',40,10,120,'Glucose',6,'var(--fuel)');node('p',40,112,120,'Pyruvate',3,'var(--fuel)');node('o',40,226,120,'Oxaloacetate',4,'var(--oaa)');
+node('f',290,10,120,'Fatty acids',0,'var(--fuel)','(many carbons)');node('a',290,112,120,'Acetyl-CoA',2,'var(--fuel)');node('l',202,166,86,'Lactate',3,'var(--lac)');node('b',300,330,110,'Ketone bodies',4,'var(--lac)');
+{const g=mk(s6,'g',{});mk(g,'circle',{cx:262,cy:282,r:37,fill:'var(--card)',stroke:'var(--ac)','stroke-width':2.5});tx(g,262,280,'Krebs cycle','s');tx(g,262,296,'(the stove)','s');N6.k=g}
+const LB={gp:[108,88,'split in two','start'],pa:[226,119,'CO₂ out, one-way','middle'],po:[108,196,'+1 carbon','start'],og:[22,88,'to glucose','start'],fa:[342,88,'cut into kindling','end'],ok:[192,248,'ticket','middle'],ab:[376,250,'excess','end']};
 const T6={};for(const k in LB){const [x,y,s,a]=LB[k];T6[k]=tx(s6,x,y,s,'s',a)}
 const mv6=mk(s6,'g',{});
-/* e：走的路 → [幾顆點, 走完要幾秒] */
-const MD=[{n:'gpoak',e:{gp:[2,1.8],pa:[2,2.2],ak:[2,2.2],ok:[1,2.2]},t:'<b>吃飽、胰島素夠：</b>葡萄糖劈成丙酮酸，再變成乙醯 CoA 進爐。草醯乙酸留在爐子裡當入場券，柴和券都夠，幾乎不做酮體。'},
- {n:'gpofaklb',e:{lp:[1,2.4],po:[2,2.2],og:[3,3.4],fa:[3,1.4],ab:[3,2.4],ak:[1,5],ok:[1,5]},t:'<b>缺胰島素（肝臟）：</b>乳酸和胺基酸變成的丙酮酸，先接成草醯乙酸，再繞路做成葡萄糖，券留不住。另一邊脂肪酸送來一大堆柴，爐子燒不完，改做酮體。'},
- {n:'gpl',e:{gp:[3,1.4],pl:[3,1.8]},t:'<b>肌肉缺氧（例如衝刺）：</b>爐子跟不上，丙酮酸先變成乳酸，讓糖解可以繼續，很快但能量少。乳酸之後可以送回肝臟，再變回丙酮酸。'}];
+const MD=[{n:'gpoak',e:{gp:[2,1.8],pa:[2,2.2],ak:[2,2.2],ok:[1,2.2]},t:'<b>Fed, enough insulin:</b> glucose is split into pyruvate, then becomes acetyl-CoA and enters the stove. Oxaloacetate stays inside as the ticket. There is enough kindling and enough tickets, so almost no ketone bodies are made.'},
+ {n:'gpofaklb',e:{lp:[1,2.4],po:[2,2.2],og:[3,3.4],fa:[3,1.4],ab:[3,2.4],ak:[1,5],ok:[1,5]},t:'<b>No insulin (liver):</b> pyruvate from lactate and amino acids becomes oxaloacetate, then takes the detour to glucose, so the tickets do not stay. Meanwhile, fatty acids deliver a mountain of kindling. The stove cannot burn it all, and the rest becomes ketone bodies.'},
+ {n:'gpl',e:{gp:[3,1.4],pl:[3,1.8]},t:'<b>Muscle short of oxygen (e.g., a sprint):</b> the stove cannot keep up, so pyruvate becomes lactate and glycolysis can go on. It is fast but yields little energy. The lactate can later return to the liver and become pyruvate again.'}];
 let m6=0,t6=1.1,run6=!reduce,tok6=[];
 function set6(i){m6=i;const M=MD[i];for(const k in N6)N6[k].setAttribute('opacity',M.n.includes(k)?1:.3);
  for(const k in E6){const on=k in M.e,hide=k==='lp'?!on:k==='pl'?'lp' in M.e:false;E6[k].g.setAttribute('opacity',hide?0:on?(M.e[k][1]>4?.45:1):.18);if(T6[k])T6[k].setAttribute('opacity',on?1:.3)}
@@ -500,34 +494,31 @@ function set6(i){m6=i;const M=MD[i];for(const k in N6)N6[k].setAttribute('opacit
  document.querySelectorAll('[data-m]').forEach(b=>b.classList.toggle('on',+b.dataset.m===i));$('st6').innerHTML=M.t;draw6()}
 function draw6(){tok6.forEach(q=>{const u=(t6/q.d+q.o)%1,E=E6[q.k],a=E.p.getPointAtLength(u*E.len);q.c.setAttribute('cx',a.x.toFixed(1));q.c.setAttribute('cy',a.y.toFixed(1));q.c.setAttribute('opacity',Math.min(1,u*8,(1-u)*8).toFixed(2))})}
 document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>set6(+b.dataset.m));
-$('p6').onclick=()=>{run6=!run6;$('p6').textContent=run6?'暫停':'播放'};if(!run6)$('p6').textContent='播放';
+$('p6').onclick=()=>{run6=!run6;$('p6').textContent=run6?'Pause':'Play'};if(!run6)$('p6').textContent='Play';
 set6(0);
 
-/* ===== 圖 7：三個像的名字 ===== */
 const s7=$('s7');
-const R7=[['葡萄糖','來自糖','丙酮酸 ×2','是酸',6,'var(--fuel)'],['乙醯 CoA ×2','主要來自脂肪','乙醯乙酸','酮體，是酸',4,'var(--lac)'],['乙醯乙酸','酮體自己分解','丙酮＋CO₂','丙酮不是酸',4,'var(--lac)']];
+const R7=[['Glucose','from sugar','Pyruvate ×2','an acid',6,'var(--fuel)'],['Acetyl-CoA ×2','mainly from fat','Acetoacetate','ketone body, an acid',4,'var(--lac)'],['Acetoacetate','breaks down by itself','Acetone + CO₂','acetone is not an acid',4,'var(--lac)']];
 const D7=R7.map(([a,b,c,d,n,col],i)=>{const y=8+i*86;box(s7,10,y,400,78,col);tx(s7,76,y+34,a);tx(s7,76,y+53,b,'s');tx(s7,344,y+34,c);tx(s7,344,y+53,d,'s');
- mk(s7,'path',{d:`M156 ${y+58} L264 ${y+58} M257 ${y+53} l7 5 l-7 5`,fill:'none',stroke:'var(--mut)','stroke-width':1.5});tx(s7,210,y+72,['劈成兩半','兩個接起來','放出 1 個碳'][i],'s');
+ mk(s7,'path',{d:`M156 ${y+58} L264 ${y+58} M257 ${y+53} l7 5 l-7 5`,fill:'none',stroke:'var(--mut)','stroke-width':1.5});tx(s7,210,y+72,['split in two','two join up','loses 1 carbon'][i],'s');
  return[...Array(n)].map(()=>mk(s7,'circle',{cy:y+30,r:6,fill:col}))});
 let t7=0,run7=!reduce;
 function draw7(){const c=run7?t7%5:2.6,f=c<.8?0:c<2?ease((c-.8)/1.2):c<4.2?1:1-ease((c-4.2)/.8);
  D7.forEach((r,i)=>r.forEach((e,j)=>{const n=r.length,x=210+(j-(n-1)/2)*14,g=j<n/2?-1:1;let dx=0;if(i===0)dx=g*11*f;else if(i===1)dx=g*14*(1-f);else if(j===3){dx=20*f;e.setAttribute('fill',f>.5?'var(--mut)':'var(--lac)')}e.setAttribute('cx',(x+dx).toFixed(1))}))}
-$('p7').onclick=()=>{run7=!run7;$('p7').textContent=run7?'暫停':'播放';draw7()};if(!run7)$('p7').textContent='播放';
+$('p7').onclick=()=>{run7=!run7;$('p7').textContent=run7?'Pause':'Play';draw7()};if(!run7)$('p7').textContent='Play';
 draw7();
 
-/* ===== 圖 8：酮酸的兩種用法 ===== */
 const s8=$('s8');
-/* 每個零件：[文字, 寬, 種類, 上方原子]；種類 k=酮基 a=酸基 h=羥基 */
-const M8=[['丙酮酸','來自糖',[['CH₃',28],['C',14,'k','O'],['COOH',42,'a']]],
- ['草醯乙酸','入場券',[['HOOC',42,'a'],['CH₂',28],['C',14,'k','O'],['COOH',42,'a']]],
- ['乙醯乙酸','酮體',[['CH₃',28],['C',14,'k','O'],['CH₂',28],['COOH',42,'a']]],
- ['β-羥丁酸','酮體',[['CH₃',28],['CH',22,'h','OH'],['CH₂',28],['COOH',42,'a']]],
- ['丙酮','酮體分解而來',[['CH₃',28],['C',14,'k','O'],['CH₃',28]]]];
-const LEG=[[72,'var(--ac)','酮基 C＝O'],[182,'var(--lac)','酸基 COOH'],[292,'var(--mut)','羥基 OH']];
+const M8=[['Pyruvic acid','from sugar',[['CH₃',28],['C',14,'k','O'],['COOH',42,'a']]],
+ ['Oxaloacetic acid','the ticket',[['HOOC',42,'a'],['CH₂',28],['C',14,'k','O'],['COOH',42,'a']]],
+ ['Acetoacetic acid','ketone body',[['CH₃',28],['C',14,'k','O'],['CH₂',28],['COOH',42,'a']]],
+ ['β-Hydroxybutyric','acid; ketone body',[['CH₃',28],['CH',22,'h','OH'],['CH₂',28],['COOH',42,'a']]],
+ ['Acetone','from acetoacetate',[['CH₃',28],['C',14,'k','O'],['CH₃',28]]]];
+const LEG=[[72,'var(--ac)','ketone C=O'],[182,'var(--lac)','acid COOH'],[292,'var(--mut)','hydroxyl OH']];
 LEG.forEach(([x,c,s])=>{mk(s8,'rect',{x,y:6,width:14,height:14,rx:4,fill:'none',stroke:c,'stroke-width':2,'stroke-dasharray':c==='var(--mut)'?'3 3':'none'});tx(s8,x+20,17,s,'s','start')});
 const Y8=i=>30+i*68;
 const G8=M8.map(([nm,sub,ps],i)=>{const y=Y8(i),g=mk(s8,'g',{});const r=box(g,56,y,308,62);tx(g,68,y+30,nm,'t','start');tx(g,68,y+48,sub,'s','start');
- const gap=12,W=ps.reduce((a,p)=>a+p[1],0)+gap*(ps.length-1);let x=252-W/2;const cy=y+46;
+ const gap=12,W=ps.reduce((a,p)=>a+p[1],0)+gap*(ps.length-1);let x=264-W/2;const cy=y+46;
  ps.forEach(([s,w,k,up],j)=>{const cx=x+w/2;
   if(k==='k')mk(g,'rect',{x:cx-12,y:y+5,width:24,height:52,rx:8,fill:'none',stroke:'var(--ac)','stroke-width':2});
   if(k==='a')mk(g,'rect',{x:x-3,y:cy-14,width:w+6,height:23,rx:7,fill:'none',stroke:'var(--lac)','stroke-width':2});
@@ -537,73 +528,69 @@ const G8=M8.map(([nm,sub,ps],i)=>{const y=Y8(i),g=mk(s8,'g',{});const r=box(g,56
   if(j<ps.length-1){const e=ps[j+1][2]==='k'||k==='k'||ps[j+1][2]==='h'||k==='h';mk(g,'path',{d:`M${x+w+1.5} ${cy-3} L${x+w+gap-1.5} ${cy-3}`,stroke:'currentColor','stroke-width':1.5})}
   x+=w+gap});return{g,r}});
 const brk=(x,a,b,dir,col,s)=>{const g=mk(s8,'g',{}),y0=Y8(a)+2,y1=Y8(b)+60;mk(g,'path',{d:`M${x+dir*8} ${y0} L${x} ${y0} L${x} ${y1} L${x+dir*8} ${y1}`,fill:'none',stroke:col,'stroke-width':3,'stroke-linejoin':'round'});
- const n=[...s],ym=(y0+y1)/2-(n.length-1)*7.5+4;n.forEach((c,i)=>tx(g,x-dir*17,ym+i*15,c).setAttribute('style','font-size:13px'));return g};
-const bA=brk(42,0,2,1,'var(--ac)','化學上的酮酸'),bB=brk(378,2,3,-1,'var(--lac)','酮酸中毒主角');
-const TX8=['<b>一起看：</b>左邊的括號是化學分類，右邊的括號是醫學用法。只有<b>乙醯乙酸</b>兩邊都算；丙酮沒有酸基，兩邊都不算。',
- '<b>化學上的酮酸：</b>丙酮酸、草醯乙酸、乙醯乙酸，都同時有酮基（綠框）和酸基（紅框）。這只是在描述長相，和會不會中毒無關。',
- '<b>酮酸中毒的主角：</b>乙醯乙酸和 β-羥丁酸，都是肝臟用乙醯 CoA 做的，也都有酸基，會讓血液變酸。β-羥丁酸的那個位置是羥基，不是酮基，所以化學上不算酮酸。'];
+ tx(g,0,0,s).setAttribute('transform',`translate(${x-dir*17+4} ${(y0+y1)/2}) rotate(-90)`);return g};
+const bA=brk(42,0,2,1,'var(--ac)','Keto acids in chemistry'),bB=brk(378,2,3,-1,'var(--lac)','In ketoacidosis');
+const TX8=['<b>Show both:</b> the left bracket is the chemical class, and the right bracket is the medical use. Only <b>acetoacetic acid</b> belongs to both. Acetone has no acid group and belongs to neither.',
+ '<b>Keto acids in chemistry:</b> pyruvic, oxaloacetic, and acetoacetic acid all have both a ketone group (green) and an acid group (red). This describes structure only and says nothing about causing ketoacidosis.',
+ '<b>Acids in ketoacidosis:</b> the liver makes both acetoacetic acid and β-hydroxybutyric acid from acetyl-CoA. Both have an acid group and make the blood acidic. β-Hydroxybutyric acid has a hydroxyl group where the ketone group would be, so chemically it is not a keto acid.'];
 const ON8=[[0,1,2,3,4],[0,1,2],[2,3]];
 function set8(i){G8.forEach(({g,r},j)=>{const on=ON8[i].includes(j);g.setAttribute('opacity',on?1:.25);r.setAttribute('stroke',i&&on?(i===1?'var(--ac)':'var(--lac)'):'var(--line)');r.setAttribute('stroke-width',i&&on?2.5:1.5)});
  bA.setAttribute('opacity',i===2?.2:1);bB.setAttribute('opacity',i===1?.2:1);document.querySelectorAll('[data-n]').forEach(b=>b.classList.toggle('on',+b.dataset.n===i));$('st8').innerHTML=TX8[i]}
 document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>set8(+b.dataset.n));set8(0);
 
-/* ===== 圖 9：脂肪和葡萄糖都拆成乙醯 CoA ===== */
 const s9=$('s9');
-box(s9,10,10,150,92,'var(--fuel)');tx(s9,85,30,'葡萄糖');const g9=tx(s9,85,92,'','s');
-box(s9,176,10,234,92,'var(--fuel)');tx(s9,293,30,'脂肪酸');const f9=tx(s9,293,92,'','s');
+box(s9,10,10,150,92,'var(--fuel)');tx(s9,85,30,'Glucose');const g9=tx(s9,85,92,'','s');
+box(s9,176,10,234,92,'var(--fuel)');tx(s9,293,30,'Fatty acid');const f9=tx(s9,293,92,'','s');
 mk(s9,'path',{d:'M85 102 L85 146 M80 139 l5 7 l5 -7 M293 102 L293 146 M288 139 l5 7 l5 -7',fill:'none',stroke:'var(--mut)','stroke-width':2});
-tx(s9,95,126,'糖解等步驟','s','start');tx(s9,303,126,'β-氧化','s','start');
-box(s9,40,150,340,66,'var(--fuel)');tx(s9,210,170,'乙醯 CoA：一模一樣的小柴塊');
+tx(s9,95,126,'glycolysis, then PDH','s','start');tx(s9,303,126,'β-oxidation','s','start');
+box(s9,40,150,340,66,'var(--fuel)');tx(s9,210,170,'Acetyl-CoA: identical kindling');
 mk(s9,'path',{d:'M210 216 L210 242 M205 235 l5 7 l5 -7',fill:'none',stroke:'var(--ac)','stroke-width':2});
-mk(s9,'circle',{cx:210,cy:284,r:38,fill:'var(--card)',stroke:'var(--ac)','stroke-width':2.5});tx(s9,210,282,'克氏循環','s');tx(s9,210,298,'（爐子）','s');
+mk(s9,'circle',{cx:210,cy:284,r:38,fill:'var(--card)',stroke:'var(--ac)','stroke-width':2.5});tx(s9,210,282,'Krebs cycle','s');tx(s9,210,298,'(the stove)','s');
 const c9=tx(s9,262,288,'','s','start');
 const dot9=()=>mk(s9,'circle',{r:4.6,fill:'var(--fuel)'});
 const GL=[...Array(6)].map(dot9),FA=[...Array(16)].map(dot9),co9=[0,1].map(()=>tx(s9,0,0,'CO₂','s'));
 const slot=i=>58+i*33.8,P9=9;let t9=0,run9=!reduce;
 const put9=(e,x,y,o=1)=>{e.setAttribute('cx',x.toFixed(1));e.setAttribute('cy',y.toFixed(1));e.setAttribute('opacity',o.toFixed(2))};
 function draw9(){const c=run9?t9%P9:4.6,cut=ease((c-1)/1),dr=ease((c-2.4)/1.4),go=i=>ease((c-5-i*.22)/1);
- /* 葡萄糖：劈成 3＋3，各丟掉 1 個碳，剩 2＋2 */
- GL.forEach((e,j)=>{const h=j<3?0:1,k=j%3,x0=85+(j-2.5)*12+(h?9:-9)*cut,y0=60;
+  GL.forEach((e,j)=>{const h=j<3?0:1,k=j%3,x0=85+(j-2.5)*12+(h?9:-9)*cut,y0=60;
   if(k===(h?2:0)){const q=ease((c-2)/1);e.setAttribute('fill',q>.05?'var(--mut)':'var(--fuel)');put9(e,x0+(h?6:-6)*q,y0-6*q,1-q);co9[h].setAttribute('x',85+(h?52:-52));co9[h].setAttribute('y',56);co9[h].setAttribute('opacity',Math.max(0,Math.min(1,q*2)-ease((c-4.2)/.6)).toFixed(2));return}
   const m=h?k:k-1,tx9=slot(h)+(m?5.5:-5.5),u=go(h);let x=L(x0,tx9,dr),y=L(y0,194,dr);put9(e,L(x,210,u),L(y,262,u),u>.98?0:1)});
  FA.forEach((e,j)=>{const p=j>>1,m=j%2,x0=293+(j-7.5)*11+(p-3.5)*3.6*cut,u=go(p+2),tx9=slot(p+2)+(m?5.5:-5.5);const x=L(x0,tx9,dr),y=L(60,194,dr);put9(e,L(x,210,u),L(y,262,u),u>.98?0:1)});
  const S=(e,s)=>{if(e.textContent!==s)e.textContent=s};
- S(g9,c<1?'6 個碳連在一起':c<2?'劈成 3＋3（丙酮酸）':'剩 2＋2，做出 2 塊');S(f9,c<1?'16 個碳連成一長串':'每 2 個碳剪一刀，做出 8 塊');
- S(c9,c<5?'只認小柴塊':'不管從哪來，都能燒')}
-$('p9').onclick=()=>{run9=!run9;$('p9').textContent=run9?'暫停':'播放';draw9()};if(!run9)$('p9').textContent='播放';
+ S(g9,c<1?'6 carbons in a row':c<2?'split 3 + 3 (pyruvate)':'2 + 2 left: 2 pieces');S(f9,c<1?'16 carbons in a long chain':'cut every 2 carbons: 8 pieces');
+ S(c9,c<5?'takes kindling only':'burns it from any source')}
+$('p9').onclick=()=>{run9=!run9;$('p9').textContent=run9?'Pause':'Play';draw9()};if(!run9)$('p9').textContent='Play';
 draw9();
 
-/* ===== 圖 10：胺基酸的三個入口 ===== */
 const s10=$('s10');
 const EA=[['M65 54 L65 87','var(--mut)',2.4,1],['M65 142 L65 197','var(--mut)',2.4,2],['M120 107 L150 107 L150 37 L187 37','var(--oaa)',2.6,2],['M120 107 L187 107','var(--fuel)',2.6,1],['M120 107 L150 107 L150 206 L256 206','var(--oaa)',3,2],
  ['M245 60 L245 81','var(--fuel)',1.4,1],['M300 107 L320 107 L320 155','var(--fuel)',2,1],['M276 264 L240 264 L240 285','var(--oaa)',1.8,1]].map(([d,c,s,n])=>{const p=mk(s10,'path',{d,fill:'none',stroke:c,'stroke-width':2.5}),len=p.getTotalLength(),a=p.getPointAtLength(len),b=p.getPointAtLength(len-3);
  mk(s10,'path',{d:'M-8 -5 L0 0 L-8 5',fill:'none',stroke:c,'stroke-width':2.5,transform:`translate(${a.x} ${a.y}) rotate(${Math.atan2(a.y-b.y,a.x-b.x)*180/Math.PI})`});return{p,len,c,s,n}});
-box(s10,10,14,110,40);tx(s10,65,39,'蛋白質');
-box(s10,10,90,110,52,'var(--ac)');tx(s10,65,111,'胺基酸');tx(s10,65,130,'胺基＋碳骨架','s');
-box(s10,10,200,110,48,'var(--mut)');tx(s10,65,221,'尿素');tx(s10,65,238,'從腎臟排出','s');tx(s10,73,174,'拿掉胺基','s','start');
-box(s10,190,14,110,46,'var(--fuel)');tx(s10,245,34,'丙酮酸');dots(s10,245,48,3,'var(--fuel)');tx(s10,308,41,'例：丙胺酸','s','start');
-box(s10,190,84,110,46,'var(--fuel)');tx(s10,245,104,'乙醯 CoA');dots(s10,245,118,2,'var(--fuel)');tx(s10,308,84,'例：白胺酸、','s','start');tx(s10,332,102,'離胺酸','s','start');
-mk(s10,'circle',{cx:320,cy:220,r:62,fill:'var(--card)',stroke:'var(--ac)','stroke-width':2.5});tx(s10,320,210,'克氏循環');tx(s10,320,230,'中途的成員','s');tx(s10,320,246,'也收碳骨架','s');
-tx(s10,158,197,'例：麩胺酸','s','start');
-box(s10,170,288,140,46,'var(--oaa)');tx(s10,240,308,'草醯乙酸（券）');dots(s10,240,322,4,'var(--oaa)');
+box(s10,10,14,110,40);tx(s10,65,39,'Protein');
+box(s10,10,90,110,52,'var(--ac)');tx(s10,65,111,'Amino acids');tx(s10,65,130,'nitrogen + carbons','s');
+box(s10,10,200,110,48,'var(--mut)');tx(s10,65,221,'Urea');tx(s10,65,238,'leaves via kidneys','s');tx(s10,73,168,'amino','s','start');tx(s10,73,181,'group off','s','start');
+box(s10,190,14,110,46,'var(--fuel)');tx(s10,245,34,'Pyruvate');dots(s10,245,48,3,'var(--fuel)');tx(s10,308,41,'e.g., alanine','s','start');
+box(s10,190,84,110,46,'var(--fuel)');tx(s10,245,104,'Acetyl-CoA');dots(s10,245,118,2,'var(--fuel)');tx(s10,308,84,'e.g., leucine,','s','start');tx(s10,332,102,'lysine','s','start');
+mk(s10,'circle',{cx:320,cy:220,r:62,fill:'var(--card)',stroke:'var(--ac)','stroke-width':2.5});tx(s10,320,210,'Krebs cycle');tx(s10,320,230,'mid-cycle members','s');tx(s10,320,246,'take skeletons too','s');
+tx(s10,158,197,'e.g., glutamate','s','start');
+box(s10,170,288,140,46,'var(--oaa)');tx(s10,240,308,'Oxaloacetate (ticket)');dots(s10,240,322,4,'var(--oaa)');
 const TA=[];EA.forEach(E=>{for(let j=0;j<E.n;j++)TA.push({E,o:j/E.n,c:mk(s10,'circle',{r:5.5,fill:E.c,stroke:'var(--card)','stroke-width':1.5})})});
 let t10=1.1,run10=!reduce;
 function draw10(){TA.forEach(({E,o,c})=>{const u=(t10/E.s+o)%1,a=E.p.getPointAtLength(u*E.len);c.setAttribute('cx',a.x.toFixed(1));c.setAttribute('cy',a.y.toFixed(1));c.setAttribute('opacity',Math.min(1,u*8,(1-u)*8).toFixed(2))})}
-$('p10').onclick=()=>{run10=!run10;$('p10').textContent=run10?'暫停':'播放'};if(!run10)$('p10').textContent='播放';
+$('p10').onclick=()=>{run10=!run10;$('p10').textContent=run10?'Pause':'Play'};if(!run10)$('p10').textContent='Play';
 draw10();
 
-/* ===== 圖 11：肌肉被拆去做糖 ===== */
 const s11=$('s11');
 const road=(p,d,col,w=2.5)=>{const g=mk(p,'g',{}),e=mk(g,'path',{d,fill:'none',stroke:col,'stroke-width':w}),len=e.getTotalLength(),a=e.getPointAtLength(len),b=e.getPointAtLength(len-3);
  mk(g,'path',{d:'M-8 -5 L0 0 L-8 5',fill:'none',stroke:col,'stroke-width':w,transform:`translate(${a.x} ${a.y}) rotate(${Math.atan2(a.y-b.y,a.x-b.x)*180/Math.PI})`});return{g,e,len}};
 const ride=(R,c,u,show=1)=>{const a=R.e.getPointAtLength(u*R.len);c.setAttribute('cx',a.x.toFixed(1));c.setAttribute('cy',a.y.toFixed(1));c.setAttribute('opacity',(show*Math.min(1,u*8,(1-u)*8)).toFixed(2))};
 const RT=road(s11,'M355 87 L355 28 L65 28 L65 87','var(--fuel)'),RA=road(s11,'M120 150 L157 150','var(--oaa)'),RG=road(s11,'M260 150 L297 150','var(--fuel)'),RU=road(s11,'M210 210 L210 247','var(--mut)');
-tx(s11,210,20,'葡萄糖進入肌肉','s');
-box(s11,10,90,110,120,'var(--lac)');tx(s11,65,110,'肌肉');
-box(s11,160,90,100,120,'var(--ac)');tx(s11,210,110,'肝臟');const l1=tx(s11,210,146,'','s'),l2=tx(s11,210,164,'','s'),l3=tx(s11,210,182,'','s');
-box(s11,300,90,110,120,'var(--fuel)');tx(s11,355,110,'血液');tx(s11,355,202,'血糖','s');
-box(s11,150,250,120,46,'var(--mut)');tx(s11,210,270,'尿素');tx(s11,210,287,'從腎臟排出','s');
-const lA=tx(s11,139,226,'胺基酸','s'),lG=tx(s11,281,226,'葡萄糖','s');
+tx(s11,210,20,'glucose enters muscle','s');
+box(s11,10,90,110,120,'var(--lac)');tx(s11,65,110,'Muscle');
+box(s11,160,90,100,120,'var(--ac)');tx(s11,210,110,'Liver');const l1=tx(s11,210,146,'','s'),l2=tx(s11,210,164,'','s'),l3=tx(s11,210,182,'','s');
+box(s11,300,90,110,120,'var(--fuel)');tx(s11,355,110,'Blood');tx(s11,355,202,'blood glucose','s');
+box(s11,150,250,120,46,'var(--mut)');tx(s11,210,270,'Urea');tx(s11,210,287,'leaves via kidneys','s');
+const lA=tx(s11,136,226,'amino acids','s'),lG=tx(s11,281,226,'glucose','s');
 const FB=[0,1,2,3].map(()=>mk(s11,'rect',{x:22,width:86,rx:4,fill:'var(--lac)',opacity:.8}));
 mk(s11,'rect',{x:340,y:120,width:30,height:68,rx:6,fill:'var(--line)'});const sg=mk(s11,'rect',{x:340,width:30,rx:6,fill:'var(--fuel)'});
 const X11=mk(s11,'path',{d:'M56 48 L74 66 M74 48 L56 66',stroke:'var(--lac)','stroke-width':4,'stroke-linecap':'round'});
@@ -615,17 +602,16 @@ function draw11(){FB.forEach((b,i)=>{const h=15*mus;b.setAttribute('height',h.to
  c11.forEach(({R,j,c})=>ride(R,c,j<3?(t11/4+j/3)%1:(t11/1.4+j*.2)%1,j<3?(w11?0:1):(w11?1:0)))}
 function set11(v){w11=v;document.querySelectorAll('[data-w]').forEach(b=>b.classList.toggle('on',+b.dataset.w===v));
  RT.g.setAttribute('opacity',v?.25:1);X11.setAttribute('opacity',v?1:0);[RA,RG,RU].forEach(R=>R.g.setAttribute('opacity',v?1:.3));lA.setAttribute('opacity',v?1:.4);lG.setAttribute('opacity',v?1:.4);
- l1.textContent=v?'拿掉胺基':'平常也做糖，';l2.textContent=v?'碳骨架 → 葡萄糖':'但做得不多';l3.textContent=v?'胺基 → 尿素':'';
- $('q11').innerHTML=v?'<b>嚴重缺胰島素：</b>葡萄糖不容易進肌肉。肌肉的蛋白質被拆成胺基酸，肝臟拿碳骨架做糖，胺基做成尿素。結果肌肉變小，血糖反而更高。':'<b>胰島素足夠：</b>葡萄糖進得了肌肉，蛋白質的拆解和重建大致平衡，肌肉維持原來的大小，血糖也穩定。';
+ l1.textContent=v?'amino group off':'makes glucose,';l2.textContent=v?'carbons → glucose':'but not much';l3.textContent=v?'nitrogen → urea':'';
+ $('q11').innerHTML=v?'<b>Severe insulin deficiency:</b> glucose has trouble entering muscle. Muscle protein is broken down into amino acids, and the liver turns the carbon skeletons into glucose and the amino groups into urea. Muscle shrinks, yet blood glucose climbs higher.':'<b>Enough insulin:</b> glucose can enter muscle, protein breakdown and rebuilding roughly balance, muscle keeps its size, and blood glucose stays steady.';
  if(!run11)for(let i=0;i<300;i++)step11(.05);draw11()}
 document.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>set11(+b.dataset.w));
-$('p11').onclick=()=>{run11=!run11;$('p11').textContent=run11?'暫停':'播放'};if(!run11)$('p11').textContent='播放';set11(1);
+$('p11').onclick=()=>{run11=!run11;$('p11').textContent=run11?'Pause':'Play'};if(!run11)$('p11').textContent='Play';set11(1);
 
-/* ===== 圖 12：三種燃料，三個問題 ===== */
-const s12=$('s12'),FU=[['葡萄糖','6 個碳'],['脂肪酸','例：16 個碳'],['胺基酸','含有氮']];
-const Q12=[{r:[[1,'糖解 → 丙酮酸','2 塊柴','另外 2 個碳變 CO₂'],[1,'每次剪 2 個碳','8 塊柴','16 ÷ 2 ＝ 8'],[1,'先拿掉胺基','可以當柴','胺基做成尿素']],t:'<b>有氧氣時，三種都能當柴。</b>最後都變成乙醯 CoA，或直接進到克氏循環中途。脂肪酸拆出的柴最多，所以適合拿來儲存能量。'},
- {r:[[1,'糖解不用氧氣','少量 ATP','丙酮酸變成乳酸'],[0,'剪碳需要氧氣','不能用','NADH 卸不了貨'],[0,'爐子停了','幾乎不能用','要靠克氏循環']],t:'<b>缺氧時，主要只剩葡萄糖能撐。</b>糖解本身就能做出少量 ATP。脂肪酸剪碳時會產生 NADH 和 FADH₂，沒有氧氣就卸不了貨，整條路會停下來。'},
- {r:[[1,'丙酮酸接上 CO₂','可以','變成草醯乙酸'],[0,'只變成乙醯 CoA','不行','2 碳進、2 碳出'],[1,'碳骨架中途加入','大多數可以','白胺酸、離胺酸除外']],t:'<b>脂肪酸只有柴，沒有券。</b>葡萄糖和大多數胺基酸可以補草醯乙酸，也能拿去做糖。所以身體很缺糖時，會動用肌肉的蛋白質。'}];
+const s12=$('s12'),FU=[['Glucose','6 carbons'],['Fatty acid','e.g., 16 carbons'],['Amino acid','has nitrogen']];
+const Q12=[{r:[[1,'glycolysis → pyruvate','2 pieces','other 2 C become CO₂'],[1,'cut 2 carbons at a time','8 pieces','16 ÷ 2 = 8'],[1,'amino group comes off first','Yes','nitrogen → urea']],t:'<b>With oxygen, all three can be kindling.</b> They end up as acetyl-CoA or join the Krebs cycle partway through. Fatty acids give the most kindling, which makes fat a good energy store.'},
+ {r:[[1,'glycolysis needs no O₂','A little ATP','pyruvate → lactate'],[0,'cutting needs oxygen','No','NADH can’t unload'],[0,'the stove has stopped','Hardly','needs the cycle']],t:'<b>Without oxygen, glucose is the main fuel left.</b> Glycolysis alone can make a little ATP. Cutting up fatty acids produces NADH and FADH₂, which cannot unload without oxygen, so the whole route stops.'},
+ {r:[[1,'pyruvate + CO₂','Yes','→ oxaloacetate'],[0,'becomes acetyl-CoA only','No','2 C in, 2 C out'],[1,'skeletons join mid-cycle','Most can','not leucine, lysine']],t:'<b>Fatty acids bring kindling but no tickets.</b> Glucose and most amino acids can replenish oxaloacetate. Most amino acids can also be used to make glucose, which is why the body draws on muscle protein when sugar is very scarce.'}];
 const R12=FU.map(([n,u],i)=>{const y=8+i*78;box(s12,8,y,96,62,['var(--fuel)','var(--fuel)','var(--ac)'][i]);tx(s12,56,y+28,n);tx(s12,56,y+47,u,'s');
  const ok=road(s12,`M104 ${y+38} L289 ${y+38}`,'var(--ac)'),no=mk(s12,'path',{d:`M104 ${y+38} L190 ${y+38} M190 ${y+28} l20 20 M210 ${y+28} l-20 20`,fill:'none',stroke:'var(--lac)','stroke-width':3,'stroke-linecap':'round'});
  const bx=box(s12,292,y,120,62);return{ok,no,bx,y,m:tx(s12,196,y+20,'','s'),a:tx(s12,352,y+28,''),b:tx(s12,352,y+47,'','s'),d:[0,1].map(()=>mk(s12,'circle',{r:5.5,fill:'var(--fuel)',stroke:'var(--card)','stroke-width':1.5}))}});
@@ -634,7 +620,7 @@ function draw12(){R12.forEach((o,i)=>{const ok=Q12[k12].r[i][0];o.d.forEach((c,j
 function set12(q){k12=q;document.querySelectorAll('[data-q]').forEach(b=>b.classList.toggle('on',+b.dataset.q===q));
  R12.forEach((o,i)=>{const [ok,m,a,b]=Q12[q].r[i];o.ok.g.setAttribute('opacity',ok?1:0);o.no.setAttribute('opacity',ok?0:1);o.bx.setAttribute('stroke',ok?'var(--ac)':'var(--lac)');o.m.textContent=m;o.a.textContent=a;o.b.textContent=b});$('q12').innerHTML=Q12[q].t;draw12()}
 document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>set12(+b.dataset.q));
-$('p12').onclick=()=>{run12=!run12;$('p12').textContent=run12?'暫停':'播放'};if(!run12)$('p12').textContent='播放';set12(0);
+$('p12').onclick=()=>{run12=!run12;$('p12').textContent=run12?'Pause':'Play'};if(!run12)$('p12').textContent='Play';set12(0);
 
 let last=performance.now();
 function loop(now){const dt=Math.min(.05,(now-last)/1000);last=now;if(run3){sim(dt);draw3()}if(run4){u4+=dt;draw4()}if(run5){sim5(dt);draw5()}if(run6){t6+=dt;draw6()}if(run7){t7+=dt;draw7()}if(run9){t9+=dt;draw9()}if(run10){t10+=dt;draw10()}if(run11){step11(dt);draw11()}if(run12){t12+=dt;draw12()}requestAnimationFrame(loop)}
@@ -652,11 +638,11 @@ requestAnimationFrame(loop);
 #ov .zoomb{display:none}
 #ov .hint{color:var(--mut);font-size:13px;margin:4px 0 0;text-align:center}
 </style>
-<div id="ov" hidden role="dialog" aria-label="放大查看">
-<div class="top"><button data-z="in">放大 +</button><button data-z="out">縮小 −</button><button data-z="re">還原</button><button data-z="x" style="margin-left:auto">關閉</button></div>
+<div id="ov" hidden role="dialog" aria-label="Enlarge">
+<div class="top"><button data-z="in">Zoom in +</button><button data-z="out">Zoom out −</button><button data-z="re">Reset</button><button data-z="x" style="margin-left:auto">Close</button></div>
 <div id="stage"><div id="zw"></div></div>
 <div id="octl"></div>
-<p class="hint">雙指或滾輪縮放，單指拖動移動</p>
+<p class="hint">Pinch or scroll to zoom, drag to move</p>
 </div>
 
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -671,39 +657,39 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const COL={'CO₂':'var(--co2)','NADH':'var(--nadh)','FADH₂':'var(--nadh)','GTP':'var(--gtp)','H₂O':'var(--co2)'};
 
 /* ===== Krebs ===== */
-const NODES=[['檸檬酸',6],['異檸檬酸',6],['α-酮戊二酸',5],['琥珀醯 CoA',4],['琥珀酸',4],['延胡索酸',4],['蘋果酸',4],['草醯乙酸',4]];
+const NODES=[['Citrate',6],['Isocitrate',6],['α-Ketoglutarate',5],['Succinyl-CoA',4],['Succinate',4],['Fumarate',4],['Malate',4],['Oxaloacetate',4]];
 const STEPS=[
-{f:7,e:'檸檬酸合成酶',o:[],d:'2 碳的乙醯 CoA（來自葡萄糖、脂肪酸）接上 4 碳的草醯乙酸，組成 6 碳的檸檬酸。草醯乙酸就是燃料的「入場券」。'},
-{f:0,e:'烏頭酸酶',o:[],d:'把一個羥基換到旁邊的碳上，變成異檸檬酸，下一步才拆得動。氟乙酸中毒就是卡在這裡。'},
-{f:1,e:'異檸檬酸去氫酶（整個循環的節流閥）',o:['CO₂','NADH'],d:'拆下第一個碳變成 CO₂，同時把一對電子裝上 NADH。ATP 和 NADH 多時會抑制它，ADP 多時會加速，細胞靠它調節整個循環的速度。'},
-{f:2,e:'α-酮戊二酸去氫酶複合體',o:['CO₂','NADH'],d:'拆下第二個碳、再裝一台 NADH。這個酵素需要維生素 B1、B2、B3、B5 和硫辛酸；缺 B1 時這一步和進入循環前的 PDH 都會卡住。'},
-{f:3,e:'琥珀醯 CoA 合成酶',o:['GTP'],d:'把高能量的 CoA 鍵直接換成 1 個 GTP（等同 ATP），是循環裡唯一直接做出的能量貨幣。'},
-{f:4,e:'琥珀酸去氫酶（＝電子傳遞鏈複合體 II）',o:['FADH₂'],d:'電子裝上另一種貨車 FADH₂。這個酵素嵌在粒線體內膜上，直接把電子送進電子傳遞鏈。'},
-{f:5,e:'延胡索酸酶',o:['H₂O'],d:'加上一個水分子（這裡的 H₂O 是被吃進去的），變成蘋果酸。'},
-{f:6,e:'蘋果酸去氫酶',o:['NADH'],d:'裝上第三台 NADH，分子變回草醯乙酸，可以接下一個乙醯 CoA。一圈結束。'}];
+{f:7,e:'citrate synthase',o:[],d:'Acetyl-CoA (2 carbons, from glucose or fatty acids) joins oxaloacetate (4 carbons) to form citrate (6 carbons). Oxaloacetate is the fuel’s “entry ticket”.'},
+{f:0,e:'aconitase',o:[],d:'A hydroxyl group moves to the neighboring carbon, giving isocitrate, which the next step can break down. Fluoroacetate poisoning blocks the cycle here.'},
+{f:1,e:'isocitrate dehydrogenase (the throttle of the cycle)',o:['CO₂','NADH'],d:'The first carbon leaves as CO₂, and a pair of electrons is loaded onto NADH. High ATP and NADH slow this enzyme and high ADP speeds it up, so the cell uses it to set the pace of the whole cycle.'},
+{f:2,e:'α-ketoglutarate dehydrogenase complex',o:['CO₂','NADH'],d:'The second carbon leaves, and another NADH is loaded. This enzyme needs vitamins B1, B2, B3, and B5 plus lipoic acid. Without B1, both this step and PDH, just before the cycle, are blocked.'},
+{f:3,e:'succinyl-CoA synthetase',o:['GTP'],d:'The high-energy CoA bond is exchanged directly for 1 GTP (equivalent to ATP). This is the only energy currency the cycle makes directly.'},
+{f:4,e:'succinate dehydrogenase (= complex II of the electron transport chain)',o:['FADH₂'],d:'Electrons are loaded onto a different truck, FADH₂. This enzyme sits in the inner mitochondrial membrane and feeds electrons straight into the electron transport chain.'},
+{f:5,e:'fumarase',o:['H₂O'],d:'A water molecule is added (here H₂O is consumed, not produced), giving malate.'},
+{f:6,e:'malate dehydrogenase',o:['NADH'],d:'The third NADH is loaded, and the molecule is oxaloacetate again, ready for the next acetyl-CoA. One turn is complete.'}];
 const s1=$('s1'),CX=210,CY=225,R=140;
 const pt=(deg,r=R)=>[CX+r*Math.cos(deg*Math.PI/180),CY+r*Math.sin(deg*Math.PI/180)];
 const ang=i=>-90+45*i;
 mk(s1,'circle',{cx:CX,cy:CY,r:R,fill:'none',stroke:'var(--line)','stroke-width':2,'stroke-dasharray':'5 5'});
 const hl=mk(s1,'path',{fill:'none',stroke:'var(--ac)','stroke-width':6,'stroke-linecap':'round'});
-mk(s1,'text',{x:CX,y:CY-6,'text-anchor':'middle',class:'t'},'克氏循環');
-mk(s1,'text',{x:CX,y:CY+14,'text-anchor':'middle',class:'s'},'粒線體基質');
+mk(s1,'text',{x:CX,y:CY-6,'text-anchor':'middle',class:'t'},'Krebs cycle');
+mk(s1,'text',{x:CX,y:CY+14,'text-anchor':'middle',class:'s'},'mitochondrial matrix');
 const nodeEls=NODES.map(([n,c],i)=>{const [x,y]=pt(ang(i));const g=mk(s1,'g',{});
- mk(g,'rect',{x:x-46,y:y-19,width:92,height:38,rx:10,fill:'var(--card)',stroke:'var(--line)','stroke-width':1.5});
- mk(g,'text',{x,y:y-3,'text-anchor':'middle',class:'t'},n);mk(g,'text',{x,y:y+12,'text-anchor':'middle',class:'s'},c+' 個碳');return g});
+ mk(g,'rect',{x:x-49,y:y-19,width:98,height:38,rx:10,fill:'var(--card)',stroke:'var(--line)','stroke-width':1.5});
+ mk(g,'text',{x,y:y-3,'text-anchor':'middle',class:'t'},n);mk(g,'text',{x,y:y+12,'text-anchor':'middle',class:'s'},c+' carbons');return g});
 mk(s1,'rect',{x:14,y:14,width:96,height:38,rx:10,fill:'var(--fuel)'});
-mk(s1,'text',{x:62,y:30,'text-anchor':'middle',class:'w'},'乙醯 CoA');
-mk(s1,'text',{x:62,y:45,'text-anchor':'middle',class:'w'},'2 個碳（燃料）');
+mk(s1,'text',{x:62,y:30,'text-anchor':'middle',class:'w'},'Acetyl-CoA');
+mk(s1,'text',{x:62,y:45,'text-anchor':'middle',class:'w'},'2 carbons (fuel)');
 const outs=mk(s1,'g',{});
 const fuelTok=mk(s1,'circle',{r:8,fill:'var(--fuel)',opacity:0});
 const tok=mk(s1,'g',{});const tokC=mk(tok,'circle',{r:13,fill:'var(--oaa)'});const tokT=mk(tok,'text',{'text-anchor':'middle','dominant-baseline':'central',class:'w'},'4');
 let si=0,su=0,run1=!reduce,turn=0,flying=[];
 function arc(a0,a1){const [x0,y0]=pt(a0),[x1,y1]=pt(a1);return `M${x0.toFixed(1)} ${y0.toFixed(1)} A${R} ${R} 0 0 1 ${x1.toFixed(1)} ${y1.toFixed(1)}`}
 function panel(){const s=STEPS[si],to=(s.f+1)%8;
- $('k1').textContent=`步驟 ${si+1}／8`;
- $('h1').textContent=si===0?'乙醯 CoA ＋ 草醯乙酸 → 檸檬酸':`${NODES[s.f][0]} → ${NODES[to][0]}`;
- $('e1').textContent='酵素：'+s.e;
- $('c1').innerHTML=s.o.length?s.o.map(o=>`<span class="chip" style="background:${COL[o]}">${o==='H₂O'?'吃進 H₂O':o}</span>`).join(''):'<span class="k">這一步沒有產出</span>';
+ $('k1').textContent=`Step ${si+1} of 8`;
+ $('h1').textContent=si===0?'Acetyl-CoA + oxaloacetate → citrate':`${NODES[s.f][0]} → ${NODES[to][0].replace(/^[A-Z]/,c=>c.toLowerCase())}`;
+ $('e1').textContent='Enzyme: '+s.e;
+ $('c1').innerHTML=s.o.length?s.o.map(o=>`<span class="chip" style="background:${COL[o]}">${o==='H₂O'?'H₂O consumed':o}</span>`).join(''):'<span class="k">Nothing released in this step</span>';
  $('d1').textContent=s.d;
  nodeEls.forEach((g,i)=>g.firstChild.setAttribute('stroke',i===to?'var(--ac)':'var(--line)'));
  const a0=ang(s.f);hl.setAttribute('d',arc(a0,a0+45));
@@ -722,43 +708,43 @@ function draw1(dt){
  flying.forEach(f=>{f.t+=dt;const r=f.inward?R+50-50*Math.min(1,f.t/1.2):R+12+48*Math.min(1,f.t/1.2);const [fx,fy]=pt(f.a,r);f.e.setAttribute('x',fx.toFixed(1));f.e.setAttribute('y',fy.toFixed(1));f.e.setAttribute('opacity',Math.max(0,1-Math.max(0,f.t-1.2)/0.8));if(f.t>2)f.e.remove()});
  flying=flying.filter(f=>f.t<=2);
 }
-$('p1').onclick=()=>{run1=!run1;$('p1').textContent=run1?'暫停':'播放'};
+$('p1').onclick=()=>{run1=!run1;$('p1').textContent=run1?'Pause':'Play'};
 $('n1').onclick=()=>{go(1);emitted=false};$('b1').onclick=()=>{go(-1);emitted=false};
-if(!run1)$('p1').textContent='播放';
+if(!run1)$('p1').textContent='Play';
 panel();
 
 /* ===== Aerobic vs anaerobic ===== */
 const s2=$('s2');
 s2.innerHTML=`
 <rect x="150" y="12" width="120" height="36" rx="10" fill="var(--card)" stroke="var(--line)" stroke-width="1.5"/>
-<text x="210" y="35" text-anchor="middle" class="t">葡萄糖（6 碳）</text>
+<text x="210" y="35" text-anchor="middle" class="t">Glucose (6 C)</text>
 <line x1="210" y1="48" x2="210" y2="98" stroke="var(--mut)" stroke-width="1.5"/>
-<text x="200" y="66" text-anchor="end" class="s">糖解作用（細胞質）</text>
+<text x="200" y="66" text-anchor="end" class="s">Glycolysis (cytosol)</text>
 <rect x="140" y="100" width="140" height="36" rx="10" fill="var(--card)" stroke="var(--line)" stroke-width="1.5"/>
-<text x="210" y="123" text-anchor="middle" class="t">2 個丙酮酸（3 碳）</text>
+<text x="210" y="123" text-anchor="middle" class="t">2 pyruvate (3 C)</text>
 <g id="lane1">
 <path d="M180 136 L180 160 L100 160 L100 212" fill="none" stroke="var(--lac)" stroke-width="2"/>
 <text x="108" y="192" class="s">LDH</text>
 <rect x="40" y="214" width="120" height="36" rx="10" fill="var(--card)" stroke="var(--lac)" stroke-width="1.5"/>
-<text x="100" y="237" text-anchor="middle" class="t">2 個乳酸</text>
+<text x="100" y="237" text-anchor="middle" class="t">2 lactate</text>
 <path d="M40 244 L22 244 L22 88 L204 88" fill="none" stroke="var(--nadh)" stroke-width="1.5" stroke-dasharray="4 4"/>
-<text x="32" y="108" class="s">NAD⁺ 送回去，糖解才能繼續</text>
-<text x="100" y="272" text-anchor="middle" class="s">→ 血液 → 肝臟（Cori 循環）</text>
+<text x="32" y="108" class="s">NAD⁺ goes back</text><text x="32" y="122" class="s">so glycolysis</text><text x="32" y="136" class="s">can continue</text>
+<text x="100" y="272" text-anchor="middle" class="s">→ blood → liver (Cori cycle)</text>
 </g>
 <g id="lane2">
 <rect x="232" y="150" width="176" height="222" rx="14" fill="none" stroke="var(--ac)" stroke-width="1.5" stroke-dasharray="6 5"/>
-<text x="242" y="168" class="s">粒線體</text>
+<text x="242" y="168" class="s">Mitochondrion</text>
 <path d="M280 118 L320 118 L320 184" fill="none" stroke="var(--ac)" stroke-width="2"/>
 <text x="326" y="168" class="s">PDH</text>
 <rect x="262" y="186" width="116" height="30" rx="10" fill="var(--card)" stroke="var(--ac)" stroke-width="1.5"/>
-<text x="320" y="206" text-anchor="middle" class="t">乙醯 CoA</text>
+<text x="320" y="206" text-anchor="middle" class="t">Acetyl-CoA</text>
 <line x1="320" y1="216" x2="320" y2="232" stroke="var(--ac)" stroke-width="2"/>
 <circle cx="320" cy="262" r="30" fill="var(--card)" stroke="var(--ac)" stroke-width="1.5"/>
-<text x="320" y="266" text-anchor="middle" class="s">克氏循環</text>
+<text x="320" y="260" text-anchor="middle" class="s">Krebs</text><text x="320" y="273" text-anchor="middle" class="s">cycle</text>
 <line x1="320" y1="292" x2="320" y2="310" stroke="var(--ac)" stroke-width="2"/>
 <rect x="252" y="312" width="136" height="46" rx="10" fill="var(--card)" stroke="var(--ac)" stroke-width="1.5"/>
-<text x="320" y="331" text-anchor="middle" class="t">電子傳遞鏈</text>
-<text id="etc2" x="320" y="349" text-anchor="middle" class="s">O₂ 接走電子 → H₂O</text>
+<text x="320" y="331" text-anchor="middle" class="t">Electron transport</text>
+<text id="etc2" x="320" y="349" text-anchor="middle" class="s">O₂ + electrons → H₂O</text>
 </g>
 <g id="fx2"></g>
 <g id="tk2"></g>`;
@@ -773,37 +759,37 @@ const L=(a,b,u)=>a+(b-a)*u;
 function chip(txt,x,y,col){const e=mk(fx2,'text',{x,y,'font-size':12,'font-weight':800,fill:col},txt);fl2.push({e,t:0,y})}
 function setO2(v){o2=v;t2=0;fired={};$('o2').classList.toggle('on',v);$('no2').classList.toggle('on',!v);
  $('lane2').setAttribute('opacity',v?1:0.3);$('lane1').setAttribute('opacity',v?0.35:1);
- $('etc2').textContent=v?'O₂ 接走電子 → H₂O':'沒有 O₂ → 停擺';}
+ $('etc2').textContent=v?'O₂ + electrons → H₂O':'No O₂ → stalled';}
 function status(s){if($('st2').textContent!==s)$('st2').textContent=s}
 function draw2(dt){
  if(run2)t2+=dt;
  const T=o2?6:4.6,u=t2%T;if(u<dt*1.5&&t2>0.1)fired={};
  const once=(k,fn)=>{if(!fired[k]){fired[k]=1;fn()}};
  if(u<1){const k=ease(u);put(g1,210,L(30,110,k));putT(g1t,210,L(30,110,k));pyr.forEach(p=>{put(p.c,0,0,0);putT(p.t,0,0,0)});
-  if(u>0.55)once('gly',()=>{chip('+2 ATP',222,72,'var(--gtp)');chip('+2 NADH',222,90,'var(--nadh)')});status('糖解作用：葡萄糖拆成 2 個丙酮酸，賺 2 個 ATP、2 個 NADH。累計 ATP：2')}
+  if(u>0.55)once('gly',()=>{chip('+2 ATP',222,72,'var(--gtp)');chip('+2 NADH',222,90,'var(--nadh)')});status('Glycolysis: glucose is split into 2 pyruvate, for a gain of 2 ATP and 2 NADH. ATP so far: 2')}
  else{put(g1,0,0,0);putT(g1t,0,0,0);
   if(o2){
    let x,y,op=1;
-   if(u<2.1){const k=ease((u-1)/1.1);x=L(210,320,k);y=k<0.5?L(118,118,k):L(118,201,(k-0.5)*2);if(u>1.7)once('pdh',()=>chip('CO₂ ＋ NADH',330,150,'var(--nadh)'));status('有氧：丙酮酸進入粒線體，PDH 拆掉一個碳，變成乙醯 CoA。')}
-   else if(u<3.5){const k=(u-2.1)/1.4;x=320+30*Math.sin(k*2*Math.PI);y=262-30*Math.cos(k*2*Math.PI);if(u>2.8)once('kr',()=>chip('CO₂ NADH FADH₂ GTP',240,240,'var(--nadh)'));status('克氏循環：再拆掉剩下的碳，裝滿電子貨車，另外直接做出 GTP。累計 ATP：4')}
-   else if(u<4.4){const k=ease((u-3.5)/0.9);x=320;y=L(292,335,k);op=1-k*0.6;status('電子傳遞鏈：貨車卸下電子，電子一路往下掉，最後交給氧氣變成水。')}
-   else{x=320;y=335;op=0;once('etc',()=>chip('＋約 26–28 ATP',262,300,'var(--gtp)'));status('完成：一顆葡萄糖共約 30–32 個 ATP，碳全部變成 CO₂。')}
+   if(u<2.1){const k=ease((u-1)/1.1);x=L(210,320,k);y=k<0.5?L(118,118,k):L(118,201,(k-0.5)*2);if(u>1.7)once('pdh',()=>chip('CO₂ + NADH',330,150,'var(--nadh)'));status('With oxygen: pyruvate enters the mitochondria, where PDH removes one carbon to give acetyl-CoA.')}
+   else if(u<3.5){const k=(u-2.1)/1.4;x=320+30*Math.sin(k*2*Math.PI);y=262-30*Math.cos(k*2*Math.PI);if(u>2.8)once('kr',()=>chip('CO₂ NADH FADH₂ GTP',240,240,'var(--nadh)'));status('Krebs cycle: the remaining carbons are removed, the electron trucks are filled, and GTP is made directly. ATP so far: 4 (counting GTP)')}
+   else if(u<4.4){const k=ease((u-3.5)/0.9);x=320;y=L(292,335,k);op=1-k*0.6;status('Electron transport: the trucks unload their electrons, which move down the chain and are finally passed to oxygen, forming water.')}
+   else{x=320;y=335;op=0;once('etc',()=>chip('+ ~26–28 ATP',242,308,'var(--gtp)'));status('Done: one glucose yields about 30–32 ATP, and all its carbons have become CO₂.')}
    pyr.forEach((p,i)=>{put(p.c,x+(i?7:-7),y,op);putT(p.t,x+(i?7:-7),y,op)});put(nad,0,0,0);
   }else{
    if(u<2.2){const k=ease((u-1)/1.2);let x,y;if(k<0.3){x=180;y=L(118,160,k/0.3)}else if(k<0.65){x=L(180,100,(k-0.3)/0.35);y=160}else{x=100;y=L(160,232,(k-0.65)/0.35)}
     pyr.forEach((p,i)=>{put(p.c,x+(i?7:-7),y);putT(p.t,x+(i?7:-7),y)});
-    if(u>1.9)once('ldh',()=>chip('NADH → NAD⁺',110,205,'var(--nadh)'));status('沒有氧氣：粒線體停擺，丙酮酸拿走 NADH 的電子，變成乳酸。')}
+    if(u>1.9)once('ldh',()=>chip('NADH → NAD⁺',136,205,'var(--nadh)'));status('Without oxygen: the mitochondria stall, and pyruvate takes the electrons from NADH and becomes lactate.')}
    else{pyr.forEach((p,i)=>{p.c.setAttribute('fill','var(--lac)');put(p.c,100+(i?7:-7),232);putT(p.t,100+(i?7:-7),232)});
     const k=Math.min(1,(u-2.2)/1.6);let x,y;const P=[[40,244],[22,244],[22,88],[204,88]];const seg=k*3,j=Math.min(2,Math.floor(seg)),f=seg-j;x=L(P[j][0],P[j+1][0],f);y=L(P[j][1],P[j+1][1],f);put(nad,x,y,k<1?1:0);
-    status('NAD⁺ 被送回糖解，下一顆葡萄糖才能繼續拆。整趟只賺 2 個 ATP，乳酸排進血液。')}
+    status('NAD⁺ returns to glycolysis so that the next glucose can be split. The whole trip earns only 2 ATP, and the lactate passes into the blood.')}
    if(u<2.2)pyr.forEach(p=>p.c.setAttribute('fill','var(--fuel)'));
   }}
  fl2.forEach(f=>{f.t+=dt;f.e.setAttribute('y',(f.y-14*f.t).toFixed(1));f.e.setAttribute('opacity',Math.max(0,1-f.t/1.8));if(f.t>1.8)f.e.remove()});
  fl2=fl2.filter(f=>f.t<=1.8);
 }
 $('o2').onclick=()=>setO2(true);$('no2').onclick=()=>setO2(false);
-$('p2').onclick=()=>{run2=!run2;$('p2').textContent=run2?'暫停':'播放'};
-if(!run2)$('p2').textContent='播放';
+$('p2').onclick=()=>{run2=!run2;$('p2').textContent=run2?'Pause':'Play'};
+if(!run2)$('p2').textContent='Play';
 setO2(true);
 
 let last=performance.now();
