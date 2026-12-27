@@ -36,6 +36,29 @@ header p{color:var(--mut);margin:10px 0 0;max-width:62ch}
 <p>Follow the carbons and the electrons. The Krebs cycle breaks fuel down to CO₂ and loads the electrons onto trucks. Without oxygen, the cell is left with a shortcut that is fast but wasteful. Tap a figure to enlarge it, and pinch to zoom. The last part explains <a href="#keto" style="color:inherit">how ketoacidosis happens</a>.</p>
 <p class="note" style="border-left:4px solid var(--mut);padding-left:12px"><b>Before you read:</b> Written for health professionals and for adults who want to understand medical science. This is educational content. It is not a substitute for diagnosis, treatment, or medication advice. If you feel unwell, seek medical care. Diagnostic values were checked on December 26, 2026 against the 2024 consensus report on hyperglycemic crises in adults with diabetes.</p>
 </header>
+<!-- MAP:BEGIN -->
+<style>
+.lmap{margin-top:14px;margin-bottom:20px}
+.lmap h2{font-size:18px;margin-bottom:8px}
+.lmap .go{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.lmap .go a{display:block;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:14px;padding:12px 14px;color:inherit;text-decoration:none}
+.lmap .go b{display:block;font-weight:800}
+.lmap .go span{color:var(--mut);font-size:14px}
+.lmap p{margin:10px 0 0;font-size:14px;color:var(--mut)}
+.lmap p a{color:inherit;display:inline-block;padding:3px 0}
+.lmap a:focus-visible,.cite a:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+</style>
+<nav class="wrap lmap" aria-label="Learning map">
+<h2>This page has three stops</h2>
+<div class="go">
+<a href="#k" style="--c:var(--fuel)"><b>1. Follow the carbon</b><span>Acetyl-CoA enters the Krebs cycle, and its carbons leave as CO₂</span></a>
+<a href="#a" style="--c:var(--nadh)"><b>2. Electrons and oxygen</b><span>How electrons reach O₂, and the detour when oxygen is short</span></a>
+<a href="#keto" style="--c:var(--lac)"><b>3. Ketoacidosis</b><span>Why fat turns the blood acidic when insulin is lacking</span></a>
+</div>
+<p><b>Start stop 3 with:</b>&nbsp;<a href="#keto">the five steps</a> → <a href="#ticket">the ticket</a> → <a href="#makesugar">why the liver makes glucose</a> → <a href="#ratio">the ratio</a> → <a href="#when">when it happens</a> → <a href="#causes">four causes</a></p>
+<p><b>To go deeper:</b>&nbsp;<a href="#fatsugar">fat and glucose</a> · <a href="#pyruvate">pyruvate</a> · <a href="#amino">amino acids</a> · <a href="#names">similar names</a> · <a href="#ketoacid">two meanings of “keto acid”</a></p>
+</nav>
+<!-- MAP:END -->
 
 <style>
 section{padding:22px 0 30px}
@@ -120,9 +143,31 @@ th{font-weight:800;background:var(--band)}
 <li><b>Sepsis:</b> tissue hypoxia is one cause, but not the only one. Stress hormones speed up glycolysis, so lactate can rise even when oxygen is available.</li>
 </ul>
 <p style="margin:0">Blood lactate therefore reflects the balance between production and use. It is not simply a marker of oxygen lack.</p>
-<p style="margin:8px 0 0;font-size:13px;color:var(--mut)">References:&nbsp;<a href="https://doi.org/10.1016/j.cmet.2018.03.008" target="_blank" rel="noopener" style="color:inherit">Brooks 2018</a> (lactate also forms under aerobic conditions)· <a href="https://doi.org/10.1378/chest.15-1703" target="_blank" rel="noopener" style="color:inherit">Suetrong 2016</a> (lactate in sepsis is not all anaerobic)· <a href="https://doi.org/10.1186/s13054-014-0503-3" target="_blank" rel="noopener" style="color:inherit">Garcia-Alvarez 2014</a> (stress hormones and glycolysis)</p>
+<p style="margin:8px 0 0;font-size:13px;color:var(--mut)">References:&nbsp;<a href="https://doi.org/10.1016/j.cmet.2018.03.008" target="_blank" rel="noopener" style="color:inherit">Brooks 2018</a> (lactate also forms under aerobic conditions)· <a href="https://doi.org/10.1378/chest.15-1703" target="_blank" rel="noopener" style="color:inherit">Suetrong 2016</a> (lactate in sepsis is not all anaerobic)· <a href="https://doi.org/10.1186/s13054-014-0503-3" target="_blank" rel="noopener" style="color:inherit">Garcia-Alvarez 2014</a> (stress hormones and glycolysis). All three are reviews.</p>
 </div>
 <p class="note">Clinically, shock or severe hypoxia makes tissues rely more on the anaerobic route, and lactate may rise. The liver can turn lactate back into glucose (the Cori cycle), at a cost in ATP. The ATP yields are commonly used estimates; older textbooks often give 36–38.</p>
+<!-- CHECK:BEGIN -->
+<style>
+.cq{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:10px}
+.cq p{margin:0 0 8px}
+.cq .opts{display:grid;gap:8px}
+.cq button{text-align:start;border-radius:12px;padding:8px 14px;line-height:1.45}
+.cq button.ok{border-color:#2e9d57;background:light-dark(#e7f6ec,#163322)}
+.cq button.no{border-color:#d4553a;background:light-dark(#fbe9e5,#3a1d17)}
+.cq .why{margin:10px 0 0;color:var(--mut);font-size:15px}
+#check{font-size:19px;font-weight:800;margin:26px 0 4px}
+</style>
+<h3 id="check">Pause: three quick questions</h3>
+<div class="cq" data-a="2"><p><b>1. Does the Krebs cycle use O₂ directly?</b></p><div class="opts"><button>Yes, in every step</button><button>Yes, but only in the two steps that release CO₂</button><button>No. O₂ accepts electrons at the last stop of the electron transport chain</button></div><div role="status"><p class="why" hidden><b></b> No step of the Krebs cycle uses O₂ directly. But without O₂, NADH cannot unload its electrons, NAD⁺ runs low, and the cycle slows down too.</p></div></div>
+<div class="cq" data-a="0"><p><b>2. Why does making lactate keep glycolysis going?</b></p><div class="opts"><button>NADH turns back into NAD⁺, so glycolysis has empty trucks again</button><button>Lactate turns directly into ATP</button><button>Lactate brings in oxygen</button></div><div role="status"><p class="why" hidden><b></b> Glycolysis needs NAD⁺ to accept electrons. Turning pyruvate into lactate makes no extra ATP. Its value is that NAD⁺ can be reused in the cytosol.</p></div></div>
+<div class="cq" data-a="1"><p><b>3. Red blood cells carry plenty of oxygen. Why do they still make lactate?</b></p><div class="opts"><button>Hemoglobin holds the oxygen too tightly</button><button>Mature red blood cells have no mitochondria</button><button>Red blood cells can burn only fat</button></div><div role="status"><p class="why" hidden><b></b> The Krebs cycle and the electron transport chain both need mitochondria. Mature red blood cells have none and rely on glycolysis, so they make lactate however much oxygen there is.</p></div></div>
+<script>
+document.querySelectorAll('.cq').forEach(c=>{const B=[...c.querySelectorAll('button')],w=c.querySelector('.why'),a=+c.dataset.a;
+ B.forEach((b,i)=>b.onclick=()=>{if(c.dataset.done)return;c.dataset.done=1;
+  B[a].classList.add('ok');B[a].prepend('✓ ');if(i!==a){b.classList.add('no');b.prepend('✗ ')}
+  B.forEach(x=>x.setAttribute('aria-disabled','true'));w.firstChild.textContent=i===a?'Correct.':'The answer is the one with the check mark.';w.hidden=false})});
+</script>
+<!-- CHECK:END -->
 </div></section>
 
 <style>
@@ -133,7 +178,15 @@ th{font-weight:800;background:var(--band)}
 #keto .stack+.note{margin-top:14px}
 #keto .steps+p{margin-top:14px}
 #keto .src{font-size:13px;color:var(--mut);margin:14px 0 0}
-#keto .src a{color:inherit}
+#keto .src a,.cite a{color:inherit}
+#keto ol.src{padding-left:2.2em;margin-top:8px}
+#keto ol.src li{padding:3px 0}
+#keto ol.src li:target{background:var(--band);outline:2px solid var(--ac);border-radius:6px}
+.ev{display:inline-block;font-size:11px;font-weight:800;border:1px solid var(--line);border-radius:8px;padding:0 7px;color:var(--ink)}
+.cite{font-size:12px;white-space:nowrap}
+.cite a{text-decoration:none;color:var(--mut);padding:4px 1px}
+.cite a:hover{text-decoration:underline}
+#fatsugar::after,#pyruvate::after,#amino::after,#names::after,#ketoacid::after{content:"Optional";display:inline-block;margin-left:8px;font-size:12px;font-weight:500;color:var(--mut);border:1px solid var(--line);border-radius:9px;padding:0 8px;vertical-align:middle}
 </style>
 
 <section id="keto"><div class="wrap">
@@ -151,13 +204,13 @@ th{font-weight:800;background:var(--band)}
 <tr><td>Oxaloacetate</td><td>The entry ticket: each piece of kindling needs one to get into the stove (<a href="#ticket" style="color:inherit">why it matters</a>)</td></tr>
 </tbody></table>
 <ul class="steps">
-<li><b>1. The gatekeeper is gone.</b> With too little insulin, the shed door swings open and a flood of fat (as fatty acids) reaches the liver.</li>
+<li><b>1. The gatekeeper is gone.</b> With too little insulin, the shed door swings open and a flood of fat (as fatty acids) reaches the liver. <span class="cite"><a href="#r1">[1]</a><a href="#r2">[2]</a></span></li>
 <li><b>2. Kindling piles up.</b> In the liver, the fatty acids become a large amount of acetyl-CoA, waiting to enter the stove.</li>
 <li><b>3. Tickets run short.</b> Without insulin, muscle and fat cells have trouble using blood glucose, while the liver receives a “not enough sugar” signal and makes glucose as fast as it can. Making glucose uses up oxaloacetate, the ticket.</li>
-<li><b>4. The kindling is rerouted.</b> There is too much kindling and too few tickets. Acetyl-CoA that cannot enter the stove is joined in pairs to form <b>ketone bodies</b>, which go into the blood as fuel for the brain and muscles.</li>
+<li><b>4. The kindling is rerouted.</b> There is too much kindling and too few tickets. Acetyl-CoA that cannot enter the stove is joined in pairs to form <b>ketone bodies</b>, which go into the blood as fuel for the brain and muscles. <span class="cite"><a href="#r11">[11]</a></span></li>
 <li><b>5. The blood turns acidic.</b> Ketone bodies are acidic. A small amount is soaked up by the “sponge” in the blood (HCO₃⁻, the buffer). When there is too much, the sponge is full and the blood becomes acidic. That is <b>ketoacidosis</b>.</li>
 </ul>
-<p class="note"><b>Keep in mind:</b> “too few tickets” is only part of the explanation. For ketone bodies to rise sharply, two switches must also be on: fat tissue releases a lot of fatty acids (step 1), and the CPT1 gate in the liver opens so that they can enter the mitochondria (<a href="#ratio" style="color:inherit">see the figure below</a>).</p>
+<p class="note"><b>Keep in mind:</b> “too few tickets” is only part of the explanation. For ketone bodies to rise sharply, two switches must also be on: fat tissue releases a lot of fatty acids (step 1), and the CPT1 gate in the liver opens so that they can enter the mitochondria (<a href="#ratio" style="color:inherit">see the figure below</a>). <span class="cite"><a href="#r2">[2]</a></span></p>
 <p>The animation below shows these five steps. Use the buttons to see what changes when the gatekeeper is there, half there, or gone.</p>
 <div class="fig">
 <div class="box"><svg id="s3" viewBox="0 0 420 440" role="img" aria-label="Animation of fatty acids entering the liver, becoming acetyl-CoA, and going to the Krebs cycle or to ketone bodies, with three insulin states to choose from"></svg></div>
@@ -172,7 +225,7 @@ th{font-weight:800;background:var(--band)}
 <li><b>1. No ticket, no first step.</b> Acetyl-CoA carries 2 carbons. The first step of the Krebs cycle attaches them to oxaloacetate (4 carbons) to make citrate (6 carbons). Without oxaloacetate, none of the other 7 steps can follow.</li>
 <li><b>2. The ticket comes back after use.</b> One turn releases 2 carbons (as CO₂). The 4 that remain become oxaloacetate again. So a handful of tickets can normally be reused over and over.</li>
 <li><b>3. The danger is losing it.</b> When the liver makes glucose, oxaloacetate leaves the stove to be turned into sugar, and it does not come back (<a href="#makesugar" style="color:inherit">why the liver makes glucose</a>).</li>
-<li><b>4. Fat cannot make new tickets.</b> Acetyl-CoA from fatty acids brings 2 carbons in, and 2 carbons go out, so there is no net gain of tickets. New tickets come mainly from sugar (through <a href="#pyruvate" style="color:inherit">pyruvate</a>), and some amino acids can help. When insulin is lacking, most new tickets are also taken to make glucose.</li>
+<li><b>4. Fat cannot make new tickets.</b> Acetyl-CoA from fatty acids brings 2 carbons in, and 2 carbons go out, so there is no net gain of tickets. New tickets come mainly from sugar (through <a href="#pyruvate" style="color:inherit">pyruvate</a>), and some amino acids can help. When insulin is lacking, most new tickets are also taken to make glucose. <span class="cite"><a href="#r6">[6]</a><a href="#r7">[7]</a></span></li>
 </ul>
 <p>The result is a paradox: <b>the kindling is piled high, yet the stove cannot burn it fast enough.</b> An old biochemistry saying puts it this way: “Fats burn in the flame of carbohydrates.”</p>
 <div class="fig">
@@ -212,7 +265,7 @@ th{font-weight:800;background:var(--band)}
 <tr><td>Diabetes with insulin deficiency</td><td>Very low</td><td>Also making glucose, even though blood glucose is already high, because the liver mainly follows hormonal signals</td></tr>
 </tbody></table>
 <ul class="steps">
-<li><b>Why oxaloacetate, of all things?</b> Several steps from glucose to pyruvate are one-way streets and cannot simply run backward. To turn pyruvate back into glucose, the liver takes a detour through oxaloacetate. That puts oxaloacetate at a crossroads: inside the stove it is a ticket, and outside it is raw material for glucose.</li>
+<li><b>Why oxaloacetate, of all things?</b> Several steps from glucose to pyruvate are one-way streets and cannot simply run backward. To turn pyruvate back into glucose, the liver takes a detour through oxaloacetate. That puts oxaloacetate at a crossroads: inside the stove it is a ticket, and outside it is raw material for glucose. <span class="cite"><a href="#r8">[8]</a></span></li>
 </ul>
 
 <h3 class="sub" id="pyruvate">What is pyruvate, and why does it matter?</h3>
@@ -242,7 +295,7 @@ th{font-weight:800;background:var(--band)}
 <ul class="steps">
 <li><b>1. The amino group comes off first.</b> It contains nitrogen, which the stove cannot burn. The liver turns it into urea, and the kidneys excrete it.</li>
 <li><b>2. The carbon skeletons use different doors.</b> Some become pyruvate, some become acetyl-CoA, and some join the Krebs cycle partway through.</li>
-<li><b>3. Most can make new tickets.</b> Only leucine and lysine cannot do so at all. Like fatty acids, they supply only kindling.</li>
+<li><b>3. Most can make new tickets.</b> Only leucine and lysine cannot do so at all. Like fatty acids, they supply only kindling. <span class="cite"><a href="#r9">[9]</a></span></li>
 </ul>
 <table class="stack">
 <thead><tr><th>Fuel</th><th>Kindling?</th><th>New tickets and glucose?</th></tr></thead>
@@ -297,10 +350,10 @@ th{font-weight:800;background:var(--band)}
 
 <h3 class="sub" id="ratio">The ratio: how does the liver choose between storing sugar and making ketones?</h3>
 <p>There is a sixth character: <b>glucagon</b>. It is like a foreman beside the stove, urging the liver to release glucose, burn more fatty acids, and make ketone bodies. Which one the liver follows depends on the <b>insulin-to-glucagon ratio</b>, not on either hormone alone.</p>
-<p><b>In one sentence: when the ratio is high, the liver stores sugar; when it falls, the liver switches to burning fat and making ketone bodies.</b></p>
+<p><b>In one sentence: when the ratio is high, the liver stores sugar; when it falls, the liver switches to burning fat and making ketone bodies.</b> <span class="cite"><a href="#r1">[1]</a></span></p>
 <ul class="steps">
-<li><b>1. The gatekeeper controls the shed door.</b> When insulin falls, fat tissue releases more fatty acids. In human studies, glucagon at ordinary concentrations had almost no effect on this door.</li>
-<li><b>2. The foreman controls the gate in the liver.</b> When glucagon is relatively high, malonyl-CoA in the liver falls. Malonyl-CoA normally holds the CPT1 gate shut. Once it falls, fatty acids can enter the mitochondria and become ketone bodies.</li>
+<li><b>1. The gatekeeper controls the shed door.</b> When insulin falls, fat tissue releases more fatty acids. In human studies, glucagon at ordinary concentrations had almost no effect on this door. <span class="cite"><a href="#r3">[3]</a></span></li>
+<li><b>2. The foreman controls the gate in the liver.</b> When glucagon is relatively high, malonyl-CoA in the liver falls. Malonyl-CoA normally holds the CPT1 gate shut. Once it falls, fatty acids can enter the mitochondria and become ketone bodies. <span class="cite"><a href="#r2">[2]</a></span></li>
 <li><b>3. Both happen together.</b> Ketone bodies rise sharply only when wood keeps arriving and the gate is open.</li>
 </ul>
 <div class="fig" style="margin-top:12px">
@@ -313,7 +366,7 @@ th{font-weight:800;background:var(--band)}
 <h3 class="sub">Fasting also produces ketone bodies. Why is it usually harmless?</h3>
 <p>Ketone bodies are useful. The brain can hardly burn fatty acids directly, so during a fast it relies on ketone bodies. The difference is whether the gatekeeper is still there.</p>
 <ul class="steps">
-<li><b>Fasting ketosis (physiological).</b> Insulin falls but does not reach zero. The gatekeeper is still there and has only left the door ajar. After 5–7 days without food, β-hydroxybutyrate is about 2.5–4.5 mmol/L. Production roughly matches use, and blood pH usually stays normal.</li>
+<li><b>Fasting ketosis (physiological).</b> Insulin falls but does not reach zero. The gatekeeper is still there and has only left the door ajar. After 5–7 days without food, β-hydroxybutyrate is about 2.5–4.5 mmol/L. Production roughly matches use, and blood pH usually stays normal. <span class="cite"><a href="#r13">[13]</a></span></li>
 <li><b>Ketoacidosis (pathological).</b> The gatekeeper is almost gone, epinephrine and cortisol keep calling for more wood, and glucagon pushes the liver to make more ketone bodies. Production far exceeds use.</li>
 </ul>
 
@@ -325,7 +378,7 @@ th{font-weight:800;background:var(--band)}
 </ul>
 
 <h3 class="sub" id="when">When does it become ketoacidosis?</h3>
-<p><b>In one sentence: a <a href="#ratio" style="color:inherit">falling ratio</a> is only the start; it becomes ketoacidosis when ketone bodies are made faster than they are used and nothing stops it.</b> Usually several of these come together:</p>
+<p><b>In one sentence: a <a href="#ratio" style="color:inherit">falling ratio</a> is only the start; it becomes ketoacidosis when ketone bodies are made faster than they are used and nothing stops it.</b> Usually several of these come together: <span class="cite"><a href="#r1">[1]</a><a href="#r10">[10]</a></span></p>
 <ul class="steps">
 <li><b>1. A severe shortage of insulin.</b> There may be almost none (new-onset type 1 diabetes, missed insulin), or some but not enough (infection, surgery, or late pregnancy, when the body needs more).</li>
 <li><b>2. A rise in stress hormones.</b> During illness, injury, or dehydration, epinephrine and cortisol rise, so insulin falls even further short and more fat is released.</li>
@@ -333,7 +386,7 @@ th{font-weight:800;background:var(--band)}
 </ul>
 <p>In a healthy person after an overnight fast, insulin is still present and can narrow the door when ketone bodies rise, so it does not usually get this far.</p>
 
-<h3 class="sub">Four causes, one pathway</h3>
+<h3 class="sub" id="causes">Four causes, one pathway</h3>
 <p>Use the buttons to see where each cause tips the first domino.</p>
 <div class="fig">
 <div class="box"><svg id="s4" viewBox="0 0 420 372" role="img" aria-label="Chain of cause and effect for four causes of ketoacidosis"></svg></div>
@@ -343,16 +396,34 @@ th{font-weight:800;background:var(--band)}
 <table class="stack">
 <thead><tr><th>Type</th><th>Why insulin falls short</th><th>Blood glucose</th><th>Easy to miss</th></tr></thead>
 <tbody>
-<tr><td>Diabetic ketoacidosis (DKA)</td><td>New-onset type 1 diabetes, missed insulin, or a surge in demand from stress such as infection</td><td>Usually very high, but below 200 mg/dL in about 10% of cases</td><td>Osmotic diuresis causes dehydration, which raises stress hormones further, so it accelerates</td></tr>
-<tr><td>SGLT2 inhibitor–associated (euglycemic DKA)</td><td>Glucose is lost in the urine, blood glucose falls, and insulin secretion or dose falls with it; glucagon becomes relatively high</td><td>Can be below 200 mg/dL</td><td>Easily missed because glucose is not high; urine ketones may underestimate, so measure blood β-hydroxybutyrate if it is suspected</td></tr>
-<tr><td>Starvation</td><td>A long time without food lowers blood glucose and insulin</td><td>Normal or low</td><td>Usually stops at ketosis; in late pregnancy or serious illness it can become true acidosis</td></tr>
-<tr><td>Alcohol</td><td>Heavy drinking followed by vomiting and not eating; glycogen runs out, with a stress response to dehydration</td><td>Usually low or normal, occasionally high</td><td>Alcohol metabolism generates a lot of NADH, which shifts ketones toward β-hydroxybutyrate, so urine strips underestimate them; lactate is often raised too</td></tr>
+<tr><td>Diabetic ketoacidosis (DKA)</td><td>New-onset type 1 diabetes, missed insulin, or a surge in demand from stress such as infection</td><td>Usually very high, but below 200 mg/dL in about 10% of cases <span class="cite"><a href="#r10">[10]</a></span></td><td>Osmotic diuresis causes dehydration, which raises stress hormones further, so it accelerates</td></tr>
+<tr><td>SGLT2 inhibitor–associated (euglycemic DKA)</td><td>Glucose is lost in the urine, blood glucose falls, and insulin secretion or dose falls with it; glucagon becomes relatively high <span class="cite"><a href="#r4">[4]</a><a href="#r12">[12]</a></span></td><td>Can be below 200 mg/dL <span class="cite"><a href="#r10">[10]</a></span></td><td>Easily missed because glucose is not high; urine ketones may underestimate, so measure blood β-hydroxybutyrate if it is suspected</td></tr>
+<tr><td>Starvation</td><td>A long time without food lowers blood glucose and insulin</td><td>Normal or low</td><td>Usually stops at ketosis; in late pregnancy or serious illness it can become true acidosis <span class="cite"><a href="#r15">[15]</a></span></td></tr>
+<tr><td>Alcohol</td><td>Heavy drinking followed by vomiting and not eating; glycogen runs out, with a stress response to dehydration</td><td>Usually low or normal, occasionally high</td><td>Alcohol metabolism generates a lot of NADH, which shifts ketones toward β-hydroxybutyrate, so urine strips underestimate them; lactate is often raised too <span class="cite"><a href="#r1">[1]</a><a href="#r14">[14]</a></span></td></tr>
 </tbody></table>
-<p class="note">Less common causes include chronic salicylate (aspirin-type) poisoning and continuous kidney replacement therapy.</p>
-<p class="note"><b>Why do urine ketone strips underestimate?</b> The strips detect acetoacetate, not β-hydroxybutyrate, the main ketoacid in DKA. During recovery, β-hydroxybutyrate is converted back to acetoacetate, so the strips may instead overestimate. The 2024 consensus report therefore recommends measuring β-hydroxybutyrate in blood. With SGLT2 inhibitors, the kidneys may also hold on to more ketones, which would lower urine ketones further. This is only a possible mechanism, based mainly on phlorizin, an older drug of the same type. In adults, a diagnosis of DKA requires all three of the following: glucose ≥ 200 mg/dL (11.1 mmol/L) or a history of diabetes; β-hydroxybutyrate ≥ 3.0 mmol/L or urine ketones 2+ or greater; and pH &lt; 7.3 and/or HCO₃⁻ &lt; 18 mmol/L.</p>
-<p class="note"><b>Why is insulin essential in treating DKA?</b> Insulin does more than lower glucose: it shuts the shed door and stops ketone production. The same is true of euglycemic DKA, where glucose is not high, so glucose is given along with the insulin. <b>Check potassium before giving insulin:</b> insulin drives potassium into cells. If serum potassium is below 3.5 mmol/L, potassium is replaced first and insulin is delayed, to avoid life-threatening arrhythmias and respiratory muscle weakness.</p>
+<p class="note">Less common causes include chronic salicylate (aspirin-type) poisoning and continuous kidney replacement therapy. <span class="cite"><a href="#r1">[1]</a></span></p>
+<p class="note"><b>Why do urine ketone strips underestimate?</b> The strips detect acetoacetate, not β-hydroxybutyrate, the main ketoacid in DKA. During recovery, β-hydroxybutyrate is converted back to acetoacetate, so the strips may instead overestimate. The 2024 consensus report therefore recommends measuring β-hydroxybutyrate in blood. With SGLT2 inhibitors, the kidneys may also hold on to more ketones, which would lower urine ketones further. This is only a possible mechanism, based mainly on phlorizin, an older drug of the same type. <span class="cite"><a href="#r5">[5]</a><a href="#r12">[12]</a></span> In adults, a diagnosis of DKA requires all three of the following: glucose ≥ 200 mg/dL (11.1 mmol/L) or a history of diabetes; β-hydroxybutyrate ≥ 3.0 mmol/L or urine ketones 2+ or greater; and pH &lt; 7.3 and/or HCO₃⁻ &lt; 18 mmol/L. <span class="cite"><a href="#r10">[10]</a></span></p>
+<p class="note"><b>Why is insulin essential in treating DKA?</b> Insulin does more than lower glucose: it shuts the shed door and stops ketone production. The same is true of euglycemic DKA, where glucose is not high, so glucose is given along with the insulin. <b>Check potassium before giving insulin:</b> insulin drives potassium into cells. If serum potassium is below 3.5 mmol/L, potassium is replaced first and insulin is delayed, to avoid life-threatening arrhythmias and respiratory muscle weakness. <span class="cite"><a href="#r10">[10]</a></span></p>
 <p class="note">“Too few tickets” is a simplification to aid understanding. In reality, a rapid influx of fatty acids and an excess of NADH also overwhelm the Krebs cycle. This section is background knowledge and does not replace diagnostic or treatment guidelines.</p>
-<p class="src">References:&nbsp;<a href="https://doi.org/10.1053/j.ajkd.2026.02.646" target="_blank" rel="noopener">Palmer 2026</a>(shared mechanism and causes of ketoacidosis)· <a href="https://doi.org/10.1002/9780470720691.ch7" target="_blank" rel="noopener">Foster 1982</a>(the ratio, malonyl-CoA, and CPT1)· <a href="https://doi.org/10.1210/jcem.86.5.7460" target="_blank" rel="noopener">Gravholt 2001</a>(glucagon and human lipolysis)· <a href="https://doi.org/10.2337/db15-1356" target="_blank" rel="noopener">Ferrannini 2016</a>(SGLT2 inhibitors lower the ratio)· <a href="https://doi.org/10.1210/jc.2015-1884" target="_blank" rel="noopener">Taylor 2015</a> (SGLT2 inhibitors and a possible renal mechanism for ketones)· <a href="https://doi.org/10.1016/j.jbc.2022.102648" target="_blank" rel="noopener">Hepatic pyruvate carboxylase study, 2022</a> (replenishing oxaloacetate; mouse study)· <a href="https://bio.libretexts.org/Bookshelves/Biochemistry/Book:_Biochemistry_Free_For_All_(Ahern_Rajagopal_and_Tan)/06:_Metabolism/6.02:_Citric_Acid_Cycle__Related_Pathways" target="_blank" rel="noopener">LibreTexts: Citric Acid Cycle</a> (animals cannot make net glucose from acetyl-CoA)· <a href="https://www.ncbi.nlm.nih.gov/books/NBK541119/" target="_blank" rel="noopener">StatPearls: Gluconeogenesis</a> (how the liver makes glucose)· <a href="https://www.ncbi.nlm.nih.gov/books/NBK556047/" target="_blank" rel="noopener">StatPearls: Protein Catabolism</a> (where amino acids enter)· <a href="https://doi.org/10.1007/s00125-024-06183-8" target="_blank" rel="noopener">Hyperglycemic crises in adults with diabetes: 2024 consensus report</a> (mechanism, diagnostic criteria, euglycemic DKA, testing, potassium)· <a href="https://doi.org/10.3390/ijms17122093" target="_blank" rel="noopener">Grabacka 2016</a> (ketone body production and regulation)· <a href="https://doi.org/10.3390/jpm14070665" target="_blank" rel="noopener">Koceva 2024</a> (SGLT2 inhibitor mechanism)· <a href="https://doi.org/10.2337/diab.24.1.10" target="_blank" rel="noopener">Grey 1975</a> (ketone levels during fasting)· <a href="https://doi.org/10.1002/ccr3.73377" target="_blank" rel="noopener">Alcoholic ketoacidosis case report, 2026</a> (NADH and starvation)· <a href="https://doi.org/10.1210/jcemcr/luae145" target="_blank" rel="noopener">Starvation ketoacidosis in pregnancy, 2024</a></p>
+<h3 class="sub" id="refs">References</h3>
+<p class="note">Numbers in square brackets refer to the list below. The label in front shows the type of evidence. Mouse studies and case reports help with understanding but cannot be applied directly to patients in general.</p>
+<ol class="src">
+<li id="r1"><span class="ev">Review</span> <a href="https://doi.org/10.1053/j.ajkd.2026.02.646" target="_blank" rel="noopener">Palmer 2026</a>&nbsp;(shared mechanism and causes of ketoacidosis)</li>
+<li id="r2"><span class="ev">Review</span> <a href="https://doi.org/10.1002/9780470720691.ch7" target="_blank" rel="noopener">Foster 1982</a>&nbsp;(the ratio, malonyl-CoA, and CPT1)</li>
+<li id="r3"><span class="ev">Human study</span> <a href="https://doi.org/10.1210/jcem.86.5.7460" target="_blank" rel="noopener">Gravholt 2001</a>&nbsp;(glucagon and human lipolysis)</li>
+<li id="r4"><span class="ev">Human study</span> <a href="https://doi.org/10.2337/db15-1356" target="_blank" rel="noopener">Ferrannini 2016</a>&nbsp;(SGLT2 inhibitors lower the ratio)</li>
+<li id="r5"><span class="ev">Review</span> <a href="https://doi.org/10.1210/jc.2015-1884" target="_blank" rel="noopener">Taylor 2015</a> (SGLT2 inhibitors and a possible renal mechanism for ketones)</li>
+<li id="r6"><span class="ev">Mouse study</span> <a href="https://doi.org/10.1016/j.jbc.2022.102648" target="_blank" rel="noopener">Hepatic pyruvate carboxylase study, 2022</a> (replenishing oxaloacetate; mouse study)</li>
+<li id="r7"><span class="ev">Textbook</span> <a href="https://bio.libretexts.org/Bookshelves/Biochemistry/Book:_Biochemistry_Free_For_All_(Ahern_Rajagopal_and_Tan)/06:_Metabolism/6.02:_Citric_Acid_Cycle__Related_Pathways" target="_blank" rel="noopener">LibreTexts: Citric Acid Cycle</a> (animals cannot make net glucose from acetyl-CoA)</li>
+<li id="r8"><span class="ev">Textbook</span> <a href="https://www.ncbi.nlm.nih.gov/books/NBK541119/" target="_blank" rel="noopener">StatPearls: Gluconeogenesis</a> (how the liver makes glucose)</li>
+<li id="r9"><span class="ev">Textbook</span> <a href="https://www.ncbi.nlm.nih.gov/books/NBK556047/" target="_blank" rel="noopener">StatPearls: Protein Catabolism</a> (where amino acids enter)</li>
+<li id="r10"><span class="ev">Consensus report</span> <a href="https://doi.org/10.1007/s00125-024-06183-8" target="_blank" rel="noopener">Hyperglycemic crises in adults with diabetes: 2024 consensus report</a> (mechanism, diagnostic criteria, euglycemic DKA, testing, potassium)</li>
+<li id="r11"><span class="ev">Review</span> <a href="https://doi.org/10.3390/ijms17122093" target="_blank" rel="noopener">Grabacka 2016</a> (ketone body production and regulation)</li>
+<li id="r12"><span class="ev">Review</span> <a href="https://doi.org/10.3390/jpm14070665" target="_blank" rel="noopener">Koceva 2024</a> (SGLT2 inhibitor mechanism)</li>
+<li id="r13"><span class="ev">Human study</span> <a href="https://doi.org/10.2337/diab.24.1.10" target="_blank" rel="noopener">Grey 1975</a> (ketone levels during fasting)</li>
+<li id="r14"><span class="ev">Case report</span> <a href="https://doi.org/10.1002/ccr3.73377" target="_blank" rel="noopener">Alcoholic ketoacidosis case report, 2026</a> (NADH and starvation)</li>
+<li id="r15"><span class="ev">Case report</span> <a href="https://doi.org/10.1210/jcemcr/luae145" target="_blank" rel="noopener">Starvation ketoacidosis in pregnancy, 2024</a></li>
+</ol>
 </div></section>
 
 <script>
@@ -686,7 +757,7 @@ function set13(i){const S=R13[i],from=v13.slice(),id=++a13,t0=performance.now();
 document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>set13(+b.dataset.r));draw13();set13(0);
 
 let last=performance.now();
-function loop(now){const dt=Math.min(.05,(now-last)/1000);last=now;if(run3){sim(dt);draw3()}if(run4){u4+=dt;draw4()}if(run5){sim5(dt);draw5()}if(run6){t6+=dt;draw6()}if(run7){t7+=dt;draw7()}if(run9){t9+=dt;draw9()}if(run10){t10+=dt;draw10()}if(run11){step11(dt);draw11()}if(run12){t12+=dt;draw12()}requestAnimationFrame(loop)}
+function loop(now){const dt=Math.min(.05,(now-last)/1000);last=now;if(run3&&!s3._off){sim(dt);draw3()}if(run4&&!s4._off){u4+=dt;draw4()}if(run5&&!s5._off){sim5(dt);draw5()}if(run6&&!s6._off){t6+=dt;draw6()}if(run7&&!s7._off){t7+=dt;draw7()}if(run9&&!s9._off){t9+=dt;draw9()}if(run10&&!s10._off){t10+=dt;draw10()}if(run11&&!s11._off){step11(dt);draw11()}if(run12&&!s12._off){t12+=dt;draw12()}requestAnimationFrame(loop)}
 requestAnimationFrame(loop);
 }
 </script>
@@ -701,11 +772,11 @@ requestAnimationFrame(loop);
 #ov .zoomb{display:none}
 #ov .hint{color:var(--mut);font-size:13px;margin:4px 0 0;text-align:center}
 </style>
-<div id="ov" hidden role="dialog" aria-label="Enlarge">
+<div id="ov" hidden role="dialog" aria-modal="true" aria-label="Enlarge">
 <div class="top"><button data-z="in">Zoom in +</button><button data-z="out">Zoom out −</button><button data-z="re">Reset</button><button data-z="x" style="margin-left:auto">Close</button></div>
 <div id="stage"><div id="zw"></div></div>
 <div id="octl"></div>
-<p class="hint">Pinch or scroll to zoom, drag to move</p>
+<p class="hint">Pinch or scroll to zoom, drag to move. Keyboard: +, −, and arrow keys; Esc to close</p>
 </div>
 
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -896,7 +967,7 @@ function render2(){
  op(X2.atp,A&&E===4?sg(u,.45,.6):0);op(X2.stop,N&&after(1,.6)?1:0);op(X2.low,N&&after(2,.4)?1:0);op(X2.no,N&&after(2,.6)?1:0);
  $('atp2').textContent=E===0&&u<.55?'0':A&&after(4,.6)?'~30–32':A&&after(1,.75)?'4':'2';
 }
-function say2(){$('st2').setAttribute('aria-live',auto2?'off':'polite');$('st2').innerHTML=`<span style="color:var(--mut)">Step ${st+1} of 5</span><br>`+TX2[aer?'a':'n'][st];$('p2').textContent=auto2?'Pause':'Play'}
+function say2(){$('st2').innerHTML=`<span style="color:var(--mut)">Step ${st+1} of 5</span><br>`+TX2[aer?'a':'n'][st];$('p2').textContent=auto2?'Pause':'Play'}
 function to2(k){st=(k+5)%5;p2=reduce&&!auto2?1:0;hold2=0;move2=true;dirty2=true;say2()}
 function setO2(v){aer=v;$('o2').classList.toggle('on',v);$('no2').classList.toggle('on',!v);to2(0)}
 function draw2(dt){
@@ -908,19 +979,25 @@ $('b2').onclick=()=>{auto2=false;to2(st-1)};$('n2').onclick=()=>{auto2=false;to2
 setO2(true);
 
 let last=performance.now();
-function loop(now){const dt=Math.min(0.05,(now-last)/1000);last=now;draw1(run1?dt:0);draw2(dt);requestAnimationFrame(loop)}
+function loop(now){const dt=Math.min(0.05,(now-last)/1000);last=now;if(!$('s1')._off)draw1(run1?dt:0);if(!$('s2')._off)draw2(dt);requestAnimationFrame(loop)}
 requestAnimationFrame(loop);
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{e.target._off=!e.isIntersecting}),{rootMargin:'80px'});document.querySelectorAll('.box svg').forEach(e=>io.observe(e))}
+document.addEventListener('click',e=>{const c=e.target.closest('.ctl');if(!c)return;const f=cur?cur.fig:c.closest('.fig'),t=f&&f.querySelector('.say,.panel,#st2');if(!t)return;t.setAttribute('aria-live','polite');t.setAttribute('aria-atomic','true');clearTimeout(t._q);t._q=setTimeout(()=>t.setAttribute('aria-live','off'),1500)},true);
 
 /* ===== zoom ===== */
 const ov=$('ov'),stage=$('stage'),zw=$('zw'),octl=$('octl');
+const BG=document.querySelectorAll('body>header,body>nav,body>section');
 let cur=null,s=1,tx=0,ty=0;
 const apply=()=>{zw.style.transform=`translate(${tx}px,${ty}px) scale(${s})`};
 const clamp=v=>Math.min(6,Math.max(1,v));
-function open(fig){const box=fig.querySelector('.box'),ctl=fig.querySelector('.ctl');cur={fig,box,ctl,svg:box.querySelector('svg')};zw.appendChild(cur.svg);octl.appendChild(ctl);s=1;tx=0;ty=0;apply();ov.hidden=false;document.body.style.overflow='hidden'}
-function close(){if(!cur)return;cur.box.appendChild(cur.svg);cur.fig.insertBefore(cur.ctl,cur.fig.children[1]||null);cur=null;ov.hidden=true;document.body.style.overflow=''}
+function open(fig){const box=fig.querySelector('.box'),ctl=fig.querySelector('.ctl');cur={fig,box,ctl,svg:box.querySelector('svg')};zw.appendChild(cur.svg);octl.appendChild(ctl);s=1;tx=0;ty=0;apply();ov.hidden=false;document.body.style.overflow='hidden';BG.forEach(e=>e.inert=true);ov.querySelector('[data-z=x]').focus({preventScroll:true})}
+function close(){if(!cur)return;cur.box.appendChild(cur.svg);cur.fig.insertBefore(cur.ctl,cur.fig.children[1]||null);const b=cur.ctl.querySelector('.zoomb');cur=null;ov.hidden=true;document.body.style.overflow='';BG.forEach(e=>e.inert=false);b.focus({preventScroll:true})}
 document.querySelectorAll('.fig').forEach(f=>{f.querySelector('.box').addEventListener('click',()=>open(f));f.querySelector('.zoomb').addEventListener('click',()=>open(f))});
 ov.querySelector('.top').addEventListener('click',e=>{const z=e.target.dataset&&e.target.dataset.z;if(!z)return;if(z==='x')return close();if(z==='re'){s=1;tx=0;ty=0}else s=clamp(s*(z==='in'?1.4:1/1.4));if(s===1){tx=0;ty=0}apply()});
-addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+addEventListener('keydown',e=>{if(!cur||e.ctrlKey||e.metaKey||e.altKey)return;const k=e.key,D={ArrowLeft:[40,0],ArrowRight:[-40,0],ArrowUp:[0,40],ArrowDown:[0,-40]}[k];
+ if(k==='Escape')return close();
+ if(k==='+'||k==='=')s=clamp(s*1.4);else if(k==='-')s=clamp(s/1.4);else if(k==='0')s=1;else if(D&&s>1){tx+=D[0];ty+=D[1]}else return;
+ if(s===1){tx=0;ty=0}e.preventDefault();apply()});
 const pts=new Map();let d0=0,s0=1;
 const dist=()=>{const [a,b]=[...pts.values()];return Math.hypot(a.x-b.x,a.y-b.y)};
 stage.addEventListener('pointerdown',e=>{stage.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});if(pts.size===2){d0=dist();s0=s}});
