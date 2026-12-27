@@ -59,7 +59,7 @@ section>.wrap>p{margin:0 0 14px;max-width:66ch}
 
 <section id="k"><div class="wrap">
 <h2>The Krebs cycle: each turn removes 2 carbons and fills 4 electron trucks</h2>
-<p>Acetyl-CoA (2 carbons) joins oxaloacetate (4 carbons). Over one turn, two carbons leave as CO₂, and high-energy electrons are loaded onto NADH and FADH₂. Oxaloacetate is then back where it started, ready for the next acetyl-CoA. All of this happens in the mitochondrial matrix.</p>
+<p>Acetyl-CoA (2 carbons) joins oxaloacetate (4 carbons). Over one turn, two carbons leave as CO₂, and high-energy electrons are loaded onto NADH and FADH₂. Oxaloacetate is then back where it started, ready for the next acetyl-CoA. Seven of the eight steps take place in the mitochondrial matrix. The exception is succinate dehydrogenase, which is embedded in the inner mitochondrial membrane and is also complex II of the electron transport chain.</p>
 <div class="fig">
 <div class="box"><svg id="s1" viewBox="0 0 420 430" role="img" aria-label="Circular animation of the eight steps of the Krebs cycle"></svg></div>
 <div class="ctl"><button id="p1">Pause</button><button id="b1">Previous</button><button id="n1">Next</button><button class="zoomb">Enlarge</button></div>
@@ -81,7 +81,7 @@ table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px;backgro
 th,td{padding:10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-weight:800;background:var(--band)}
 .big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
-.big div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.big>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
 .big b{display:block;font-size:30px;font-weight:800;line-height:1.1}
 .bar{height:12px;border-radius:6px;margin-top:8px;background:var(--band);overflow:hidden}
 .bar i{display:block;height:100%}
@@ -90,12 +90,13 @@ th{font-weight:800;background:var(--band)}
 
 <section id="a"><div class="wrap">
 <h2>With and without oxygen: same glucose, about a 15-fold difference</h2>
-<p>The first half, glycolysis, takes place in the cytosol and needs no oxygen. One glucose is split into two pyruvates, for a gain of 2 ATP. What happens next depends on oxygen. With oxygen, pyruvate enters the mitochondria for the Krebs cycle and electron transport. Without it, pyruvate becomes lactate, which regenerates NAD⁺ so that glycolysis can keep running.</p>
+<p>The first half, glycolysis, takes place in the cytosol and needs no oxygen. One glucose is split into two pyruvates, for a gain of 2 ATP. What happens next depends largely on oxygen. With oxygen, pyruvate enters the mitochondria for the Krebs cycle and electron transport. Without it, or in a cell that has no mitochondria, pyruvate becomes lactate, which regenerates NAD⁺ so that glycolysis can keep running.</p>
 <div class="fig">
-<div class="box"><svg id="s2" viewBox="0 0 420 380" role="img" aria-label="Animation comparing the aerobic and anaerobic pathways"></svg></div>
-<div class="ctl"><button id="o2" class="on">With oxygen</button><button id="no2">Without oxygen</button><button id="p2">Pause</button><button class="zoomb">Enlarge</button></div>
-<div style="margin-top:10px;font-size:15px" id="st2"></div>
+<div class="box"><svg id="s2" viewBox="0 0 420 500" role="img" aria-label="Animation comparing the aerobic and anaerobic pathways" style="--el:light-dark(#534AB7,#9a92f2)"></svg></div>
+<div class="ctl"><button id="o2" class="on">With oxygen</button><button id="no2">Without oxygen</button><button id="p2">Pause</button><button id="b2">Previous</button><button id="n2">Next</button><button class="zoomb">Enlarge</button></div>
+<div style="margin-top:10px;font-size:15px;min-height:7em" id="st2"></div>
 </div>
+<p class="note" id="fig2n">The figure shows just 1 O₂ and 4 electrons; the numbers are illustrative. “Without oxygen” is an extreme case. Real tissue is more often short of oxygen, so the electron transport chain slows down and does not necessarily stop.</p>
 <div class="big">
 <div>Aerobic, per glucose<b style="color:var(--ac)">about 30–32 ATP</b><div class="bar"><i style="width:100%;background:var(--ac)"></i></div></div>
 <div>Anaerobic, per glucose<b style="color:var(--lac)">2 ATP</b><div class="bar"><i style="width:6.5%;background:var(--lac)"></i></div></div>
@@ -107,11 +108,21 @@ th{font-weight:800;background:var(--band)}
 <tr><td>Needs oxygen</td><td>Yes, oxygen accepts the electrons at the last stop</td><td>No</td></tr>
 <tr><td>End products</td><td>CO₂ and water</td><td>Lactate</td></tr>
 <tr><td>ATP</td><td>About 30–32</td><td>2</td></tr>
-<tr><td>Speed</td><td>Slower, but efficient</td><td>Fast, for short bursts of energy</td></tr>
+<tr><td>Speed</td><td>Much more ATP per glucose; the rate depends on the cell type and conditions</td><td>Can supply ATP quickly for short periods, but yields little per glucose</td></tr>
 <tr><td>How NAD⁺ is recycled</td><td>NADH hands its electrons to the electron transport chain</td><td>NADH hands its electrons to pyruvate, which becomes lactate</td></tr>
-<tr><td>Examples</td><td>Heart muscle under normal conditions, resting muscle</td><td>Sprinting, red blood cells (no mitochondria), tissues in shock</td></tr>
+<tr><td>Examples</td><td>Heart muscle under normal conditions, resting muscle</td><td>Sprinting muscle and severely hypoxic tissue; red blood cells have no mitochondria, so they use this route even when oxygen is plentiful</td></tr>
 </tbody></table>
-<p class="note">Clinically, shock or severe hypoxia forces tissues onto the anaerobic route, and lactate rises. The liver can turn lactate back into glucose (the Cori cycle), at a cost in ATP. The ATP yields are commonly used estimates; older textbooks often give 36–38.</p>
+<div class="except" style="background:var(--card);border:1px solid var(--line);border-left:4px solid var(--lac);border-radius:12px;padding:12px 14px;margin:14px 0">
+<p style="margin:0"><b>Lactate does not always mean a lack of oxygen</b></p>
+<ul style="margin:8px 0;padding-left:1.2em">
+<li><b>Red blood cells:</b> they have no mitochondria, so they make lactate however much oxygen there is.</li>
+<li><b>Cells with plenty of oxygen:</b> they also make lactate all the time. Other cells use it as fuel, or the liver turns it into glucose.</li>
+<li><b>Sepsis:</b> tissue hypoxia is one cause, but not the only one. Stress hormones speed up glycolysis, so lactate can rise even when oxygen is available.</li>
+</ul>
+<p style="margin:0">Blood lactate therefore reflects the balance between production and use. It is not simply a marker of oxygen lack.</p>
+<p style="margin:8px 0 0;font-size:13px;color:var(--mut)">References:&nbsp;<a href="https://doi.org/10.1016/j.cmet.2018.03.008" target="_blank" rel="noopener" style="color:inherit">Brooks 2018</a> (lactate also forms under aerobic conditions)· <a href="https://doi.org/10.1378/chest.15-1703" target="_blank" rel="noopener" style="color:inherit">Suetrong 2016</a> (lactate in sepsis is not all anaerobic)· <a href="https://doi.org/10.1186/s13054-014-0503-3" target="_blank" rel="noopener" style="color:inherit">Garcia-Alvarez 2014</a> (stress hormones and glycolysis)</p>
+</div>
+<p class="note">Clinically, shock or severe hypoxia makes tissues rely more on the anaerobic route, and lactate may rise. The liver can turn lactate back into glucose (the Cori cycle), at a cost in ATP. The ATP yields are commonly used estimates; older textbooks often give 36–38.</p>
 </div></section>
 
 <style>
@@ -146,13 +157,14 @@ th{font-weight:800;background:var(--band)}
 <li><b>4. The kindling is rerouted.</b> There is too much kindling and too few tickets. Acetyl-CoA that cannot enter the stove is joined in pairs to form <b>ketone bodies</b>, which go into the blood as fuel for the brain and muscles.</li>
 <li><b>5. The blood turns acidic.</b> Ketone bodies are acidic. A small amount is soaked up by the “sponge” in the blood (HCO₃⁻, the buffer). When there is too much, the sponge is full and the blood becomes acidic. That is <b>ketoacidosis</b>.</li>
 </ul>
+<p class="note"><b>Keep in mind:</b> “too few tickets” is only part of the explanation. For ketone bodies to rise sharply, two switches must also be on: fat tissue releases a lot of fatty acids (step 1), and the CPT1 gate in the liver opens so that they can enter the mitochondria (<a href="#ratio" style="color:inherit">see the figure below</a>).</p>
 <p>The animation below shows these five steps. Use the buttons to see what changes when the gatekeeper is there, half there, or gone.</p>
 <div class="fig">
 <div class="box"><svg id="s3" viewBox="0 0 420 440" role="img" aria-label="Animation of fatty acids entering the liver, becoming acetyl-CoA, and going to the Krebs cycle or to ketone bodies, with three insulin states to choose from"></svg></div>
 <div class="ctl"><button id="kf" class="on">Enough insulin</button><button id="ks">Fasting for days</button><button id="kd">Severe insulin deficiency</button><button id="p3">Pause</button><button class="zoomb">Enlarge</button></div>
 <div class="say" id="st3"></div>
 </div>
-<p class="note">Try this: choose “Severe insulin deficiency” and wait for the ketone bodies to build up, then choose “Enough insulin” and watch the blood recover. The number and speed of the dots are illustrative, not to scale.</p>
+<p class="note">Try this: choose “Severe insulin deficiency” and wait for the ketone bodies to build up, then choose “Enough insulin” and watch the blood recover. The number and speed of the dots are illustrative, not to scale. <b>This figure shows only how insulin stops ketone production.</b> Real ketoacidosis does not resolve at once. Treatment also includes fluids, electrolyte replacement, close monitoring, and dealing with the trigger.</p>
 
 <h3 class="sub" id="ticket">Why does the ticket (oxaloacetate) matter so much?</h3>
 <p><b>In one sentence: kindling cannot enter the stove on its own, it must first be attached to oxaloacetate, and fat cannot replace a lost ticket.</b></p>
@@ -266,7 +278,7 @@ th{font-weight:800;background:var(--band)}
 <thead><tr><th>Name</th><th>Where it comes from</th><th>If too much builds up</th></tr></thead>
 <tbody>
 <tr><td>Pyruvate (3 carbons)</td><td>Glucose split in half</td><td>Mostly turns into lactate, which may lead to <b>lactic acidosis</b></td></tr>
-<tr><td>Ketone bodies (4 carbons): acetoacetate, β-hydroxybutyrate</td><td>Two acetyl-CoA joined together, mainly from fat</td><td><b>Ketoacidosis</b></td></tr>
+<tr><td>Ketone bodies (4 carbons): acetoacetate, β-hydroxybutyrate</td><td>Two acetyl-CoA joined together (by way of acetoacetyl-CoA and HMG-CoA), mainly from fat</td><td><b>Ketoacidosis</b></td></tr>
 <tr><td>Acetone (3 carbons)</td><td>Spontaneous breakdown of acetoacetate</td><td>Not an acid; it is breathed out and smells like fruit or nail polish remover</td></tr>
 </tbody></table>
 
@@ -332,15 +344,15 @@ th{font-weight:800;background:var(--band)}
 <thead><tr><th>Type</th><th>Why insulin falls short</th><th>Blood glucose</th><th>Easy to miss</th></tr></thead>
 <tbody>
 <tr><td>Diabetic ketoacidosis (DKA)</td><td>New-onset type 1 diabetes, missed insulin, or a surge in demand from stress such as infection</td><td>Usually very high, but below 200 mg/dL in about 10% of cases</td><td>Osmotic diuresis causes dehydration, which raises stress hormones further, so it accelerates</td></tr>
-<tr><td>SGLT2 inhibitor–associated (euglycemic DKA)</td><td>Glucose is lost in the urine, blood glucose falls, and insulin secretion or dose falls with it; glucagon becomes relatively high</td><td>Can be below 200 mg/dL</td><td>Easily missed because glucose is not high; the kidneys reabsorb more ketones, so urine ketones may be falsely negative</td></tr>
+<tr><td>SGLT2 inhibitor–associated (euglycemic DKA)</td><td>Glucose is lost in the urine, blood glucose falls, and insulin secretion or dose falls with it; glucagon becomes relatively high</td><td>Can be below 200 mg/dL</td><td>Easily missed because glucose is not high; urine ketones may underestimate, so measure blood β-hydroxybutyrate if it is suspected</td></tr>
 <tr><td>Starvation</td><td>A long time without food lowers blood glucose and insulin</td><td>Normal or low</td><td>Usually stops at ketosis; in late pregnancy or serious illness it can become true acidosis</td></tr>
 <tr><td>Alcohol</td><td>Heavy drinking followed by vomiting and not eating; glycogen runs out, with a stress response to dehydration</td><td>Usually low or normal, occasionally high</td><td>Alcohol metabolism generates a lot of NADH, which shifts ketones toward β-hydroxybutyrate, so urine strips underestimate them; lactate is often raised too</td></tr>
 </tbody></table>
 <p class="note">Less common causes include chronic salicylate (aspirin-type) poisoning and continuous kidney replacement therapy.</p>
-<p class="note"><b>Why do urine ketone strips underestimate?</b> The strips detect acetoacetate, not β-hydroxybutyrate, the main ketoacid in DKA. During recovery, β-hydroxybutyrate is converted back to acetoacetate, so the strips may instead overestimate. The 2024 consensus report therefore recommends measuring β-hydroxybutyrate in blood. In adults, a diagnosis of DKA requires all three of the following: glucose ≥ 200 mg/dL (11.1 mmol/L) or a history of diabetes; β-hydroxybutyrate ≥ 3.0 mmol/L or urine ketones 2+ or greater; and pH &lt; 7.3 and/or HCO₃⁻ &lt; 18 mmol/L.</p>
+<p class="note"><b>Why do urine ketone strips underestimate?</b> The strips detect acetoacetate, not β-hydroxybutyrate, the main ketoacid in DKA. During recovery, β-hydroxybutyrate is converted back to acetoacetate, so the strips may instead overestimate. The 2024 consensus report therefore recommends measuring β-hydroxybutyrate in blood. With SGLT2 inhibitors, the kidneys may also hold on to more ketones, which would lower urine ketones further. This is only a possible mechanism, based mainly on phlorizin, an older drug of the same type. In adults, a diagnosis of DKA requires all three of the following: glucose ≥ 200 mg/dL (11.1 mmol/L) or a history of diabetes; β-hydroxybutyrate ≥ 3.0 mmol/L or urine ketones 2+ or greater; and pH &lt; 7.3 and/or HCO₃⁻ &lt; 18 mmol/L.</p>
 <p class="note"><b>Why is insulin essential in treating DKA?</b> Insulin does more than lower glucose: it shuts the shed door and stops ketone production. The same is true of euglycemic DKA, where glucose is not high, so glucose is given along with the insulin. <b>Check potassium before giving insulin:</b> insulin drives potassium into cells. If serum potassium is below 3.5 mmol/L, potassium is replaced first and insulin is delayed, to avoid life-threatening arrhythmias and respiratory muscle weakness.</p>
 <p class="note">“Too few tickets” is a simplification to aid understanding. In reality, a rapid influx of fatty acids and an excess of NADH also overwhelm the Krebs cycle. This section is background knowledge and does not replace diagnostic or treatment guidelines.</p>
-<p class="src">References:<a href="https://doi.org/10.1053/j.ajkd.2026.02.646" target="_blank" rel="noopener">Palmer 2026</a>(shared mechanism and causes of ketoacidosis)· <a href="https://doi.org/10.1002/9780470720691.ch7" target="_blank" rel="noopener">Foster 1982</a>(the ratio, malonyl-CoA, and CPT1)· <a href="https://doi.org/10.1210/jcem.86.5.7460" target="_blank" rel="noopener">Gravholt 2001</a>(glucagon and human lipolysis)· <a href="https://doi.org/10.2337/db15-1356" target="_blank" rel="noopener">Ferrannini 2016</a>(SGLT2 inhibitors lower the ratio)· <a href="https://doi.org/10.1016/j.jbc.2022.102648" target="_blank" rel="noopener">Hepatic pyruvate carboxylase study, 2022</a> (replenishing oxaloacetate)· <a href="https://bio.libretexts.org/Bookshelves/Biochemistry/Book:_Biochemistry_Free_For_All_(Ahern_Rajagopal_and_Tan)/06:_Metabolism/6.02:_Citric_Acid_Cycle__Related_Pathways" target="_blank" rel="noopener">LibreTexts: Citric Acid Cycle</a> (animals cannot make net glucose from acetyl-CoA)· <a href="https://www.ncbi.nlm.nih.gov/books/NBK541119/" target="_blank" rel="noopener">StatPearls: Gluconeogenesis</a> (how the liver makes glucose)· <a href="https://www.ncbi.nlm.nih.gov/books/NBK556047/" target="_blank" rel="noopener">StatPearls: Protein Catabolism</a> (where amino acids enter)· <a href="https://doi.org/10.1007/s00125-024-06183-8" target="_blank" rel="noopener">Hyperglycemic crises in adults with diabetes: 2024 consensus report</a> (mechanism, diagnostic criteria, euglycemic DKA, testing, potassium)· <a href="https://doi.org/10.3390/ijms17122093" target="_blank" rel="noopener">Grabacka 2016</a> (ketone body production and regulation)· <a href="https://doi.org/10.3390/jpm14070665" target="_blank" rel="noopener">Koceva 2024</a> (SGLT2 inhibitor mechanism)· <a href="https://doi.org/10.2337/diab.24.1.10" target="_blank" rel="noopener">Grey 1975</a> (ketone levels during fasting)· <a href="https://doi.org/10.1002/ccr3.73377" target="_blank" rel="noopener">Alcoholic ketoacidosis case report, 2026</a> (NADH and starvation)· <a href="https://doi.org/10.1210/jcemcr/luae145" target="_blank" rel="noopener">Starvation ketoacidosis in pregnancy, 2024</a></p>
+<p class="src">References:&nbsp;<a href="https://doi.org/10.1053/j.ajkd.2026.02.646" target="_blank" rel="noopener">Palmer 2026</a>(shared mechanism and causes of ketoacidosis)· <a href="https://doi.org/10.1002/9780470720691.ch7" target="_blank" rel="noopener">Foster 1982</a>(the ratio, malonyl-CoA, and CPT1)· <a href="https://doi.org/10.1210/jcem.86.5.7460" target="_blank" rel="noopener">Gravholt 2001</a>(glucagon and human lipolysis)· <a href="https://doi.org/10.2337/db15-1356" target="_blank" rel="noopener">Ferrannini 2016</a>(SGLT2 inhibitors lower the ratio)· <a href="https://doi.org/10.1210/jc.2015-1884" target="_blank" rel="noopener">Taylor 2015</a> (SGLT2 inhibitors and a possible renal mechanism for ketones)· <a href="https://doi.org/10.1016/j.jbc.2022.102648" target="_blank" rel="noopener">Hepatic pyruvate carboxylase study, 2022</a> (replenishing oxaloacetate; mouse study)· <a href="https://bio.libretexts.org/Bookshelves/Biochemistry/Book:_Biochemistry_Free_For_All_(Ahern_Rajagopal_and_Tan)/06:_Metabolism/6.02:_Citric_Acid_Cycle__Related_Pathways" target="_blank" rel="noopener">LibreTexts: Citric Acid Cycle</a> (animals cannot make net glucose from acetyl-CoA)· <a href="https://www.ncbi.nlm.nih.gov/books/NBK541119/" target="_blank" rel="noopener">StatPearls: Gluconeogenesis</a> (how the liver makes glucose)· <a href="https://www.ncbi.nlm.nih.gov/books/NBK556047/" target="_blank" rel="noopener">StatPearls: Protein Catabolism</a> (where amino acids enter)· <a href="https://doi.org/10.1007/s00125-024-06183-8" target="_blank" rel="noopener">Hyperglycemic crises in adults with diabetes: 2024 consensus report</a> (mechanism, diagnostic criteria, euglycemic DKA, testing, potassium)· <a href="https://doi.org/10.3390/ijms17122093" target="_blank" rel="noopener">Grabacka 2016</a> (ketone body production and regulation)· <a href="https://doi.org/10.3390/jpm14070665" target="_blank" rel="noopener">Koceva 2024</a> (SGLT2 inhibitor mechanism)· <a href="https://doi.org/10.2337/diab.24.1.10" target="_blank" rel="noopener">Grey 1975</a> (ketone levels during fasting)· <a href="https://doi.org/10.1002/ccr3.73377" target="_blank" rel="noopener">Alcoholic ketoacidosis case report, 2026</a> (NADH and starvation)· <a href="https://doi.org/10.1210/jcemcr/luae145" target="_blank" rel="noopener">Starvation ketoacidosis in pregnancy, 2024</a></p>
 </div></section>
 
 <script>
@@ -715,7 +727,7 @@ const STEPS=[
 {f:1,e:'isocitrate dehydrogenase (the throttle of the cycle)',o:['CO₂','NADH'],d:'The first carbon leaves as CO₂, and a pair of electrons is loaded onto NADH. High ATP and NADH slow this enzyme and high ADP speeds it up, so the cell uses it to set the pace of the whole cycle.'},
 {f:2,e:'α-ketoglutarate dehydrogenase complex',o:['CO₂','NADH'],d:'The second carbon leaves, and another NADH is loaded. This enzyme needs vitamins B1, B2, B3, and B5 plus lipoic acid. Without B1, both this step and PDH, just before the cycle, are blocked.'},
 {f:3,e:'succinyl-CoA synthetase',o:['GTP'],d:'The high-energy CoA bond is exchanged directly for 1 GTP (equivalent to ATP). This is the only energy currency the cycle makes directly.'},
-{f:4,e:'succinate dehydrogenase (= complex II of the electron transport chain)',o:['FADH₂'],d:'Electrons are loaded onto a different truck, FADH₂. This enzyme sits in the inner mitochondrial membrane and feeds electrons straight into the electron transport chain.'},
+{f:4,e:'succinate dehydrogenase (= complex II of the electron transport chain)',o:['FADH₂'],d:'Electrons are loaded onto FADH₂. Unlike NADH, it does not drive away: it stays bound to this enzyme, which sits in the inner mitochondrial membrane and passes the electrons straight into the electron transport chain. Think of a transfer station rather than a truck.'},
 {f:5,e:'fumarase',o:['H₂O'],d:'A water molecule is added (here H₂O is consumed, not produced), giving malate.'},
 {f:6,e:'malate dehydrogenase',o:['NADH'],d:'The third NADH is loaded, and the molecule is oxaloacetate again, ready for the next acetyl-CoA. One turn is complete.'}];
 const s1=$('s1'),CX=210,CY=225,R=140;
@@ -765,82 +777,134 @@ if(!run1)$('p1').textContent='Play';
 panel();
 
 /* ===== Aerobic vs anaerobic ===== */
-const s2=$('s2');
+const s2=$('s2'),O2C='#0f95a8';
 s2.innerHTML=`
-<rect x="150" y="12" width="120" height="36" rx="10" fill="var(--card)" stroke="var(--line)" stroke-width="1.5"/>
-<text x="210" y="35" text-anchor="middle" class="t">Glucose (6 C)</text>
-<line x1="210" y1="48" x2="210" y2="98" stroke="var(--mut)" stroke-width="1.5"/>
-<text x="200" y="66" text-anchor="end" class="s">Glycolysis (cytosol)</text>
-<rect x="140" y="100" width="140" height="36" rx="10" fill="var(--card)" stroke="var(--line)" stroke-width="1.5"/>
-<text x="210" y="123" text-anchor="middle" class="t">2 pyruvate (3 C)</text>
-<g id="lane1">
-<path d="M180 136 L180 160 L100 160 L100 212" fill="none" stroke="var(--lac)" stroke-width="2"/>
-<text x="108" y="192" class="s">LDH</text>
-<rect x="40" y="214" width="120" height="36" rx="10" fill="var(--card)" stroke="var(--lac)" stroke-width="1.5"/>
-<text x="100" y="237" text-anchor="middle" class="t">2 lactate</text>
-<path d="M40 244 L22 244 L22 88 L204 88" fill="none" stroke="var(--nadh)" stroke-width="1.5" stroke-dasharray="4 4"/>
-<text x="32" y="108" class="s">NAD⁺ goes back</text><text x="32" y="122" class="s">so glycolysis</text><text x="32" y="136" class="s">can continue</text>
-<text x="100" y="272" text-anchor="middle" class="s">→ blood → liver (Cori cycle)</text>
-</g>
-<g id="lane2">
-<rect x="232" y="150" width="176" height="222" rx="14" fill="none" stroke="var(--ac)" stroke-width="1.5" stroke-dasharray="6 5"/>
-<text x="242" y="168" class="s">Mitochondrion</text>
-<path d="M280 118 L320 118 L320 184" fill="none" stroke="var(--ac)" stroke-width="2"/>
-<text x="326" y="168" class="s">PDH</text>
-<rect x="262" y="186" width="116" height="30" rx="10" fill="var(--card)" stroke="var(--ac)" stroke-width="1.5"/>
-<text x="320" y="206" text-anchor="middle" class="t">Acetyl-CoA</text>
-<line x1="320" y1="216" x2="320" y2="232" stroke="var(--ac)" stroke-width="2"/>
-<circle cx="320" cy="262" r="30" fill="var(--card)" stroke="var(--ac)" stroke-width="1.5"/>
-<text x="320" y="260" text-anchor="middle" class="s">Krebs</text><text x="320" y="273" text-anchor="middle" class="s">cycle</text>
-<line x1="320" y1="292" x2="320" y2="310" stroke="var(--ac)" stroke-width="2"/>
-<rect x="252" y="312" width="136" height="46" rx="10" fill="var(--card)" stroke="var(--ac)" stroke-width="1.5"/>
-<text x="320" y="331" text-anchor="middle" class="t">Electron transport</text>
-<text id="etc2" x="320" y="349" text-anchor="middle" class="s">O₂ + electrons → H₂O</text>
-</g>
-<g id="fx2"></g>
+<rect x="150" y="12" width="120" height="32" rx="10" fill="var(--card)" stroke="var(--line)" stroke-width="1.5"/>
+<text x="210" y="33" text-anchor="middle" class="t">Glucose (6 C)</text>
+<line x1="210" y1="44" x2="210" y2="98" stroke="var(--mut)" stroke-width="1.5"/>
+<text x="220" y="66" class="s">Glycolysis (cytosol)</text>
+<rect x="140" y="98" width="140" height="32" rx="10" fill="var(--card)" stroke="var(--line)" stroke-width="1.5"/>
+<text x="210" y="119" text-anchor="middle" class="t">2 pyruvate (3 C)</text>
+<rect x="318" y="12" width="90" height="44" rx="10" fill="var(--card)" stroke="var(--gtp)" stroke-width="1.5"/>
+<text x="363" y="28" text-anchor="middle" class="s">ATP so far</text>
+<text id="atp2" x="363" y="47" text-anchor="middle" class="t" style="font-weight:800;fill:var(--gtp)">0</text>
+<circle cx="308" cy="93" r="4.5" fill="var(--el)"/><text x="320" y="97" class="s">Electrons (e⁻)</text>
+<rect x="300" y="105" width="16" height="10" rx="4" fill="var(--nadh)"/><text x="320" y="114" class="s">NADH: loaded</text>
+<rect x="300" y="122" width="16" height="10" rx="4" fill="var(--card)" stroke="var(--nadh)" stroke-width="1.5"/><text x="320" y="131" class="s">NAD⁺: empty</text>
+<g id="ln1" fill="none"><path d="M160 130 L160 152 L72 152 L72 176" stroke="var(--lac)" stroke-width="2"/>
+<path d="M206 80 L112 80 L112 134 L50 134 L50 58 L206 58" stroke="var(--nadh)" stroke-width="1.5" stroke-dasharray="4 4"/></g>
+<text x="22" y="44" class="s">NAD⁺ goes back</text>
+<text x="98" y="167" class="s">LDH</text>
+<rect id="lacb" x="22" y="176" width="100" height="28" rx="10" fill="var(--card)" stroke="var(--lac)" stroke-width="1.5"/>
+<text x="72" y="195" text-anchor="middle" class="t">2 lactate</text>
+<text x="22" y="219" class="s">→ blood → liver (Cori cycle)</text>
+<rect x="12" y="228" width="396" height="262" rx="16" fill="none" stroke="var(--ac)" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="24" y="246" class="s">Mitochondrial matrix</text>
+<g id="ln2" fill="none" stroke="var(--ac)" stroke-width="2"><path d="M262 130 L262 240"/><path d="M222 266 L196 288"/><path d="M161 333 L147 366"/></g>
+<text x="268" y="188" class="s">PDH</text>
+<rect x="210" y="240" width="104" height="26" rx="10" fill="var(--card)" stroke="var(--ac)" stroke-width="1.5"/>
+<text x="262" y="258" text-anchor="middle" class="t">Acetyl-CoA</text>
+<circle id="kc2" cx="170" cy="304" r="30" fill="var(--card)" stroke="var(--ac)" stroke-width="1.5"/>
+<text x="170" y="301" text-anchor="middle" class="s">Krebs</text><text x="170" y="314" text-anchor="middle" class="s">cycle</text>
+<rect x="13" y="378" width="394" height="38" fill="var(--line)" opacity=".55"/>
+<text x="330" y="395" text-anchor="middle" class="s">Inner</text><text x="330" y="408" text-anchor="middle" class="s">membr.</text>
+<path d="M56 406 L280 406" stroke="var(--el)" stroke-width="1.5" stroke-dasharray="2 4" fill="none"/>
+<g fill="var(--card)" stroke="var(--ac)" stroke-width="1.5"><rect x="35" y="372" width="42" height="50" rx="9"/><rect x="121" y="366" width="42" height="30" rx="9"/><rect x="185" y="372" width="42" height="50" rx="9"/><rect id="c42" x="257" y="372" width="46" height="50" rx="9"/></g>
+<text x="56" y="391" text-anchor="middle" class="t">I</text><text x="142" y="386" text-anchor="middle" class="t">II</text><text x="206" y="391" text-anchor="middle" class="t">III</text><text x="280" y="391" text-anchor="middle" class="t">IV</text>
+<rect x="358" y="370" width="16" height="54" rx="4" fill="var(--card)" stroke="var(--gtp)" stroke-width="1.5"/>
+<circle cx="366" cy="358" r="17" fill="var(--card)" stroke="var(--gtp)" stroke-width="2"/>
+<g id="rot2"><path d="M366 346 L366 370 M354 358 L378 358" stroke="var(--gtp)" stroke-width="3" stroke-linecap="round"/></g>
+<text x="366" y="334" text-anchor="middle" class="s">ATP synthase</text>
+<text x="168" y="440" text-anchor="middle" class="t">Electron transport chain</text>
+<text x="24" y="483" class="s">Intermembrane space</text>
+<text id="fad2" x="162" y="358" class="s" style="font-weight:800">FAD</text>
+<text id="o2t" x="404" y="208" text-anchor="end" class="s"></text>
 <g id="tk2"></g>`;
-const fx2=$('fx2'),tk2=$('tk2');
-const g1=mk(tk2,'circle',{r:11,fill:'var(--fuel)'}),g1t=mk(tk2,'text',{'text-anchor':'middle','dominant-baseline':'central',class:'w'},'6');
-const pyr=[0,1].map(()=>({c:mk(tk2,'circle',{r:8,fill:'var(--fuel)'}),t:mk(tk2,'text',{'text-anchor':'middle','dominant-baseline':'central',class:'w'},'3')}));
-const nad=mk(tk2,'circle',{r:6,fill:'none',stroke:'var(--nadh)','stroke-width':2,opacity:0});
-let o2=true,t2=0,run2=!reduce,fl2=[],fired={};
-const put=(e,x,y,op=1)=>{e.setAttribute('cx',x.toFixed(1));e.setAttribute('cy',y.toFixed(1));e.setAttribute('opacity',op)};
-const putT=(e,x,y,op=1)=>{e.setAttribute('x',x.toFixed(1));e.setAttribute('y',y.toFixed(1));e.setAttribute('opacity',op)};
-const L=(a,b,u)=>a+(b-a)*u;
-function chip(txt,x,y,col){const e=mk(fx2,'text',{x,y,'font-size':12,'font-weight':800,fill:col},txt);fl2.push({e,t:0,y})}
-function setO2(v){o2=v;t2=0;fired={};$('o2').classList.toggle('on',v);$('no2').classList.toggle('on',!v);
- $('lane2').setAttribute('opacity',v?1:0.3);$('lane1').setAttribute('opacity',v?0.35:1);
- $('etc2').textContent=v?'O₂ + electrons → H₂O':'No O₂ → stalled';}
-function status(s){if($('st2').textContent!==s)$('st2').textContent=s}
-function draw2(dt){
- if(run2)t2+=dt;
- const T=o2?6:4.6,u=t2%T;if(u<dt*1.5&&t2>0.1)fired={};
- const once=(k,fn)=>{if(!fired[k]){fired[k]=1;fn()}};
- if(u<1){const k=ease(u);put(g1,210,L(30,110,k));putT(g1t,210,L(30,110,k));pyr.forEach(p=>{put(p.c,0,0,0);putT(p.t,0,0,0)});
-  if(u>0.55)once('gly',()=>{chip('+2 ATP',222,72,'var(--gtp)');chip('+2 NADH',222,90,'var(--nadh)')});status('Glycolysis: glucose is split into 2 pyruvate, for a gain of 2 ATP and 2 NADH. ATP so far: 2')}
- else{put(g1,0,0,0);putT(g1t,0,0,0);
-  if(o2){
-   let x,y,op=1;
-   if(u<2.1){const k=ease((u-1)/1.1);x=L(210,320,k);y=k<0.5?L(118,118,k):L(118,201,(k-0.5)*2);if(u>1.7)once('pdh',()=>chip('CO₂ + NADH',330,150,'var(--nadh)'));status('With oxygen: pyruvate enters the mitochondria, where PDH removes one carbon to give acetyl-CoA.')}
-   else if(u<3.5){const k=(u-2.1)/1.4;x=320+30*Math.sin(k*2*Math.PI);y=262-30*Math.cos(k*2*Math.PI);if(u>2.8)once('kr',()=>chip('CO₂ NADH FADH₂ GTP',240,240,'var(--nadh)'));status('Krebs cycle: the remaining carbons are removed, the electron trucks are filled, and GTP is made directly. ATP so far: 4 (counting GTP)')}
-   else if(u<4.4){const k=ease((u-3.5)/0.9);x=320;y=L(292,335,k);op=1-k*0.6;status('Electron transport: the trucks unload their electrons, which move down the chain and are finally passed to oxygen, forming water.')}
-   else{x=320;y=335;op=0;once('etc',()=>chip('+ ~26–28 ATP',242,308,'var(--gtp)'));status('Done: one glucose yields about 30–32 ATP, and all its carbons have become CO₂.')}
-   pyr.forEach((p,i)=>{put(p.c,x+(i?7:-7),y,op);putT(p.t,x+(i?7:-7),y,op)});put(nad,0,0,0);
-  }else{
-   if(u<2.2){const k=ease((u-1)/1.2);let x,y;if(k<0.3){x=180;y=L(118,160,k/0.3)}else if(k<0.65){x=L(180,100,(k-0.3)/0.35);y=160}else{x=100;y=L(160,232,(k-0.65)/0.35)}
-    pyr.forEach((p,i)=>{put(p.c,x+(i?7:-7),y);putT(p.t,x+(i?7:-7),y)});
-    if(u>1.9)once('ldh',()=>chip('NADH → NAD⁺',136,205,'var(--nadh)'));status('Without oxygen: the mitochondria stall, and pyruvate takes the electrons from NADH and becomes lactate.')}
-   else{pyr.forEach((p,i)=>{p.c.setAttribute('fill','var(--lac)');put(p.c,100+(i?7:-7),232);putT(p.t,100+(i?7:-7),232)});
-    const k=Math.min(1,(u-2.2)/1.6);let x,y;const P=[[40,244],[22,244],[22,88],[204,88]];const seg=k*3,j=Math.min(2,Math.floor(seg)),f=seg-j;x=L(P[j][0],P[j+1][0],f);y=L(P[j][1],P[j+1][1],f);put(nad,x,y,k<1?1:0);
-    status('NAD⁺ returns to glycolysis so that the next glucose can be split. The whole trip earns only 2 ATP, and the lactate passes into the blood.')}
-   if(u<2.2)pyr.forEach(p=>p.c.setAttribute('fill','var(--fuel)'));
-  }}
- fl2.forEach(f=>{f.t+=dt;f.e.setAttribute('y',(f.y-14*f.t).toFixed(1));f.e.setAttribute('opacity',Math.max(0,1-f.t/1.8));if(f.t>1.8)f.e.remove()});
- fl2=fl2.filter(f=>f.t<=1.8);
+const tk2=$('tk2');
+const lab2=(x,y,txt,col,anchor='start')=>mk(tk2,'text',{x,y,'text-anchor':anchor,'font-size':12,'font-weight':800,fill:col,opacity:0},txt);
+const X2={gA:lab2(220,84,'+2 ATP','var(--gtp)'),cA:lab2(270,212,'2 CO₂','var(--co2)'),cB:lab2(206,322,'4 CO₂','var(--co2)'),
+ atp:lab2(404,312,'+ ~26–28 ATP','var(--gtp)','end'),h4:lab2(306,366,'4 H⁺','var(--mut)'),h2o:lab2(236,352,'2 H₂O',O2C,'middle'),
+ stop:lab2(280,364,'stuck','var(--lac)','middle'),low:lab2(80,268,'NAD⁺ runs low','var(--lac)','middle'),no:lab2(254,202,'blocked ×','var(--lac)','end')};
+const tok2=(r,t)=>{const c=mk(tk2,'circle',{r,fill:'var(--fuel)',opacity:0}),n=mk(tk2,'text',{'text-anchor':'middle','dominant-baseline':'central',class:'w',opacity:0},t);
+ return(x,y,op=1,txt=t,fill='var(--fuel)')=>{for(const [e,a,b] of [[c,'cx','cy'],[n,'x','y']]){e.setAttribute(a,x.toFixed(1));e.setAttribute(b,y.toFixed(1));e.setAttribute('opacity',op)}n.textContent=txt;c.setAttribute('fill',fill)}};
+const glu2=tok2(11,'6'),pyr2=[tok2(8,'3'),tok2(8,'3')];
+const truck=()=>{const g=mk(tk2,'g',{}),r=mk(g,'rect',{x:-20,y:-9,width:40,height:18,rx:7,stroke:'var(--nadh)','stroke-width':1.5}),n=mk(g,'text',{'text-anchor':'middle','dominant-baseline':'central','font-size':11,'font-weight':800});
+ return([x,y],full)=>{g.setAttribute('transform',`translate(${x.toFixed(1)} ${y.toFixed(1)})`);r.setAttribute('fill',full?'var(--nadh)':'var(--card)');n.setAttribute('fill',full?'#fff':'var(--nadh)');n.textContent=full?'NADH':'NAD⁺'}};
+const cyt=truck(),mt1=truck(),mt2=truck();
+const ox=mk(tk2,'g',{}),oxC=[-6,6].map(cx=>mk(ox,'circle',{cx,cy:0,r:9,fill:O2C,stroke:O2C,'stroke-width':1.5})),oxT=mk(ox,'text',{'text-anchor':'middle','dominant-baseline':'central','font-size':11,'font-weight':800,fill:'#fff'},'O₂');
+const HX=[36,66,96,126,250,280,310,336],hp=HX.map(()=>mk(tk2,'text',{'text-anchor':'middle','font-size':11,'font-weight':800,fill:'var(--mut)',opacity:0},'H⁺'));
+const el2=[0,1,2,3].map(()=>mk(tk2,'circle',{r:4.5,fill:'var(--el)',opacity:0})),ec=[0,1].map(()=>mk(tk2,'circle',{r:4,fill:'var(--el)',opacity:0}));
+const L=(a,b,u)=>a+(b-a)*u,sg=(u,a,b)=>Math.min(1,Math.max(0,(u-a)/(b-a)));
+const along=(P,k)=>{const d=P.slice(1).map((q,i)=>Math.hypot(q[0]-P[i][0],q[1]-P[i][1]));let r=k*d.reduce((a,b)=>a+b,0);for(let i=0;i<d.length;i++){if(r<=d[i]||i===d.length-1){const f=d[i]?Math.min(1,r/d[i]):0;return[L(P[i][0],P[i+1][0],f),L(P[i][1],P[i+1][1],f)]}r-=d[i]}};
+const dot2=(e,[x,y],op=1)=>{e.setAttribute('cx',x.toFixed(1));e.setAttribute('cy',y.toFixed(1));e.setAttribute('opacity',op)};
+const LN=[[176,80],[112,80],[112,134]],LR=[[112,134],[50,134],[50,58],[176,58]],MA=[[108,286],[52,286],[52,350],[108,350],[108,286]],B2=56/240,C2=.5,D2=176/240;
+const TX2={a:['<b>Glycolysis:</b> glucose is split into 2 pyruvate, for a net gain of 2 ATP, and 2 NADH are loaded. This part needs no oxygen.',
+ '<b>Into the mitochondria:</b> pyruvate becomes acetyl-CoA and enters the Krebs cycle. All the carbons leave as CO₂, electrons are loaded onto NADH and FADH₂, and 2 GTP (counted as ATP) are made. The Krebs cycle itself does not use O₂ directly.',
+ '<b>Unloading electrons:</b> NADH hands over its electrons at complex I and becomes an empty truck, NAD⁺. Electrons from FADH₂ enter at complex II, and those from cytosolic NADH are shuttled in too. As the electrons move to the right, H⁺ is pumped into the intermembrane space.',
+ '<b>Oxygen takes the electrons:</b> at the last stop (complex IV), O₂ accepts 4 electrons and 4 H⁺ and becomes 2 water molecules. The electrons behind can keep moving only because O₂ is there to take them.',
+ '<b>Making ATP:</b> the H⁺ that has built up flows back through ATP synthase and drives it to make about 26–28 ATP. O₂ accepts electrons; it does not turn into ATP. The whole trip yields about 30–32.'],
+ n:['<b>Glycolysis:</b> glucose is split into 2 pyruvate, for a net gain of 2 ATP, and 2 NADH are loaded. This part works even without oxygen.',
+ '<b>No O₂:</b> nothing accepts the electrons at the last stop, so they back up from complex IV along the chain.',
+ '<b>Too few empty trucks:</b> NADH cannot unload, NAD⁺ runs low, and PDH and the Krebs cycle slow down, so pyruvate cannot get in.',
+ '<b>Switching to lactate:</b> in the cytosol, pyruvate takes the electrons from NADH and becomes lactate, and NADH becomes an empty truck, NAD⁺, again.',
+ '<b>Glycolysis continues:</b> NAD⁺ goes back so that the next glucose can be split. Each glucose yields a net gain of only 2 ATP, and the lactate passes into the blood.']};
+const DU=[4,5.5,5.5,5,5];
+let aer=true,st=0,p2=0,hold2=0,auto2=!reduce,move2=!reduce,dirty2=true;
+function render2(){
+ const A=aer,E=st,u=p2,N=!A,op=(e,v)=>e.setAttribute('opacity',v),after=(k,v)=>E>k||(E===k&&u>v);
+ $('ln1').setAttribute('opacity',A?.3:1);$('ln2').setAttribute('opacity',A?1:.35);op($('lacb'),1);
+ const slow=N&&after(2,.4);$('kc2').setAttribute('stroke-dasharray',slow?'4 5':'none');$('kc2').setAttribute('stroke',slow?'var(--line)':'var(--ac)');
+ const c4=$('c42');c4.setAttribute('stroke',N&&E?'var(--lac)':A&&E===3?O2C:'var(--ac)');c4.setAttribute('stroke-width',E===3&&A||N&&E===1?3:1.5);
+ /* carbon */
+ glu2(210,L(58,92,ease(sg(u,0,.45))),E===0&&u<.45?1:0);
+ const ex=A?262:160;let orb=null,px=ex,py=142,po=1,n='3',f='var(--fuel)';
+ if(E===0)po=sg(u,.45,.65);
+ else if(A){if(E===1){if(u<.26)py=L(142,228,ease(u/.26));else if(u<.34)po=0;else if(u<.46){const k=sg(u,.34,.46);px=L(224,198,k);py=L(276,288,k);n='2'}else{orb=-.6+2*Math.PI*sg(u,.46,.82);n='2';po=1-sg(u,.72,.82)}}else po=0}
+ else if(E>=3){const k=E===3?ease(sg(u,.08,.62)):1;[px,py]=along([[160,142],[160,152],[72,152],[72,166]],k);if(k>.55)f='var(--lac)'}
+ pyr2.forEach((t,i)=>orb===null?t(px+(i?9:-9),py,po,n,f):t(170+32*Math.cos(orb+(i?.3:-.3)),304+32*Math.sin(orb+(i?.3:-.3)),po,n,f));
+ op(X2.gA,E===0?sg(u,.5,.65):0);op(X2.cA,A&&after(1,.28)?1:0);op(X2.cB,A&&after(1,.7)?1:0);
+ /* trucks */
+ if(E<3||A)cyt(LN[0],E===0?u>.6:A?!after(2,.35):true);
+ else if(E===3)cyt(along(LN,ease(sg(u,0,.28))),u<.42);else cyt(along(LR,ease(sg(u,.05,.65))),false);
+ ec.forEach((e,i)=>dot2(e,[L(107+i*10,107+i*10,1),L(143,153,sg(u,.3,.4))],N&&E===3&&u>.28&&u<.44?1:0));
+ if(A){
+  if(E<2){const full=after(1,.6);mt1(along(MA,0),full);mt2(along(MA,B2),full)}
+  else if(E===2){mt2(along(MA,u<.3?L(B2,C2,ease(sg(u,0,.18))):L(C2,D2,ease(sg(u,.35,.55)))),u<.24);mt1(along(MA,L(0,B2,ease(sg(u,.35,.55)))),true)}
+  else{mt2(along(MA,E===3?L(D2,1,ease(sg(u,0,.35))):1),false);mt1(along(MA,B2),true)}
+ }else{
+  mt2(along(MA,E===0?B2:E===1?L(B2,C2,ease(sg(u,0,.3))):C2),true);
+  mt1(along(MA,E<2?0:E===2?L(0,B2,ease(sg(u,.3,.6))):B2),after(2,.2))}
+ $('fad2').textContent=(A?E===1&&u>.6||E===2&&u<.3:E>=1)?'FADH₂':'FAD';
+ /* electrons */
+ el2.forEach((e,i)=>{let q=[0,0],o=0;
+  if(A&&E===2){const two=i>1,a=(two?.3:.26)+(i%2)*.06,k=sg(u,a,a+.5),xe=[284,292,268,276][i];q=along(two?[[142,396],[142,406],[xe,406]]:[[56,374],[56,406],[xe,406]],k);o=u>a?1:0}
+  else if(A&&E===3){const k=ease(sg(u,.4,.54)),xe=[284,292,268,276][i];q=[L(xe,280,k),L(406,354,k)];o=u<.54?1:0}
+  else if(N&&E>=1){const xe=[290,272,214,198][i];q=along([[56,374],[56,406],[xe,406]],E===1?sg(u,.1+i*.09,.55+i*.09):1);o=E>1||u>.1+i*.09?1:0}
+  dot2(e,q,o)});
+ /* protons */
+ hp.forEach((e,j)=>{let x=HX[j],y=j%2?470:458,o=0;const sx=[56,206,280][j%3];
+  if(A&&E>=2){const k=j<6?(E===2?sg(u,.42+j*.07,.62+j*.07):1):(E===2?0:E===3?sg(u,.5,.7):1);o=k>0?1:0;x=L(sx,x,k);y=L(428,y,k);
+   if(E===4){const r=sg(u,.05+(7-j)*.07,.4+(7-j)*.07);if(r>0){[x,y]=along([[HX[j],y],[366,464],[366,384]],r);o=r<1?1:0}}}
+  e.setAttribute('x',x.toFixed(1));e.setAttribute('y',y.toFixed(1));op(e,o)});
+ $('rot2').setAttribute('transform',`rotate(${A&&E===4?(u*1080).toFixed(0):0} 366 358)`);
+ /* oxygen */
+ const O=[[384,228],[316,300],[280,352]];let oq=O[0],oo=1;if(A&&E===3){oq=along(O,ease(sg(u,0,.36)));oo=u<.58?1:0}else if(A&&E===4)oo=sg(u,.1,.3);
+ ox.setAttribute('transform',`translate(${oq[0].toFixed(1)} ${oq[1].toFixed(1)})`);op(ox,oo);
+ oxC.forEach(c=>{c.setAttribute('fill',A?O2C:'var(--bg)');c.setAttribute('stroke-dasharray',A?'none':'3 3')});op(oxT,A?1:0);
+ $('o2t').textContent=A?'O₂ from the blood':'no O₂ delivered';
+ op(X2.h4,A&&E===3&&u>.34&&u<.58?1:0);const w=E===3?ease(sg(u,.58,.8)):1;op(X2.h2o,A&&after(3,.58)?1:0);X2.h2o.setAttribute('x',L(280,236,w).toFixed(1));
+ op(X2.atp,A&&E===4?sg(u,.45,.6):0);op(X2.stop,N&&after(1,.6)?1:0);op(X2.low,N&&after(2,.4)?1:0);op(X2.no,N&&after(2,.6)?1:0);
+ $('atp2').textContent=E===0&&u<.55?'0':A&&after(4,.6)?'~30–32':A&&after(1,.75)?'4':'2';
 }
+function say2(){$('st2').setAttribute('aria-live',auto2?'off':'polite');$('st2').innerHTML=`<span style="color:var(--mut)">Step ${st+1} of 5</span><br>`+TX2[aer?'a':'n'][st];$('p2').textContent=auto2?'Pause':'Play'}
+function to2(k){st=(k+5)%5;p2=reduce&&!auto2?1:0;hold2=0;move2=true;dirty2=true;say2()}
+function setO2(v){aer=v;$('o2').classList.toggle('on',v);$('no2').classList.toggle('on',!v);to2(0)}
+function draw2(dt){
+ if(move2){p2=Math.min(1,p2+dt/DU[st]);dirty2=true;if(p2>=1){if(!auto2)move2=false;else if((hold2+=dt)>3)to2(st+1)}}
+ if(dirty2){dirty2=false;render2()}}
 $('o2').onclick=()=>setO2(true);$('no2').onclick=()=>setO2(false);
-$('p2').onclick=()=>{run2=!run2;$('p2').textContent=run2?'Pause':'Play'};
-if(!run2)$('p2').textContent='Play';
+$('p2').onclick=()=>{auto2=!auto2;move2=auto2;say2()};
+$('b2').onclick=()=>{auto2=false;to2(st-1)};$('n2').onclick=()=>{auto2=false;to2(st+1)};
 setO2(true);
 
 let last=performance.now();
